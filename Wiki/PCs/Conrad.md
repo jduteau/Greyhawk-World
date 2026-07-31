@@ -21,13 +21,13 @@ hp_current: 1
 hp_max: 5
 ac: 5
 thac0: 20
-xp_current: 0
+xp_current: 657
 xp_next_level: 1250
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Keep-on-the-Borderlands]]"
 created: 2026-04-28
-updated: 2026-05-06
+updated: 2026-07-30
 ---
 
 # Conrad
@@ -86,6 +86,10 @@ Friends with [[Wiki/PCs/Lance]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. 
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Thief, 0 XP.
+
+[Session 1] — Feats of Exploration award: +185 XP (Rumor ×2, Location ×1). Running total: 185 XP.
+
+[Session 2] — Feats of Exploration award: +472 XP (Exploration ×1, Rumor ×1, Secret ×1, Trap ×1, NPC ×1, Faction ×1, Location ×1). Running total: 657 XP.
 
 ## Cross-References
 
