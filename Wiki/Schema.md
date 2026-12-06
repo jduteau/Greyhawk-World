@@ -619,6 +619,11 @@ Do not silently resolve contradictions. Surface them for human review.
 - **Credential Leak** — scan for token/password/secret patterns
 - **Empty Pages** — only properties, no content
 - **Cross-Ref Minimum** — fewer than 1 outgoing link
+- **Large Page (advisory)** — page body over **2,000 words** → info-level
+  warning suggesting a split into a parent overview plus child pages
+  (same namespace, parent links every child). Never enforced and never
+  auto-fixed; the user decides whether to split. Schema and Dashboard are
+  exempt (reference pages, not lookups).
 
 **Campaign-specific rules:**
 
