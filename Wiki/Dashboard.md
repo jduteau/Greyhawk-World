@@ -1,12 +1,12 @@
 ---
 type: hub
-updated: "2026-05-06"
+updated: "2026-12-05"
 ---
 
 # Wiki Dashboard
 
 Overview and health status of your LLM Wiki.
-Last lint: 2026-05-06 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 recap)
+Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 recap)
 
 ## Page Counts
 
@@ -29,7 +29,7 @@ By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 ## Health
 
 - Critical: 0
-- Warnings: 0
+- Warnings: 0 (6 broken NPC links in Welcome-Wench-Inn fixed 2026-12-05)
 - Info: 2 (false-positive credential rule on game text; empty Lore hub — expected pre-campaign)
 
 ## Open Issues
@@ -38,6 +38,7 @@ By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 - Various location/NPC pages: "secret" in game text triggers cred-leak rule — not actual credentials (secret door, secret compartment, secret store, etc.)
 - Lore _index hub is empty — expected until in-world documents are discovered in play
 - Schema.md placeholder links (`[[Wiki/Entity/Name]]`, `[[Wiki/...]]`, etc.) — template examples, not real refs
+- Staleness now session-based (Schema, 2026-12-05): no play-state pages stale (2 sessions played, limit 5). Content gap: [[Wiki/Factions/Temple-of-Evil-Chaos]] lacks Session 2 intelligence.
 
 ## Namespaces
 

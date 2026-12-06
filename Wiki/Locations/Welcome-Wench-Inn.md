@@ -9,7 +9,7 @@ region: "Village of Hommlet, Viscounty of Verbobonc"
 location_status: visited
 layer: campaign
 created: 2026-04-21
-updated: 2026-05-03
+updated: 2026-12-05
 ---
 
 # Inn of the Welcome Wench
@@ -54,12 +54,12 @@ Visited by the party in Session 1 (576 CY). The party took rooms and meals; the 
 
 ## Known Inhabitants
 
-- [[Gundigoot]] — innkeeper and militia sergeant (F2, hp 17, ring mail, shield, sword)
-- [[Zert]] — Temple of Elemental Evil spy (upper room 1); chaotic evil
-- [[Spugnoir]] — magic-user (upper room 5); chaotic neutral, Moat House prospector
-- [[Furnok-of-Ferd]] — thief-gambler (upper room 8); self-serving but not evil
-- [[Kobort-and-Turuko]] — predatory pair (upper room 9); plan to rob victorious adventurers
-- [[Elmo]] — frequents the common room daily, talent-spotting for the Viscount
+- [[Wiki/NPCs/Gundigoot]] — innkeeper and militia sergeant (F2, hp 17, ring mail, shield, sword)
+- [[Wiki/NPCs/Zert]] — Temple of Elemental Evil spy (upper room 1); chaotic evil
+- [[Wiki/NPCs/Spugnoir]] — magic-user (upper room 5); chaotic neutral, Moat House prospector
+- [[Wiki/NPCs/Furnok-of-Ferd]] — thief-gambler (upper room 8); self-serving but not evil
+- [[Wiki/NPCs/Kobort-and-Turuko]] — predatory pair (upper room 9); plan to rob victorious adventurers
+- [[Wiki/NPCs/Elmo]] — frequents the common room daily, talent-spotting for the Viscount
 
 ## Party History
 
