@@ -10,7 +10,7 @@ scale: local
 known_to_party: true
 faction_type: other
 created: 2026-04-21
-updated: 2026-05-06
+updated: 2026-12-05
 ---
 
 # Kobold Tribe A
@@ -64,6 +64,10 @@ No connection to [[Wiki/Factions/Temple-of-Evil-Chaos]] or any other cave factio
 Physically weak but cunningly prepared. Do not read a kobold retreat as defeat — they are luring the party through familiar territory toward kill zones. The deeper the party pushes into the warren, the more dangerous it becomes.
 
 In the open the kobolds seem almost pathetic. In their own tunnels, with the pit trap behind the party and the rat colony ahead, they are a genuine threat. The transition from pathetic to dangerous is the point of the encounter design — play it deliberately.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05 from Session 2.* The tribe has no formal link to the [[Wiki/Factions/Temple-of-Evil-Chaos]], but the shaman holds partial, experiential knowledge: the tribes are being commanded by an unknown force despite ancient enmities; prisoners are taken alive into the deep caves; chanting is heard at night; and something old dwells in the large cave at the back of the ravine (even the rats flee it). The tribe fears it and expects the party to deal with it [Session 2]. Source: [[Wiki/Sessions/Session-2-The-Caves-and-the-Kobold-Parley]], [[Wiki/NPCs/Kobold-Shaman]].
 
 ## Cross-References
 

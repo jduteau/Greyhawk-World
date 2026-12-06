@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Orc Tribe C
@@ -61,6 +61,10 @@ Secret alliance with [[Wiki/Factions/Orc-Tribe-B]] via the shared Forgotten Room
 Aggressive and tribal. Rivals with Orc Tribe B — they will not coordinate willingly during a fight even if they can hear it nearby. The secret alliance is for planning and mutual benefit, not battlefield mutual aid.
 
 Like Tribe B, orcs C fight desperately under pressure rather than scattering. If the leader is killed, survivors don't scatter — they evacuate toward Lair B, which makes rapid sequential attacks on both lairs possible if the party can exploit the collapse window.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* Nothing recorded. The module gives Orc C no stated connection to the [[Wiki/Factions/Temple-of-Evil-Chaos]]; its only known alliance is the secret one with [[Wiki/Factions/Orc-Tribe-B]]. GM call if the party asks. Not yet encountered.
 
 ## Cross-References
 

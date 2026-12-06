@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Gnoll Warband J
@@ -65,6 +65,10 @@ Alliance: if gnolls are losing, surviving gnolls reinforce orc areas and vice ve
 Pack predators. Patient and deliberate — they probe for weakness and target isolated characters before committing the group. More dangerous than their numbers suggest because they choose their engagements rather than accepting them.
 
 A lone character separated from the party is in real danger here. The gnolls will not pile in blindly; they wait for the weak moment. Play them as hunters, not warriors.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* No direct link to the [[Wiki/Factions/Temple-of-Evil-Chaos]]. The gnolls are unaware of the secret door from Room 50 to Shrine storage (K-63). The thief's skeleton beside it suggests a previous intruder found the route and died. The door is a possible back entrance to the Shrine for the party. See [[Wiki/Locations/Caves-of-Chaos]].
 
 ## Cross-References
 

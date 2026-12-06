@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Orc Tribe B
@@ -59,6 +59,10 @@ Secret alliance with [[Wiki/Factions/Orc-Tribe-C]] — the two leaders meet priv
 Aggressive and tribal. Orcs B and C are rivals — despite their secret planning room, they will not rush to assist each other in a fight. Don't expect word of combat in Lair B to bring Lair C orcs running. Each tribe treats fighting as its own problem.
 
 On a morale failure, orcs fight desperately rather than scattering — they push harder rather than breaking. Cornered orcs are more dangerous than open-field orcs.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* Nothing recorded. The module gives Orc B no stated connection to the [[Wiki/Factions/Temple-of-Evil-Chaos]]; its only known alliance is the secret one with [[Wiki/Factions/Orc-Tribe-C]]. GM call if the party asks. Not yet encountered.
 
 ## Cross-References
 

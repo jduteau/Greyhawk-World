@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Bugbear Clan H
@@ -69,6 +69,10 @@ Keys to Rooms 40 and 41 hang on the wall opposite the stairs in Room 39.
 Ambush predators. Unnervingly quiet — they do not telegraph their presence until the moment of attack. Build dread through absence and sudden violence rather than visible threat.
 
 Other humanoids in the Caves fear the bugbears. They do not integrate into faction coordination — they are not allies of the goblins or orcs, they are simply more dangerous than those groups and everyone knows it. Play their attacks as sudden eruptions from darkness, not military engagements.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* No connection to the [[Wiki/Factions/Temple-of-Evil-Chaos]], per the module. The chieftain's only outside relationship is the mercenary deal with [[Wiki/NPCs/The-Minotaur]].
 
 ## Cross-References
 

@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: other
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Goblin Tribe D
@@ -61,6 +61,10 @@ Emergency mercenary relationship with the Ogre in Lair E (250 gp bribe hidden in
 Cowardly and disorganised. Rely on numbers and ambush rather than direct confrontation. Break morale quickly — goblins scatter rather than die. Cruel to the weak, craven before the strong.
 
 On a morale failure, individuals scatter in different directions rather than retreating as a unit. Do not expect a rallied last stand. The "Bree-Yark!" shouting is alarm and aggression simultaneously — they are calling for help while attacking, not organizing a defense.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* No connection to or knowledge of the [[Wiki/Factions/Temple-of-Evil-Chaos]], per the module. The goblins are preoccupied with the ogre mercenary in Lair E and with the hobgoblins stealing their food.
 
 ## Cross-References
 

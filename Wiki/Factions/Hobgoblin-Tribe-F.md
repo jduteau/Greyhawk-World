@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-05
 ---
 
 # Hobgoblin Tribe F
@@ -67,6 +67,10 @@ If the chief is killed, survivors will flee unless opponents are clearly weak. 2
 Militaristic and disciplined. Fight tactically — retreat in good order, call for reinforcements, fall back to defensible positions when losing. They do not stand and die out of pride; they yield ground to regroup. The only faction in the Caves that treats combat as a military problem rather than a brawl.
 
 On a morale failure, hobgoblins execute an organized withdrawal. The party should not assume a retreating hobgoblin is a defeated one — he may be repositioning crossbowmen.
+
+## Knowledge of the Temple
+
+*Added 2026-12-05.* No direct relationship with the [[Wiki/Factions/Temple-of-Evil-Chaos]], per the module. They act as an independent power and have no recorded knowledge of the Shrine.
 
 ## Cross-References
 
