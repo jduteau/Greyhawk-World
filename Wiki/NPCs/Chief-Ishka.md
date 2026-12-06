@@ -14,7 +14,7 @@ faction: "[[Wiki/Factions/Kobold-Tribe-A]]"
 first_session: 2
 gm_only: true
 created: 2026-05-06
-updated: 2026-05-06
+updated: 2026-12-06
 ---
 
 # Chief Ishka
@@ -69,3 +69,4 @@ The deal with the party creates a potential complication: if the party later rai
 - [[Wiki/PCs/Thomas]]
 - [[Wiki/NPCs/Sherlane]]
 - [[Wiki/Sessions/Session-2-The-Caves-and-the-Kobold-Parley]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-A-Kobolds]] — Lair A (home lair)

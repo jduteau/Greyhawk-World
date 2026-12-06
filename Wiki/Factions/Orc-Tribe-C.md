@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Orc Tribe C
@@ -72,3 +72,4 @@ Like Tribe B, orcs C fight desperately under pressure rather than scattering. If
 - [[Wiki/Factions/Orc-Tribe-B]]
 - [[Wiki/Factions/Gnoll-Warband-J]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-C-Orcs-C]] — Lair C (home lair)

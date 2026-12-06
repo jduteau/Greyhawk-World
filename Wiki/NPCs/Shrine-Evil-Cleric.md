@@ -14,7 +14,7 @@ faction: "[[Wiki/Factions/Temple-of-Evil-Chaos]]"
 first_session: 0
 gm_only: true
 created: 2026-04-21
-updated: 2026-04-25
+updated: 2026-12-06
 ---
 
 # Shrine Evil Cleric
@@ -114,3 +114,4 @@ No session events yet.
 - [[Wiki/Conspiracy/Dual-Temple-Connection]]
 - [[Wiki/Conspiracy/Lolth-Overarching-Conspiracy]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-K-Shrine]] — Lair K, room 59 (chamber)

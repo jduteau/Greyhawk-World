@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Orc Tribe B
@@ -70,3 +70,4 @@ On a morale failure, orcs fight desperately rather than scattering — they push
 - [[Wiki/Factions/Orc-Tribe-C]]
 - [[Wiki/Factions/Gnoll-Warband-J]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-B-Orcs-B]] — Lair B (home lair)

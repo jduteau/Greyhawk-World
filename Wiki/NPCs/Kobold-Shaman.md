@@ -14,7 +14,7 @@ faction: "[[Wiki/Factions/Kobold-Tribe-A]]"
 first_session: 2
 gm_only: true
 created: 2026-05-06
-updated: 2026-05-06
+updated: 2026-12-06
 ---
 
 # Kobold Shaman
@@ -76,3 +76,4 @@ His fear of the deep is accurate. The Shrine of Evil Chaos (Lair K) is the sourc
 - [[Wiki/NPCs/Shrine-Evil-Cleric]]
 - [[Wiki/Factions/Temple-of-Evil-Chaos]]
 - [[Wiki/Sessions/Session-2-The-Caves-and-the-Kobold-Parley]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-A-Kobolds]] — Lair A (home lair)

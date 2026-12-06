@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Bugbear Clan H
@@ -79,3 +79,4 @@ Other humanoids in the Caves fear the bugbears. They do not integrate into facti
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/NPCs/The-Minotaur]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-H-Bugbears]] — Lair H (home lair)

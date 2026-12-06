@@ -14,7 +14,7 @@ faction: ""
 first_session: 0
 gm_only: true
 created: 2026-04-21
-updated: 2026-04-25
+updated: 2026-12-06
 ---
 
 # The Ogre
@@ -111,3 +111,4 @@ No session events yet.
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/Factions/Goblin-Tribe-D]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-E-Ogre]] — Lair E (home lair)

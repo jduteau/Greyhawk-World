@@ -10,7 +10,7 @@ scale: regional
 known_to_party: false
 faction_type: religious
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Temple of Evil Chaos
@@ -88,3 +88,4 @@ If the spy priest is exposed or killed, the Temple loses its entire intelligence
 - [[Wiki/NPCs/Shrine-Evil-Cleric]]
 - [[Wiki/NPCs/Evil-Priest-Spy]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-K-Shrine]] — Lair K, the Shrine (seat of the Temple)

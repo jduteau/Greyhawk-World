@@ -10,7 +10,7 @@ scale: local
 known_to_party: false
 faction_type: other
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Goblin Tribe D
@@ -72,3 +72,4 @@ On a morale failure, individuals scatter in different directions rather than ret
 - [[Wiki/Factions/Hobgoblin-Tribe-F]]
 - [[Wiki/NPCs/The-Ogre]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-D-Goblins]] — Lair D (home lair)

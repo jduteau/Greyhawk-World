@@ -10,7 +10,7 @@ scale: local
 known_to_party: true
 faction_type: other
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Kobold Tribe A
@@ -77,3 +77,4 @@ In the open the kobolds seem almost pathetic. In their own tunnels, with the pit
 - [[Wiki/NPCs/Kobold-Shaman]]
 - [[Wiki/PCs/Thomas]]
 - [[Wiki/Sessions/Session-2-The-Caves-and-the-Kobold-Parley]]
+- [[Wiki/Locations/Caves-of-Chaos-Lair-A-Kobolds]] — Lair A (home lair)
