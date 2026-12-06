@@ -598,8 +598,21 @@ Do not silently resolve contradictions. Surface them for human review.
 **Standard rules:**
 
 - **Orphan Detection** — pages with 0 incoming links (hubs excluded)
-- **Stale Detection** — `updated` > 180 days AND confidence is canon
-  or established
+- **Stale Detection** — session-based, not calendar-based (2026-12-05).
+  Calendar age alone never makes a page stale: nothing changes between
+  sessions, and the campaign may be on hiatus.
+  - Canon module content (Modules, Locations, Factions, NPCs with
+    `confidence: canon`) is exempt from age-based staleness. It is stale
+    only if play has contradicted it or it is missing facts learned in
+    play (e.g., Temple of Evil Chaos lacking Session 2 intelligence).
+  - Play-state pages (PCs, State, active Conspiracy threads, and any page
+    with `known_to_party` or a Party Relationship section) are stale when
+    not updated within the last **5 sessions**.
+  - Count sessions by `Wiki/Sessions/` pages, not by dates.
+  - Optional `last_verified: YYYY-MM-DD` property: set after confirming a
+    page is still accurate. Lint uses the later of `updated` and
+    `last_verified`. It does not replace `updated`; never bump `updated`
+    without changing content.
 - **Missing Properties** — pages missing type-specific required properties
 - **Broken References** — links to non-existent pages
 - **Hub Completeness** — hub pages missing children in their namespace
