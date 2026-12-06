@@ -1,7 +1,7 @@
 ---
 type: hub
 namespace: "Wiki/Locations"
-updated: "2026-04-25"
+updated: "2026-12-06"
 ---
 
 # Locations
@@ -14,3 +14,14 @@ updated: "2026-04-25"
 - [[Wiki/Locations/Church-of-St-Cuthbert]] — Church of St. Cuthbert in Hommlet; 15-room edifice; Y'dey's hidden cache; holy water source (T1)
 - [[Wiki/Locations/Burne-Rufus-Tower]] — 55' guard tower + turret; Burne and Rufus's HQ; mercenary garrison; castle-under-construction (T1)
 - [[Wiki/Locations/Veluna]] — Archclericy of Veluna; party origin; devoted to Rao; co-sponsors Hommlet castle construction
+- [[Wiki/Locations/Caves-of-Chaos-Lair-A-Kobolds]] — Caves of Chaos, Lair A: Kobold Tribe
+- [[Wiki/Locations/Caves-of-Chaos-Lair-B-Orcs-B]] — Caves of Chaos, Lair B: Orc Tribe B
+- [[Wiki/Locations/Caves-of-Chaos-Lair-C-Orcs-C]] — Caves of Chaos, Lair C: Orc Tribe C
+- [[Wiki/Locations/Caves-of-Chaos-Lair-D-Goblins]] — Caves of Chaos, Lair D: Goblin Tribe
+- [[Wiki/Locations/Caves-of-Chaos-Lair-E-Ogre]] — Caves of Chaos, Lair E: Ogre Cave
+- [[Wiki/Locations/Caves-of-Chaos-Lair-F-Hobgoblins]] — Caves of Chaos, Lair F: Hobgoblin Tribe
+- [[Wiki/Locations/Caves-of-Chaos-Lair-G-Shunned-Cavern]] — Caves of Chaos, Lair G: Shunned Cavern
+- [[Wiki/Locations/Caves-of-Chaos-Lair-H-Bugbears]] — Caves of Chaos, Lair H: Bugbear Clan
+- [[Wiki/Locations/Caves-of-Chaos-Lair-I-Minotaur-Labyrinth]] — Caves of Chaos, Lair I: Minotaur's Labyrinth
+- [[Wiki/Locations/Caves-of-Chaos-Lair-J-Gnolls]] — Caves of Chaos, Lair J: Gnoll Warband
+- [[Wiki/Locations/Caves-of-Chaos-Lair-K-Shrine]] — Caves of Chaos, Lair K: Shrine of Evil Chaos

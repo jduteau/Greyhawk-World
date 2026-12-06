@@ -1,6 +1,6 @@
 ---
 type: hub
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
 # Wiki Dashboard
@@ -13,7 +13,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | Namespace | Content Pages | Hub |
 |-----------|--------------|-----|
 | Modules | 8 | ✓ |
-| Locations | 8 | ✓ |
+| Locations | 19 | ✓ |
 | NPCs | 34 | ✓ |
 | PCs | 5 | ✓ |
 | Factions | 11 | ✓ |
@@ -22,7 +22,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | World | 1 | ✓ |
 | Lore | 0 | ✓ |
 | State | 1 | ✓ |
-| **Total** | **76** (+ 12 hub/meta = **88**) | |
+| **Total** | **87** (+ 12 hub/meta = **99**) | |
 
 By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 
@@ -39,6 +39,7 @@ By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 - Lore _index hub is empty — expected until in-world documents are discovered in play
 - Schema.md placeholder links (`[[Wiki/Entity/Name]]`, `[[Wiki/...]]`, etc.) — template examples, not real refs
 - Staleness now session-based (Schema, 2026-12-05): no play-state pages stale (2 sessions played, limit 5). Content gap: [[Wiki/Factions/Temple-of-Evil-Chaos]] lacks Session 2 intelligence.
+- Caves-of-Chaos split into parent + 11 lair pages (2026-12-06) to stay under the 2,000-word advisory limit; no content removed.
 
 ## Namespaces
 
