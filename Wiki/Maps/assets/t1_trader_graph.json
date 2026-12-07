@@ -1,0 +1,241 @@
+{
+ "title": "T1 #13 Traders' Establishment",
+ "nodes": [
+  {
+   "id": "OUT",
+   "group": "out",
+   "name": "Outside (street)",
+   "notes": ""
+  },
+  {
+   "id": "BY",
+   "group": "yard",
+   "name": "13 Barnyard",
+   "notes": ""
+  },
+  {
+   "id": "WH",
+   "group": "building",
+   "name": "12 Warehouse / barn",
+   "notes": ""
+  },
+  {
+   "id": "S1",
+   "group": "shop",
+   "name": "1 Clothing and packs",
+   "notes": ""
+  },
+  {
+   "id": "S2",
+   "group": "shop",
+   "name": "2 Footwear, gloves, belts",
+   "notes": ""
+  },
+  {
+   "id": "S3",
+   "group": "shop",
+   "name": "3 Hand tools",
+   "notes": ""
+  },
+  {
+   "id": "S4",
+   "group": "shop",
+   "name": "4 Lighting equipment",
+   "notes": ""
+  },
+  {
+   "id": "S5",
+   "group": "shop",
+   "name": "5 Food and herbs",
+   "notes": ""
+  },
+  {
+   "id": "S6",
+   "group": "shop",
+   "name": "6 Ropes, chains, dungeoneering gear",
+   "notes": ""
+  },
+  {
+   "id": "S7",
+   "group": "shop",
+   "name": "7 Pole arms and shields",
+   "notes": ""
+  },
+  {
+   "id": "S8",
+   "group": "shop",
+   "name": "8 Other weapons and missiles",
+   "notes": ""
+  },
+  {
+   "id": "S9",
+   "group": "shop",
+   "name": "9 Armor and helmets",
+   "notes": ""
+  },
+  {
+   "id": "S10",
+   "group": "shop",
+   "name": "10 Shop counter area",
+   "notes": ""
+  },
+  {
+   "id": "OFF",
+   "group": "shop",
+   "name": "11 Trader's private room",
+   "notes": ""
+  },
+  {
+   "id": "FLOOR",
+   "group": "shop",
+   "name": "Open trading house floor (areas 1-10 are places within it)",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "BY",
+   "to": "WH",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Double door from 13 to 12"
+  },
+  {
+   "from": "OUT",
+   "to": "S1",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Exterior door into 1"
+  },
+  {
+   "from": "OUT",
+   "to": "WH",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Exterior door into 12"
+  },
+  {
+   "from": "OUT",
+   "to": "BY",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Exterior door into 13"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S1",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S2",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S3",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S4",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S5",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S6",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S7",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S8",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S9",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "FLOOR",
+   "to": "S10",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Areas 1-10 are different places within one open room"
+  },
+  {
+   "from": "S6",
+   "to": "OFF",
+   "type": "curtain",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Curtain, not a secret door"
+  },
+  {
+   "from": "OFF",
+   "to": "BY",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Secret door from 11 to 13"
+  }
+ ]
+}

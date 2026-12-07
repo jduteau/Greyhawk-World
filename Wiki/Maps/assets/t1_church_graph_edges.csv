@@ -1,0 +1,19 @@
+from,to,type,confidence,source,bidirectional,note
+OUT,M1,door,high,map,True,Door at south end of the hall
+OUT,M4,door,medium,map,True,
+OUT,M5,door,medium,map,True,
+M1,M2,open,high,map,True,
+M2,M3,curtain,high,text,True,Green velvet drape screens the sanctuary
+M2,M4,door,high,map,True,
+M2,M5,door,high,map,True,
+M4,L6,stairs,medium,map,True,Stairs down in SW corner of study
+M5,U11,stairs,medium,map,True,Stairs up in NW corner of vestry
+L6,L7,open,high,map+user,True,Opening
+L8,L7,open,high,map+user,True,Opening
+L6,L9,open,high,map+user,True,6 opens off 9
+L8,L9,open,high,map+user,True,8 opens off 9
+L9,L10,door,high,text,True,Cell doors bolt from outside
+U11,U12,door,medium,map,True,
+U12,U13,door,medium,map,True,
+U12,U14,door,medium,map,True,
+U12,U15,door,medium,map,True,

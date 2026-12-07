@@ -9,12 +9,14 @@ region: "Village of Hommlet, Viscounty of Verbobonc"
 location_status: visited
 layer: campaign
 created: 2026-04-25
-updated: 2026-05-03
+updated: 2026-12-06
 ---
 
 # Burne and Rufus's Tower
 
 The guard tower (areas 30–31) in [[Wiki/Locations/Village-of-Hommlet]], home to [[Wiki/NPCs/Burne]] and [[Wiki/NPCs/Rufus]]. A 55' tower with a smaller inner turret rising at 35'. Adjacent to the beginnings of a new castle being built under Viscount and Archcleric funding (area 30 — early-stage earthworks and foundations).
+
+Map: exits are in the `## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Overview
 
@@ -38,6 +40,26 @@ Burne and Rufus came to Hommlet three years ago, adventured successfully (defeat
 - **Room 12 — Turret Roof:** Two scorpions (siege weapons), long box with 30 heavy spears, chest with rags and oil pots for flaming missiles.
 
 **Mercenary garrison:** Captain (F5) + Lieutenant (F4) + 16 men-at-arms (mix of leather, ring, chain armor; various weapons; morale: high; loyalty: good — former brigands pardoned by Burne and Rufus). Some operate catapults and scorpions.
+
+## Exits
+
+Node IDs: `T1`–`T11` are the tower's numbered levels and rooms, from the main hall to the turret roof; ladders are modelled as `stairs`. Other nodes: `OUT` Outside (drawbridge side); `CAVE` Natural cave beyond cellar (secret door); `PAR` Parapet walk (open, with ballistae). `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- OUT ↔ T1 [door] — Entry via drawbridge
+- T1 ↔ T2 [stairs]
+- T2 ↔ T3 [stairs]
+- T1 ↔ T4 [stairs, medium confidence]
+- T4 ↔ T5 [door, medium confidence]
+- T4 ↔ T6 [door, medium confidence]
+- T4 ↔ T7 [stairs] — Ladder from 4 to 7 (kept as stairs)
+- T7 ↔ T8 [door, medium confidence]
+- T7 ↔ T9 [door, medium confidence] — Iron door
+- T7 ↔ PAR [medium confidence]
+- T7 ↔ T10 [stairs] — Ladder from 7 to 10 (kept as stairs)
+- T10 ↔ T11 [stairs] — Ladder from 10 to 11 (kept as stairs)
+- T3 ↔ CAVE [secret door, gm_only, medium confidence] — S marker at the NW end of the cellar
+
+Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 

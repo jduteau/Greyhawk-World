@@ -1,0 +1,17 @@
+from,to,type,confidence,source,bidirectional,note
+BY,WH,door,high,map+user,True,Double door from 13 to 12
+OUT,S1,door,high,map+user,True,Exterior door into 1
+OUT,WH,door,high,map+user,True,Exterior door into 12
+OUT,BY,door,high,map+user,True,Exterior door into 13
+FLOOR,S1,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S2,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S3,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S4,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S5,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S6,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S7,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S8,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S9,open,high,map+user,True,Areas 1-10 are different places within one open room
+FLOOR,S10,open,high,map+user,True,Areas 1-10 are different places within one open room
+S6,OFF,curtain,high,map+user,True,"Curtain, not a secret door"
+OFF,BY,secret_door,high,map+user,True,Secret door from 11 to 13

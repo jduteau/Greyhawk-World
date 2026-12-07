@@ -16,6 +16,8 @@ updated: 2026-05-03
 
 A prosperous frontier village in the Viscounty of Verbobonc, situated near the Kron Hills and the Gnarley Wood. Home base for the T1 series. The village is politically stable but honeycombed with [[Wiki/Factions/Temple-of-Elemental-Evil]] spies.
 
+Map: [[Wiki/Maps/Village-Map]] (roads and building links); the Trader's establishment is in [[Wiki/Maps/Trader-Map]].
+
 ## Overview
 
 Hommlet recovered from the Temple of Elemental Evil war and is thriving. Two religious communities coexist: followers of St. Cuthbert (newer arrivals, associated with the Viscount's backing) and druidical faithful (older, long-established families). The village is governed by an informal council and has a well-organized militia.

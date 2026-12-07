@@ -1,0 +1,48 @@
+from,to,type,confidence,source,bidirectional,note
+XR,RN,road,medium,map,True,
+RN,RF,road,medium,map,True,
+RF,RNW,road,medium,map,True,
+XR,RS,road,medium,map,True,
+RS,RSW,road,medium,map,True,
+XR,RE,road,medium,map,True,
+RNW,RW,road,low,map,True,Branch to west lane inferred
+RE,OFF_E,road,high,map,True,Labelled TO NYR DYV & THE TEMPLE
+RS,OFF_S,road,medium,map,True,
+RSW,OFF_W,road,medium,map,True,
+RNW,OFF_NW,road,low,map,True,
+V7,XR,frontage,medium,map,True,
+V8,XR,frontage,medium,map,True,
+V6,XR,frontage,medium,map,True,
+V9,RN,frontage,medium,map,True,
+V10,RN,frontage,medium,map,True,
+V11,RN,frontage,low,map,True,
+V12,RN,frontage,medium,map,True,
+V13,RF,frontage,medium,map,True,
+V13,RNW,frontage,low,map,True,
+V15,RNW,frontage,medium,map,True,
+V17,RNW,frontage,medium,map,True,
+V20,RNW,frontage,medium,map,True,
+V16,RW,frontage,medium,map,True,
+V18,RW,frontage,medium,map,True,
+V19,RNW,frontage,low,map,True,Cottage west of the stream near the NW road
+V5,RS,frontage,low,map,True,On a lane west of the south road
+V4,RS,frontage,medium,map,True,
+V1,RS,frontage,low,map,True,
+V2,RSW,frontage,medium,map,True,
+V3,RSW,frontage,low,map,True,Footpath to the woodcutter
+V26,RE,frontage,medium,map,True,
+V25,RE,frontage,low,map,True,
+V28,RE,frontage,medium,map,True,
+V29,RE,frontage,medium,map,True,
+V27,RE,frontage,low,map,True,Walled manor reached by a lane south to the road
+V32,RE,frontage,low,map,True,
+V30,RE,frontage,low,map,True,
+V31,V30,frontage,medium,map,True,Tower stands within the castle works
+V14,RF,road,medium,map,True,Teamster at the north end of the road
+V14,V21,road,medium,map,True,Road/stream track running north-east
+V21,V22,road,medium,map,True,
+V22,V23,road,medium,map,True,
+V24,V25,path,low,map,True,Grove reached by path from the south part of the village
+V24,RS,path,low,map,True,
+V33,RE,track,medium,map+text,True,Overgrown track leads to the Moathouse area
+V33,OFF_MOAT,track,high,text,True,"Track leads off into rugged hills and scrub, 2-3 miles to the ruined moat house"

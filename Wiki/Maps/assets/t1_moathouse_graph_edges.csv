@@ -1,0 +1,62 @@
+from,to,type,confidence,source,bidirectional,note
+SOUT,S1,open,medium,map,True,
+SOUT,OFFTR,track,high,text+user,True,"Overgrown track through thickets and bogs, about 2-3 miles to the village (area 33)"
+SOUT,S2,open,high,map+text,True,
+S2,S3,open,high,map+text,True,"Strong enough for a man, 50% a horse breaks through"
+S3,SC,door,high,map+text,True,"One door hanging, other wedged shut from inside; boot prints lead to 5"
+SC,S4,open,medium,map,True,
+SC,S5,stairs,high,map+text,True,
+S5,S6,door,high,map+text,True,Doors at head of stairs are broken
+S6,S7,door_barred,high,text,True,Repaired heavy door; can be barred and bolted
+S6,S13,open,medium,map,True,
+S6,SPE,open,low,map,True,
+SPE,S8,stairs,medium,map,True,
+SPE,S11,door,medium,map,True,
+SPE,S9,door,medium,map,True,
+SPE,S10,door,medium,map,True,
+SC,S9,door,medium,map,True,
+SC,S10,door,medium,map,True,
+SC,S12,door,medium,map,True,
+SC,S17,door,medium,map,True,
+SC,S15,door,medium,map,True,
+SC,S14,door,medium,map,True,
+S17,S16,door,low,map,True,
+S16,S15,door,low,map,True,
+S7,SESC,open,medium,map+text,True,Ruined wall and stepping stones across the moat in the SE corner
+S7,S7ST,secret_door,high,text+user,True,Secret door in the Black Chamber; brigands are unaware of it
+S7ST,DSS,stairs,high,user,True,Stairs lead down to the 10 ft square room
+S13,D1,stairs,high,text,True,Stairway to dungeon; rats on and around it; ring on fifth stair
+D1,D2,door_locked,high,text,True,Hidden behind rubble at west end; needs 50 points of damage
+D1,D3,door_locked,high,text,True,As room 2
+D1,D4,open,medium,map,True,
+D4,D5,open,high,text,True,Zombies try to drive intruders into 5
+D5,D5S,secret_door,high,text,True,Secret door in the pillar; 4 in 6 to find if the blood trail is noted
+D5S,DPASS,open,medium,map,True,
+DPASS,D14,secret_door,medium,map,True,S symbol at the crypt end
+D1,D6,door,medium,map,True,
+D6,D7,door,medium,map,True,
+D7,D8,door_barred,high,text+map,True,Heavily barred oak door; ogre tosses wounded/prisoners in
+D7,DSS,secret_door,high,map+user,True,Secret door from the ogre room
+DSS,DST,secret_door,high,map+user,True,"Second secret door, to stairs down"
+DST,D9,stairs,high,map+user,True,
+D9,D9W,secret_door,high,text,True,Leads to the winch that hauls the grate back up
+D9,DJW,open,medium,map,True,
+D9,DJE,open,medium,map,True,
+DJW,DHUB,open,medium,map,True,
+DHUB,D12,open,medium,map,True,
+DJE,D11A,open,medium,map,True,
+D11A,D10,open,medium,map,True,
+D11A,DFA,blocked,medium,map+text,True,False door; pulling it open drops the grate at 9
+DHUB,DFB,blocked,medium,map+text,True,False door (also triggers the grate)
+DHUB,DCS,door,high,map+user,True,Right-hand south door; user-confirmed
+DHUB,DNOOK,door,high,map+user,True,Left-hand south door leads only to a 10 ft square; user-confirmed
+DCS,DDG,open,medium,map,True,
+DCS,D13,stairs,high,map+user,True,User-confirmed stairs to 13
+DCS,D14,open,high,map+user,True,User-confirmed: junction leads to 14
+D14,DA,open,high,text,True,Earth tunnel from a broken-out crypt back
+DA,DB,open,high,text,True,Burrows begin here; 400 ft beyond map exits to briars outside
+DDG,D15,door,medium,map,True,
+D15,D16,open,medium,map,True,Guards at X posts line the passage
+D16,D17,open,medium,map,True,
+D17,D18,door,medium,map,True,
+D15,DOUT,open,high,map,True,OUT passage east off map

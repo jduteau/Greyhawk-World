@@ -1,0 +1,36 @@
+from,to,type,confidence,source,bidirectional,note
+OUT,F1,door,high,map,True,"Front door with porch, south wall"
+F1,F2,door,high,map,True,
+F1,F3,door,high,map,True,
+F1,F4,open,medium,Bar counter inside common room,True,
+F4,F5,door,medium,map,True,
+F3,ST3,secret_door,high,map+user,True,Secret door in room 3 to the hidden staircase
+ST3,C8,stairs,high,map+user,True,Staircase down to cellar room 8
+F1,U_H,stairs,medium,map,True,East stair beside rooms 2/3 rises to the hall's east end
+F5,U15,stairs,medium,map,True,West stair column
+F5,C1,stairs,medium,map,True,West stair column continues to the cellar
+U_H,U2,door,medium,map,True,
+U_H,U4,door,medium,map,True,
+U_H,U6,door,medium,map,True,
+U_H,U8,door,medium,map,True,
+U_H,U10,door,medium,map,True,
+U_H,U1,door,medium,map,True,
+U_H,U3,door,medium,map,True,
+U_H,U5,door,medium,map,True,
+U_H,U7,door,medium,map,True,
+U_H,U9,door,medium,map,True,
+U_H,U11,door,medium,map,True,
+U_H,U12,door,medium,map,True,
+U15,U14,door,medium,map,True,
+U15,U13,door,medium,map,True,
+U14,U13,door,low,map,True,
+U15,U_H,door,low,Door at the wing junction,True,
+C1,C2,open,medium,map,True,
+C1,C3,door,low,map,True,
+C1,C4,door,low,map,True,
+C3,C5,door,medium,map,True,
+C4,C5,door,medium,map,True,
+C5,C7,open,medium,Ashpit alcove in north wall,True,
+C5,C6,open,medium,Casks stand along the east end of the main cellar,True,
+C6,C8,secret_door,high,map+user,True,Secret door between the casks area and room 8
+C8,TUN,secret_door,medium,S at the east wall; dotted tunnel leads away off map,True,

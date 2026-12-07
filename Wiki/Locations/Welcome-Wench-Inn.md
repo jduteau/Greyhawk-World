@@ -9,12 +9,14 @@ region: "Village of Hommlet, Viscounty of Verbobonc"
 location_status: visited
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Inn of the Welcome Wench
 
 The primary social hub of [[Wiki/Locations/Village-of-Hommlet]], renowned for excellent food and drink across the region. Area 7 in the village. Three floors plus cellar, run by Ostler Gundigoot (F2, militia sergeant).
+
+Map: exits are in the `## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Overview
 
@@ -47,6 +49,48 @@ Gundigoot is sharp-eyed, judges character well, and talks freely while saying li
 - **Room 6 — Huge Casks:** Three great casks; one empty cask has a section that swings up for entry; a hidden catch opens the far end; a dagger blade in the proper crack opens a secret door in the fieldstone wall leading to room 8
 - **Room 7 — Ashpit:** Stone-walled; dead end deliberately included to frustrate searchers
 - **Room 8 — Disused Secret Room:** Former resistance HQ during Temple of Elemental Evil war; nearly soundproof (false basement crawl space between ceiling and inn floor); bunks along walls; stored arms: 12 long swords, 12 short swords, 12 daggers, 3 maces, 7 battleaxes, 3 hand axes, 20 javelins, 8 spears, 7 crossbows, 130 bolts, pole arms, plus bucklers, shields, helmets, 12 each leather jacks
+
+## Exits
+
+Node IDs: `F1`–`F5` first-floor rooms, `U1`–`U15` upper-floor rooms (`U_H` is the upper hallway), `C1`–`C8` cellar rooms, numbered as in the room lists above. Other nodes: `OUT` Outside (village crossroads side); `U_H` Upper hallway; `TUN` Secret tunnel (off map, east). `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- OUT ↔ F1 [door] — Front door with porch, south wall
+- F1 ↔ F2 [door]
+- F1 ↔ F3 [door]
+- F1 ↔ F4 [medium confidence] — Bar counter inside common room
+- F4 ↔ F5 [door, medium confidence]
+- F3 ↔ ST3 [secret door, gm_only] — Secret door in room 3 to the hidden staircase
+- ST3 ↔ C8 [stairs] — Staircase down to cellar room 8
+- F1 ↔ U_H [stairs, medium confidence] — East stair beside rooms 2/3 rises to the hall's east end
+- F5 ↔ U15 [stairs, medium confidence] — West stair column
+- F5 ↔ C1 [stairs, medium confidence] — West stair column continues to the cellar
+- U_H ↔ U2 [door, medium confidence]
+- U_H ↔ U4 [door, medium confidence]
+- U_H ↔ U6 [door, medium confidence]
+- U_H ↔ U8 [door, medium confidence]
+- U_H ↔ U10 [door, medium confidence]
+- U_H ↔ U1 [door, medium confidence]
+- U_H ↔ U3 [door, medium confidence]
+- U_H ↔ U5 [door, medium confidence]
+- U_H ↔ U7 [door, medium confidence]
+- U_H ↔ U9 [door, medium confidence]
+- U_H ↔ U11 [door, medium confidence]
+- U_H ↔ U12 [door, medium confidence]
+- U15 ↔ U14 [door, medium confidence]
+- U15 ↔ U13 [door, medium confidence]
+- U14 ↔ U13 [door, low confidence]
+- U15 ↔ U_H [door, low confidence] — Door at the wing junction
+- C1 ↔ C2 [medium confidence]
+- C1 ↔ C3 [door, low confidence]
+- C1 ↔ C4 [door, low confidence]
+- C3 ↔ C5 [door, medium confidence]
+- C4 ↔ C5 [door, medium confidence]
+- C5 ↔ C7 [medium confidence] — Ashpit alcove in north wall
+- C5 ↔ C6 [medium confidence] — Casks stand along the east end of the main cellar
+- C6 ↔ C8 [secret door, gm_only] — Secret door between the casks area and room 8
+- C8 ↔ TUN [secret door, gm_only, medium confidence] — S at the east wall; dotted tunnel leads away off map
+
+Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 

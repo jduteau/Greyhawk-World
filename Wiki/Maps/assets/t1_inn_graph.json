@@ -1,0 +1,514 @@
+{
+ "title": "T1 #7 Inn of the Welcome Wench",
+ "nodes": [
+  {
+   "id": "OUT",
+   "group": "out",
+   "name": "Outside (village crossroads side)",
+   "notes": ""
+  },
+  {
+   "id": "F1",
+   "group": "first",
+   "name": "1 Common Room",
+   "notes": ""
+  },
+  {
+   "id": "F2",
+   "group": "first",
+   "name": "2 Private Room (nobles)",
+   "notes": ""
+  },
+  {
+   "id": "F3",
+   "group": "first",
+   "name": "3 Private Room (Ostler)",
+   "notes": ""
+  },
+  {
+   "id": "F4",
+   "group": "first",
+   "name": "4 Bar",
+   "notes": ""
+  },
+  {
+   "id": "F5",
+   "group": "first",
+   "name": "5 Kitchen",
+   "notes": ""
+  },
+  {
+   "id": "U_H",
+   "group": "upper",
+   "name": "Upper hallway",
+   "notes": ""
+  },
+  {
+   "id": "U1",
+   "group": "upper",
+   "name": "1 Private Room (Zert)",
+   "notes": ""
+  },
+  {
+   "id": "U2",
+   "group": "upper",
+   "name": "2 Private Suite",
+   "notes": ""
+  },
+  {
+   "id": "U3",
+   "group": "upper",
+   "name": "3 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U4",
+   "group": "upper",
+   "name": "4 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U5",
+   "group": "upper",
+   "name": "5 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U6",
+   "group": "upper",
+   "name": "6 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U7",
+   "group": "upper",
+   "name": "7 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U8",
+   "group": "upper",
+   "name": "8 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U9",
+   "group": "upper",
+   "name": "9 Private Room",
+   "notes": ""
+  },
+  {
+   "id": "U10",
+   "group": "upper",
+   "name": "10 Dormitory",
+   "notes": ""
+  },
+  {
+   "id": "U11",
+   "group": "upper",
+   "name": "11 Spare Room",
+   "notes": ""
+  },
+  {
+   "id": "U12",
+   "group": "upper",
+   "name": "12 Serving Wenches' Room",
+   "notes": ""
+  },
+  {
+   "id": "U13",
+   "group": "upper",
+   "name": "13 Gundigoot's Children's Room",
+   "notes": ""
+  },
+  {
+   "id": "U14",
+   "group": "upper",
+   "name": "14 Gundigoot's Chamber",
+   "notes": ""
+  },
+  {
+   "id": "U15",
+   "group": "upper",
+   "name": "15 Parlor",
+   "notes": ""
+  },
+  {
+   "id": "C1",
+   "group": "cellar",
+   "name": "1 Storage Area",
+   "notes": ""
+  },
+  {
+   "id": "C2",
+   "group": "cellar",
+   "name": "2 Summer Kitchen",
+   "notes": ""
+  },
+  {
+   "id": "C3",
+   "group": "cellar",
+   "name": "3 Locked Storage (well)",
+   "notes": ""
+  },
+  {
+   "id": "C4",
+   "group": "cellar",
+   "name": "4 Locked Storage (wine cellar)",
+   "notes": ""
+  },
+  {
+   "id": "C5",
+   "group": "cellar",
+   "name": "5 Main Cellar",
+   "notes": ""
+  },
+  {
+   "id": "C6",
+   "group": "cellar",
+   "name": "6 Huge Casks",
+   "notes": ""
+  },
+  {
+   "id": "C7",
+   "group": "cellar",
+   "name": "7 Ashpit",
+   "notes": ""
+  },
+  {
+   "id": "C8",
+   "group": "cellar",
+   "name": "8 Disused Secret Room",
+   "notes": ""
+  },
+  {
+   "id": "ST3",
+   "group": "first",
+   "name": "Secret staircase (room 3 to cellar 8)",
+   "notes": ""
+  },
+  {
+   "id": "TUN",
+   "group": "cellar",
+   "name": "Secret tunnel (off map, east)",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "OUT",
+   "to": "F1",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Front door with porch, south wall"
+  },
+  {
+   "from": "F1",
+   "to": "F2",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F1",
+   "to": "F3",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F1",
+   "to": "F4",
+   "type": "open",
+   "confidence": "medium",
+   "source": "Bar counter inside common room",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F4",
+   "to": "F5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F3",
+   "to": "ST3",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Secret door in room 3 to the hidden staircase"
+  },
+  {
+   "from": "ST3",
+   "to": "C8",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Staircase down to cellar room 8"
+  },
+  {
+   "from": "F1",
+   "to": "U_H",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "East stair beside rooms 2/3 rises to the hall's east end"
+  },
+  {
+   "from": "F5",
+   "to": "U15",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "West stair column"
+  },
+  {
+   "from": "F5",
+   "to": "C1",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "West stair column continues to the cellar"
+  },
+  {
+   "from": "U_H",
+   "to": "U2",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U4",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U6",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U8",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U10",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U1",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U3",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U7",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U9",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U11",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U_H",
+   "to": "U12",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U15",
+   "to": "U14",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U15",
+   "to": "U13",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U14",
+   "to": "U13",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U15",
+   "to": "U_H",
+   "type": "door",
+   "confidence": "low",
+   "source": "Door at the wing junction",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C1",
+   "to": "C2",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C1",
+   "to": "C3",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C1",
+   "to": "C4",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C3",
+   "to": "C5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C4",
+   "to": "C5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C5",
+   "to": "C7",
+   "type": "open",
+   "confidence": "medium",
+   "source": "Ashpit alcove in north wall",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C5",
+   "to": "C6",
+   "type": "open",
+   "confidence": "medium",
+   "source": "Casks stand along the east end of the main cellar",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C6",
+   "to": "C8",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Secret door between the casks area and room 8"
+  },
+  {
+   "from": "C8",
+   "to": "TUN",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "S at the east wall; dotted tunnel leads away off map",
+   "bidirectional": true,
+   "note": ""
+  }
+ ]
+}

@@ -9,12 +9,14 @@ region: "Village of Hommlet, Viscounty of Verbobonc"
 location_status: visited
 layer: campaign
 created: 2026-04-25
-updated: 2026-05-03
+updated: 2026-12-06
 ---
 
 # Church of St. Cuthbert
 
 The Church of St. Cuthbert in [[Wiki/Locations/Village-of-Hommlet]] (area 20). Built by the Viscount of Verbobonc in honor of the Archcleric of Veluna's aid in the war against the Temple of Elemental Evil. A new, well-constructed edifice.
+
+Map: exits are in the `## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Overview
 
@@ -42,6 +44,31 @@ The spiritual center of the St. Cuthbert congregation in Hommlet. Newly built. A
 - **Room 13 — Calmert's Chambers:** Quarters for Calmert and any other underpriests. Many bell-ropes with colored beads hang from the center — these operate the collection of bells, chimes, and gongs in the tower above (30' higher). Must be sounded at dawn, noon, dusk, and during Godsday services in specific melodies. One large black bead is actually a lump of platinum (10 gp) — Calmert's entire personal wealth.
 - **Room 14 — Chief Priest's Chamber:** Comfortably furnished. **Terjon's:** locked iron coffer under the bed holds church funds (16 pp, 102 gp, 88 ep, 317 sp, 546 cp). **Y'dey's hidden cache:** fireplace mantle lifts to reveal compartments with a bronze neck chain set with 6 × 1,000 gp rubies + amber cudgel pendant (10,000 gp total), +1 mace, and a scroll of protection from demons. Only Y'dey knows this cache exists.
 - **Room 15 — Balcony:** ~15' above the main hall floor; the chief cleric delivers weekly sermons from here.
+
+## Exits
+
+Node IDs: `M1`–`M5` main floor, `L6`–`L10` lower floor, `U11`–`U15` upper floor; numbers match the church's room numbering. Other nodes: `OUT` Outside. `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- OUT ↔ M1 [door] — Door at south end of the hall
+- OUT ↔ M4 [door, medium confidence]
+- OUT ↔ M5 [door, medium confidence]
+- M1 ↔ M2
+- M2 ↔ M3 [curtain] — Green velvet drape screens the sanctuary
+- M2 ↔ M4 [door]
+- M2 ↔ M5 [door]
+- M4 ↔ L6 [stairs, medium confidence] — Stairs down in SW corner of study
+- M5 ↔ U11 [stairs, medium confidence] — Stairs up in NW corner of vestry
+- L6 ↔ L7 — Opening
+- L8 ↔ L7 — Opening
+- L6 ↔ L9 — 6 opens off 9
+- L8 ↔ L9 — 8 opens off 9
+- L9 ↔ L10 [door] — Cell doors bolt from outside
+- U11 ↔ U12 [door, medium confidence]
+- U12 ↔ U13 [door, medium confidence]
+- U12 ↔ U14 [door, medium confidence]
+- U12 ↔ U15 [door, medium confidence]
+
+Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 

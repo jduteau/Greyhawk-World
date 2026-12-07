@@ -16,6 +16,8 @@ updated: 2026-04-25
 
 A ruined fortified warpost of the Temple of Elemental Evil, located 2–3 miles from [[Wiki/Locations/Village-of-Hommlet]] along an overgrown, seldom-used track (area 33 on the village map). The primary dungeon location for [[Wiki/Modules/T1-Village-of-Hommlet]].
 
+Map: [[Wiki/Maps/Moat-House-Map]] (room-level exits for the upper and dungeon levels).
+
 ## Overview
 
 The Moat House served as an advance warning post and staging area during the Temple of Elemental Evil's campaign of conquest. After the Temple's defeat it was abandoned and fell into ruin. The surrounding moat still holds water and is home to dangerous creatures. The structure has two levels: a ruined ground-level fortress and a dungeon level beneath.

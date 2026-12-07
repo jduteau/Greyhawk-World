@@ -1,0 +1,208 @@
+{
+ "title": "T1 #31 Guard Tower (Burne and Rufus)",
+ "nodes": [
+  {
+   "id": "OUT",
+   "group": "out",
+   "name": "Outside (drawbridge side)",
+   "notes": ""
+  },
+  {
+   "id": "CAVE",
+   "group": "out",
+   "name": "Natural cave beyond cellar (secret door)",
+   "notes": ""
+  },
+  {
+   "id": "T1",
+   "group": "hall",
+   "name": "1 Main Hall",
+   "notes": ""
+  },
+  {
+   "id": "T2",
+   "group": "lower",
+   "name": "2 Lower Level",
+   "notes": ""
+  },
+  {
+   "id": "T3",
+   "group": "cellar",
+   "name": "3 Dungeon / Cellar Level (cells)",
+   "notes": ""
+  },
+  {
+   "id": "T4",
+   "group": "upper",
+   "name": "4 Hall and Ladderway",
+   "notes": ""
+  },
+  {
+   "id": "T5",
+   "group": "upper",
+   "name": "5 Rufus' Chamber",
+   "notes": ""
+  },
+  {
+   "id": "T6",
+   "group": "upper",
+   "name": "6 Burne's Chamber",
+   "notes": ""
+  },
+  {
+   "id": "T7",
+   "group": "parapet",
+   "name": "7 Hall (parapet level)",
+   "notes": ""
+  },
+  {
+   "id": "T8",
+   "group": "parapet",
+   "name": "8 Mercenary Captain's Room",
+   "notes": ""
+  },
+  {
+   "id": "T9",
+   "group": "parapet",
+   "name": "9 Mercenary Lieutenant's Room",
+   "notes": ""
+  },
+  {
+   "id": "T10",
+   "group": "turret",
+   "name": "10 Top Level of Turret",
+   "notes": ""
+  },
+  {
+   "id": "T11",
+   "group": "turret",
+   "name": "11 Turret Roof",
+   "notes": ""
+  },
+  {
+   "id": "PAR",
+   "group": "parapet",
+   "name": "Parapet walk (open, with ballistae)",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "OUT",
+   "to": "T1",
+   "type": "door",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Entry via drawbridge"
+  },
+  {
+   "from": "T1",
+   "to": "T2",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T2",
+   "to": "T3",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T1",
+   "to": "T4",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T4",
+   "to": "T5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T4",
+   "to": "T6",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T4",
+   "to": "T7",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text+user",
+   "bidirectional": true,
+   "note": "Ladder from 4 to 7 (kept as stairs)"
+  },
+  {
+   "from": "T7",
+   "to": "T8",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T7",
+   "to": "T9",
+   "type": "door",
+   "confidence": "medium",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Iron door"
+  },
+  {
+   "from": "T7",
+   "to": "PAR",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "T7",
+   "to": "T10",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "user",
+   "bidirectional": true,
+   "note": "Ladder from 7 to 10 (kept as stairs)"
+  },
+  {
+   "from": "T10",
+   "to": "T11",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text+user",
+   "bidirectional": true,
+   "note": "Ladder from 10 to 11 (kept as stairs)"
+  },
+  {
+   "from": "T3",
+   "to": "CAVE",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "S marker at the NW end of the cellar"
+  }
+ ]
+}

@@ -1,0 +1,706 @@
+{
+ "title": "T1 Village of Hommlet (map pages 2 and 24)",
+ "nodes": [
+  {
+   "id": "V1",
+   "group": "building",
+   "name": "1 Farmer (prosperous cottage, large barn)",
+   "notes": ""
+  },
+  {
+   "id": "V2",
+   "group": "building",
+   "name": "2 Farmer (modest farmhouse and barn)",
+   "notes": ""
+  },
+  {
+   "id": "V3",
+   "group": "building",
+   "name": "3 Woodcutter's cottage",
+   "notes": ""
+  },
+  {
+   "id": "V4",
+   "group": "building",
+   "name": "4 Farmer (well-kept farm)",
+   "notes": ""
+  },
+  {
+   "id": "V5",
+   "group": "building",
+   "name": "5 Farmer (prosperous farmhouse, widower)",
+   "notes": ""
+  },
+  {
+   "id": "V6",
+   "group": "building",
+   "name": "6 Leatherworker",
+   "notes": ""
+  },
+  {
+   "id": "V7",
+   "group": "building",
+   "name": "7 Inn of the Welcome Wench",
+   "notes": ""
+  },
+  {
+   "id": "V8",
+   "group": "building",
+   "name": "8 Blacksmith",
+   "notes": ""
+  },
+  {
+   "id": "V9",
+   "group": "building",
+   "name": "9 Village Hall",
+   "notes": ""
+  },
+  {
+   "id": "V10",
+   "group": "building",
+   "name": "10 Weaver",
+   "notes": ""
+  },
+  {
+   "id": "V11",
+   "group": "building",
+   "name": "11 Tailor",
+   "notes": ""
+  },
+  {
+   "id": "V12",
+   "group": "building",
+   "name": "12 Farmer",
+   "notes": ""
+  },
+  {
+   "id": "V13",
+   "group": "building",
+   "name": "13 Trader / Traders' Establishment",
+   "notes": ""
+  },
+  {
+   "id": "V14",
+   "group": "building",
+   "name": "14 Teamster",
+   "notes": ""
+  },
+  {
+   "id": "V15",
+   "group": "building",
+   "name": "15 Jewels and Money Changer",
+   "notes": ""
+  },
+  {
+   "id": "V16",
+   "group": "building",
+   "name": "16 Cabinet Maker and Limner",
+   "notes": ""
+  },
+  {
+   "id": "V17",
+   "group": "building",
+   "name": "17 Potter",
+   "notes": ""
+  },
+  {
+   "id": "V18",
+   "group": "building",
+   "name": "18 Brewer",
+   "notes": ""
+  },
+  {
+   "id": "V19",
+   "group": "building",
+   "name": "19 Herdsman",
+   "notes": ""
+  },
+  {
+   "id": "V20",
+   "group": "building",
+   "name": "20 Church of St. Cuthbert",
+   "notes": ""
+  },
+  {
+   "id": "V21",
+   "group": "building",
+   "name": "21 Farmer (cheese)",
+   "notes": ""
+  },
+  {
+   "id": "V22",
+   "group": "building",
+   "name": "22 Miller (mill and home)",
+   "notes": ""
+  },
+  {
+   "id": "V23",
+   "group": "building",
+   "name": "23 Farmer (reclusive)",
+   "notes": ""
+  },
+  {
+   "id": "V24",
+   "group": "building",
+   "name": "24 The Grove (Druid)",
+   "notes": ""
+  },
+  {
+   "id": "V25",
+   "group": "building",
+   "name": "25 Herdsman (large barn)",
+   "notes": ""
+  },
+  {
+   "id": "V26",
+   "group": "building",
+   "name": "26 Wheel and Wainwright",
+   "notes": ""
+  },
+  {
+   "id": "V27",
+   "group": "building",
+   "name": "27 Village Elder (walled manor)",
+   "notes": ""
+  },
+  {
+   "id": "V28",
+   "group": "building",
+   "name": "28 Carpenter",
+   "notes": ""
+  },
+  {
+   "id": "V29",
+   "group": "building",
+   "name": "29 Stonemason",
+   "notes": ""
+  },
+  {
+   "id": "V30",
+   "group": "building",
+   "name": "30 Castle site (double fieldstone walls)",
+   "notes": ""
+  },
+  {
+   "id": "V31",
+   "group": "building",
+   "name": "31 Guard Tower (Burne and Rufus)",
+   "notes": ""
+  },
+  {
+   "id": "V32",
+   "group": "building",
+   "name": "32 Tents and wattle huts",
+   "notes": ""
+  },
+  {
+   "id": "V33",
+   "group": "building",
+   "name": "33 Overgrown track",
+   "notes": ""
+  },
+  {
+   "id": "XR",
+   "group": "road",
+   "name": "Main crossroads (Inn / Blacksmith)",
+   "notes": ""
+  },
+  {
+   "id": "RN",
+   "group": "road",
+   "name": "North road",
+   "notes": ""
+  },
+  {
+   "id": "RF",
+   "group": "road",
+   "name": "North road fork (NW road / teamster road)",
+   "notes": ""
+  },
+  {
+   "id": "RNW",
+   "group": "road",
+   "name": "NW road (trader, jeweler, church)",
+   "notes": ""
+  },
+  {
+   "id": "RW",
+   "group": "road",
+   "name": "West lane (cabinet maker, brewer)",
+   "notes": ""
+  },
+  {
+   "id": "RS",
+   "group": "road",
+   "name": "South road",
+   "notes": ""
+  },
+  {
+   "id": "RSW",
+   "group": "road",
+   "name": "South-west road fork",
+   "notes": ""
+  },
+  {
+   "id": "RE",
+   "group": "road",
+   "name": "East road",
+   "notes": ""
+  },
+  {
+   "id": "OFF_E",
+   "group": "offmap",
+   "name": "Off map east: road to Nyr Dyv and the Temple",
+   "notes": ""
+  },
+  {
+   "id": "OFF_S",
+   "group": "offmap",
+   "name": "Off map south: road south",
+   "notes": ""
+  },
+  {
+   "id": "OFF_W",
+   "group": "offmap",
+   "name": "Off map west/south-west: road west",
+   "notes": ""
+  },
+  {
+   "id": "OFF_NW",
+   "group": "offmap",
+   "name": "Off map north-west: road along the stream",
+   "notes": ""
+  },
+  {
+   "id": "OFF_MOAT",
+   "group": "offmap",
+   "name": "Off map: overgrown track continues about 2-3 miles through hills and bogs to the Moathouse",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "XR",
+   "to": "RN",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RN",
+   "to": "RF",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RF",
+   "to": "RNW",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "XR",
+   "to": "RS",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RS",
+   "to": "RSW",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "XR",
+   "to": "RE",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RNW",
+   "to": "RW",
+   "type": "road",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Branch to west lane inferred"
+  },
+  {
+   "from": "RE",
+   "to": "OFF_E",
+   "type": "road",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Labelled TO NYR DYV & THE TEMPLE"
+  },
+  {
+   "from": "RS",
+   "to": "OFF_S",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RSW",
+   "to": "OFF_W",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RNW",
+   "to": "OFF_NW",
+   "type": "road",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V7",
+   "to": "XR",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V8",
+   "to": "XR",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V6",
+   "to": "XR",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V9",
+   "to": "RN",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V10",
+   "to": "RN",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V11",
+   "to": "RN",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V12",
+   "to": "RN",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V13",
+   "to": "RF",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V13",
+   "to": "RNW",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V15",
+   "to": "RNW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V17",
+   "to": "RNW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V20",
+   "to": "RNW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V16",
+   "to": "RW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V18",
+   "to": "RW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V19",
+   "to": "RNW",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Cottage west of the stream near the NW road"
+  },
+  {
+   "from": "V5",
+   "to": "RS",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "On a lane west of the south road"
+  },
+  {
+   "from": "V4",
+   "to": "RS",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V1",
+   "to": "RS",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V2",
+   "to": "RSW",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V3",
+   "to": "RSW",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Footpath to the woodcutter"
+  },
+  {
+   "from": "V26",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V25",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V28",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V29",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V27",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Walled manor reached by a lane south to the road"
+  },
+  {
+   "from": "V32",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V30",
+   "to": "RE",
+   "type": "frontage",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V31",
+   "to": "V30",
+   "type": "frontage",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Tower stands within the castle works"
+  },
+  {
+   "from": "V14",
+   "to": "RF",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Teamster at the north end of the road"
+  },
+  {
+   "from": "V14",
+   "to": "V21",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Road/stream track running north-east"
+  },
+  {
+   "from": "V21",
+   "to": "V22",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V22",
+   "to": "V23",
+   "type": "road",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V24",
+   "to": "V25",
+   "type": "path",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Grove reached by path from the south part of the village"
+  },
+  {
+   "from": "V24",
+   "to": "RS",
+   "type": "path",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "V33",
+   "to": "RE",
+   "type": "track",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Overgrown track leads to the Moathouse area"
+  },
+  {
+   "from": "V33",
+   "to": "OFF_MOAT",
+   "type": "track",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Track leads off into rugged hills and scrub, 2-3 miles to the ruined moat house"
+  }
+ ]
+}

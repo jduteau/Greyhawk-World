@@ -1,0 +1,265 @@
+{
+ "title": "T1 #20 Church of St. Cuthbert",
+ "nodes": [
+  {
+   "id": "OUT",
+   "group": "out",
+   "name": "Outside",
+   "notes": ""
+  },
+  {
+   "id": "M1",
+   "group": "main",
+   "name": "1 Hall",
+   "notes": ""
+  },
+  {
+   "id": "M2",
+   "group": "main",
+   "name": "2 Processional",
+   "notes": ""
+  },
+  {
+   "id": "M3",
+   "group": "main",
+   "name": "3 Altar and Sanctuary",
+   "notes": ""
+  },
+  {
+   "id": "M4",
+   "group": "main",
+   "name": "4 Study and Audience Chamber",
+   "notes": ""
+  },
+  {
+   "id": "M5",
+   "group": "main",
+   "name": "5 Vestry",
+   "notes": ""
+  },
+  {
+   "id": "L6",
+   "group": "lower",
+   "name": "6 Church Kitchen",
+   "notes": ""
+  },
+  {
+   "id": "L7",
+   "group": "lower",
+   "name": "7 Meditation Room",
+   "notes": ""
+  },
+  {
+   "id": "L8",
+   "group": "lower",
+   "name": "8 Exercise Room",
+   "notes": ""
+  },
+  {
+   "id": "L9",
+   "group": "lower",
+   "name": "9 Sacred Trophies Gallery",
+   "notes": ""
+  },
+  {
+   "id": "L10",
+   "group": "lower",
+   "name": "10 Cells",
+   "notes": ""
+  },
+  {
+   "id": "U11",
+   "group": "upper",
+   "name": "11 Church Library",
+   "notes": ""
+  },
+  {
+   "id": "U12",
+   "group": "upper",
+   "name": "12 Upper Hall",
+   "notes": ""
+  },
+  {
+   "id": "U13",
+   "group": "upper",
+   "name": "13 Assistant Cleric's Chambers (tower)",
+   "notes": ""
+  },
+  {
+   "id": "U14",
+   "group": "upper",
+   "name": "14 Chief Priest's Chamber",
+   "notes": ""
+  },
+  {
+   "id": "U15",
+   "group": "upper",
+   "name": "15 Balcony (overlooks hall 1, no path down)",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "OUT",
+   "to": "M1",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door at south end of the hall"
+  },
+  {
+   "from": "OUT",
+   "to": "M4",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OUT",
+   "to": "M5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "M1",
+   "to": "M2",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "M2",
+   "to": "M3",
+   "type": "curtain",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Green velvet drape screens the sanctuary"
+  },
+  {
+   "from": "M2",
+   "to": "M4",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "M2",
+   "to": "M5",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "M4",
+   "to": "L6",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Stairs down in SW corner of study"
+  },
+  {
+   "from": "M5",
+   "to": "U11",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Stairs up in NW corner of vestry"
+  },
+  {
+   "from": "L6",
+   "to": "L7",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Opening"
+  },
+  {
+   "from": "L8",
+   "to": "L7",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Opening"
+  },
+  {
+   "from": "L6",
+   "to": "L9",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "6 opens off 9"
+  },
+  {
+   "from": "L8",
+   "to": "L9",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "8 opens off 9"
+  },
+  {
+   "from": "L9",
+   "to": "L10",
+   "type": "door",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Cell doors bolt from outside"
+  },
+  {
+   "from": "U11",
+   "to": "U12",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U12",
+   "to": "U13",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U12",
+   "to": "U14",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "U12",
+   "to": "U15",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  }
+ ]
+}

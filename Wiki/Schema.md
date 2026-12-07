@@ -611,7 +611,9 @@ covers: "[[Wiki/Locations/...]]"
 
 - Room-level exits go in an `## Exits` section on the Location page itself
   (one lair, one building), so a lookup needs one page, not two.
-- Overview, image and low-confidence maps get a page in `Wiki/Maps`.
+- Overview, image and low-confidence maps get a page in `Wiki/Maps`. So do
+  exits that would push the Location page over the 2,000-word advisory
+  (e.g., Moat House); the Location page then carries a `Map:` link.
 - Each Location with a map links to it with a `Map:` line near the top;
   each Map page links back to its Location in `covers` and the body.
 
@@ -619,7 +621,7 @@ covers: "[[Wiki/Locations/...]]"
 `A → B` for one-way, with `[type]` only when not a plain opening, and
 `confidence` only when below high. Types: open, door, door locked,
 door barred, door bolted, secret door, stairs, slope, trap, curtain,
-blocked, walkway. Secret doors carry `gm_only`. Unnumbered map features
+blocked, walkway, road, frontage, path, track. Secret doors carry `gm_only`. Unnumbered map features
 (`B_slope`, `A_cor`) are explained in a legend line.
 
 **Campaign overrides:** when play changes a connection (collapsed passage,

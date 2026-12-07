@@ -1,0 +1,898 @@
+{
+ "title": "T1 Ruins of the Moathouse (surface and dungeon level)",
+ "nodes": [
+  {
+   "id": "SOUT",
+   "group": "out",
+   "name": "Outside the moathouse (south approach)",
+   "notes": ""
+  },
+  {
+   "id": "S1",
+   "group": "surface",
+   "name": "1 Moat pools (6 giant frogs)",
+   "notes": ""
+  },
+  {
+   "id": "S2",
+   "group": "surface",
+   "name": "2 Rotting Drawbridge",
+   "notes": ""
+  },
+  {
+   "id": "S3",
+   "group": "surface",
+   "name": "3 Broken Gates",
+   "notes": ""
+  },
+  {
+   "id": "SC",
+   "group": "surface",
+   "name": "Inner courtyard (open ground)",
+   "notes": ""
+  },
+  {
+   "id": "S4",
+   "group": "surface",
+   "name": "4 Tower, upper part collapsed (huge spider)",
+   "notes": ""
+  },
+  {
+   "id": "S5",
+   "group": "surface",
+   "name": "5 Littered Steps to the house",
+   "notes": ""
+  },
+  {
+   "id": "S6",
+   "group": "surface",
+   "name": "6 Great Hall",
+   "notes": ""
+  },
+  {
+   "id": "S7",
+   "group": "surface",
+   "name": "7 Black Chamber (brigands)",
+   "notes": ""
+  },
+  {
+   "id": "S8",
+   "group": "surface",
+   "name": "8 Stairway Up (collapsed)",
+   "notes": ""
+  },
+  {
+   "id": "S9",
+   "group": "surface",
+   "name": "9 Littered Room (old conference chamber)",
+   "notes": ""
+  },
+  {
+   "id": "S10",
+   "group": "surface",
+   "name": "10 Empty Bed Chamber",
+   "notes": ""
+  },
+  {
+   "id": "S11",
+   "group": "surface",
+   "name": "11 Salon (bats)",
+   "notes": ""
+  },
+  {
+   "id": "S12",
+   "group": "surface",
+   "name": "12 Ruined south corridor (reptile lair)",
+   "notes": ""
+  },
+  {
+   "id": "S13",
+   "group": "surface",
+   "name": "13 Storeroom and Stairway to Dungeon (13 giant rats)",
+   "notes": ""
+  },
+  {
+   "id": "S14",
+   "group": "surface",
+   "name": "14 Empty Trophy Room",
+   "notes": ""
+  },
+  {
+   "id": "S15",
+   "group": "surface",
+   "name": "15 Empty Room (majordomo)",
+   "notes": ""
+  },
+  {
+   "id": "S16",
+   "group": "surface",
+   "name": "16 Deserted Kitchen (giant tick)",
+   "notes": ""
+  },
+  {
+   "id": "S17",
+   "group": "surface",
+   "name": "17 Partially Collapsed Chamber (giant lizard)",
+   "notes": ""
+  },
+  {
+   "id": "SPE",
+   "group": "surface",
+   "name": "Passage east of rooms 9/10",
+   "notes": ""
+  },
+  {
+   "id": "OFFTR",
+   "group": "out",
+   "name": "Off map: overgrown track back toward Hommlet (village area 33)",
+   "notes": ""
+  },
+  {
+   "id": "SESC",
+   "group": "out",
+   "name": "Ruined SE wall and moat stepping stones (brigand escape)",
+   "notes": ""
+  },
+  {
+   "id": "D1",
+   "group": "dungeon",
+   "name": "1 Old storage and armory (green slime over stairs)",
+   "notes": ""
+  },
+  {
+   "id": "D2",
+   "group": "dungeon",
+   "name": "2 Locked store (shields, leather armor)",
+   "notes": ""
+  },
+  {
+   "id": "D3",
+   "group": "dungeon",
+   "name": "3 Locked store (spears, black capes)",
+   "notes": ""
+  },
+  {
+   "id": "D4",
+   "group": "dungeon",
+   "name": "4 Corridor lined with cells (12 zombies)",
+   "notes": ""
+  },
+  {
+   "id": "D5",
+   "group": "dungeon",
+   "name": "5 Torture Chamber",
+   "notes": ""
+  },
+  {
+   "id": "D5S",
+   "group": "dungeon",
+   "name": "Secret pillar shaft (30 ft, iron rungs)",
+   "notes": ""
+  },
+  {
+   "id": "DPASS",
+   "group": "dungeon",
+   "name": "Subterranean passage (dotted)",
+   "notes": ""
+  },
+  {
+   "id": "D6",
+   "group": "dungeon",
+   "name": "6 Littered Storeroom",
+   "notes": ""
+  },
+  {
+   "id": "D7",
+   "group": "dungeon",
+   "name": "7 Lubash the ogre's room",
+   "notes": ""
+  },
+  {
+   "id": "D8",
+   "group": "dungeon",
+   "name": "8 Heavily barred pantry (prisoners)",
+   "notes": ""
+  },
+  {
+   "id": "DSS",
+   "group": "dungeon",
+   "name": "10 ft square room (secret doors to 7 and to stairs)",
+   "notes": ""
+  },
+  {
+   "id": "DST",
+   "group": "dungeon",
+   "name": "Stairs down to trap corridor 9 (behind secret door)",
+   "notes": ""
+  },
+  {
+   "id": "S7ST",
+   "group": "surface",
+   "name": "Stairs down from Black Chamber (behind secret door)",
+   "notes": ""
+  },
+  {
+   "id": "D9",
+   "group": "dungeon",
+   "name": "9 Trap corridor (iron grate falls)",
+   "notes": ""
+  },
+  {
+   "id": "D9W",
+   "group": "dungeon",
+   "name": "9 Winch room (secret, hauls grate up)",
+   "notes": ""
+  },
+  {
+   "id": "DJW",
+   "group": "dungeon",
+   "name": "Winding passages (south-west of trap)",
+   "notes": ""
+  },
+  {
+   "id": "DJE",
+   "group": "dungeon",
+   "name": "Zigzag passage east of trap",
+   "notes": ""
+  },
+  {
+   "id": "DHUB",
+   "group": "dungeon",
+   "name": "Junction chamber (false door in south wall)",
+   "notes": ""
+  },
+  {
+   "id": "D10",
+   "group": "dungeon",
+   "name": "10 Bugbear chamber (6 bugbears)",
+   "notes": ""
+  },
+  {
+   "id": "D11A",
+   "group": "dungeon",
+   "name": "North chamber with false door (west of 10)",
+   "notes": ""
+  },
+  {
+   "id": "DFA",
+   "group": "dungeon",
+   "name": "11 False door (north chamber)",
+   "notes": ""
+  },
+  {
+   "id": "DFB",
+   "group": "dungeon",
+   "name": "11 False door (junction chamber)",
+   "notes": ""
+  },
+  {
+   "id": "D12",
+   "group": "dungeon",
+   "name": "12 Gnoll chamber (9 gnolls)",
+   "notes": ""
+  },
+  {
+   "id": "DCS",
+   "group": "dungeon",
+   "name": "Junction south of chamber (to 14 and stairs to 13)",
+   "notes": ""
+  },
+  {
+   "id": "DNOOK",
+   "group": "dungeon",
+   "name": "10 ft square dead end (behind left door)",
+   "notes": ""
+  },
+  {
+   "id": "DDG",
+   "group": "dungeon",
+   "name": "Diagonal passage to exit",
+   "notes": ""
+  },
+  {
+   "id": "D13",
+   "group": "dungeon",
+   "name": "13 Crayfish pool",
+   "notes": ""
+  },
+  {
+   "id": "D14",
+   "group": "dungeon",
+   "name": "14 Burial Crypts (4 ghouls)",
+   "notes": ""
+  },
+  {
+   "id": "DA",
+   "group": "dungeon",
+   "name": "A Ghoul den",
+   "notes": ""
+  },
+  {
+   "id": "DB",
+   "group": "dungeon",
+   "name": "B Warren of small burrows (unmappable)",
+   "notes": ""
+  },
+  {
+   "id": "D15",
+   "group": "dungeon",
+   "name": "15 Guard passage (6 guardsmen at X posts)",
+   "notes": ""
+  },
+  {
+   "id": "D16",
+   "group": "dungeon",
+   "name": "16 Guard post chamber (sergeant)",
+   "notes": ""
+  },
+  {
+   "id": "D17",
+   "group": "dungeon",
+   "name": "17 Guards barracks (12 guards, 2 sergeants, lieutenant)",
+   "notes": ""
+  },
+  {
+   "id": "D18",
+   "group": "dungeon",
+   "name": "18 Chamber of the New Master (Lareth)",
+   "notes": ""
+  },
+  {
+   "id": "DOUT",
+   "group": "out",
+   "name": "OUT: exit passage leading east off map",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "SOUT",
+   "to": "S1",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SOUT",
+   "to": "OFFTR",
+   "type": "track",
+   "confidence": "high",
+   "source": "text+user",
+   "bidirectional": true,
+   "note": "Overgrown track through thickets and bogs, about 2-3 miles to the village (area 33)"
+  },
+  {
+   "from": "SOUT",
+   "to": "S2",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S2",
+   "to": "S3",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Strong enough for a man, 50% a horse breaks through"
+  },
+  {
+   "from": "S3",
+   "to": "SC",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "One door hanging, other wedged shut from inside; boot prints lead to 5"
+  },
+  {
+   "from": "SC",
+   "to": "S4",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S5",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S5",
+   "to": "S6",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Doors at head of stairs are broken"
+  },
+  {
+   "from": "S6",
+   "to": "S7",
+   "type": "door_barred",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Repaired heavy door; can be barred and bolted"
+  },
+  {
+   "from": "S6",
+   "to": "S13",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S6",
+   "to": "SPE",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SPE",
+   "to": "S8",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SPE",
+   "to": "S11",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SPE",
+   "to": "S9",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SPE",
+   "to": "S10",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S9",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S10",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S12",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S17",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S15",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "SC",
+   "to": "S14",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S17",
+   "to": "S16",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S16",
+   "to": "S15",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "S7",
+   "to": "SESC",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Ruined wall and stepping stones across the moat in the SE corner"
+  },
+  {
+   "from": "S7",
+   "to": "S7ST",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "text+user",
+   "bidirectional": true,
+   "note": "Secret door in the Black Chamber; brigands are unaware of it"
+  },
+  {
+   "from": "S7ST",
+   "to": "DSS",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "user",
+   "bidirectional": true,
+   "note": "Stairs lead down to the 10 ft square room"
+  },
+  {
+   "from": "S13",
+   "to": "D1",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Stairway to dungeon; rats on and around it; ring on fifth stair"
+  },
+  {
+   "from": "D1",
+   "to": "D2",
+   "type": "door_locked",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Hidden behind rubble at west end; needs 50 points of damage"
+  },
+  {
+   "from": "D1",
+   "to": "D3",
+   "type": "door_locked",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "As room 2"
+  },
+  {
+   "from": "D1",
+   "to": "D4",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D4",
+   "to": "D5",
+   "type": "open",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Zombies try to drive intruders into 5"
+  },
+  {
+   "from": "D5",
+   "to": "D5S",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Secret door in the pillar; 4 in 6 to find if the blood trail is noted"
+  },
+  {
+   "from": "D5S",
+   "to": "DPASS",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "DPASS",
+   "to": "D14",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "S symbol at the crypt end"
+  },
+  {
+   "from": "D1",
+   "to": "D6",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D6",
+   "to": "D7",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D7",
+   "to": "D8",
+   "type": "door_barred",
+   "confidence": "high",
+   "source": "text+map",
+   "bidirectional": true,
+   "note": "Heavily barred oak door; ogre tosses wounded/prisoners in"
+  },
+  {
+   "from": "D7",
+   "to": "DSS",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Secret door from the ogre room"
+  },
+  {
+   "from": "DSS",
+   "to": "DST",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Second secret door, to stairs down"
+  },
+  {
+   "from": "DST",
+   "to": "D9",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D9",
+   "to": "D9W",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Leads to the winch that hauls the grate back up"
+  },
+  {
+   "from": "D9",
+   "to": "DJW",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D9",
+   "to": "DJE",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "DJW",
+   "to": "DHUB",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "DHUB",
+   "to": "D12",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "DJE",
+   "to": "D11A",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D11A",
+   "to": "D10",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D11A",
+   "to": "DFA",
+   "type": "blocked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "False door; pulling it open drops the grate at 9"
+  },
+  {
+   "from": "DHUB",
+   "to": "DFB",
+   "type": "blocked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "False door (also triggers the grate)"
+  },
+  {
+   "from": "DHUB",
+   "to": "DCS",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Right-hand south door; user-confirmed"
+  },
+  {
+   "from": "DHUB",
+   "to": "DNOOK",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "Left-hand south door leads only to a 10 ft square; user-confirmed"
+  },
+  {
+   "from": "DCS",
+   "to": "DDG",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "DCS",
+   "to": "D13",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "User-confirmed stairs to 13"
+  },
+  {
+   "from": "DCS",
+   "to": "D14",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+user",
+   "bidirectional": true,
+   "note": "User-confirmed: junction leads to 14"
+  },
+  {
+   "from": "D14",
+   "to": "DA",
+   "type": "open",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Earth tunnel from a broken-out crypt back"
+  },
+  {
+   "from": "DA",
+   "to": "DB",
+   "type": "open",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Burrows begin here; 400 ft beyond map exits to briars outside"
+  },
+  {
+   "from": "DDG",
+   "to": "D15",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D15",
+   "to": "D16",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Guards at X posts line the passage"
+  },
+  {
+   "from": "D16",
+   "to": "D17",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D17",
+   "to": "D18",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D15",
+   "to": "DOUT",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "OUT passage east off map"
+  }
+ ]
+}
