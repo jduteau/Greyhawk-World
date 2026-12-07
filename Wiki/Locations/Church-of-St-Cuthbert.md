@@ -16,7 +16,18 @@ updated: 2026-12-06
 
 The Church of St. Cuthbert in [[Wiki/Locations/Village-of-Hommlet]] (area 20). Built by the Viscount of Verbobonc in honor of the Archcleric of Veluna's aid in the war against the Temple of Elemental Evil. A new, well-constructed edifice.
 
-Map: exits are in the `## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
+Map: exits are in the `## Additional Details
+
+*Added 2026-12-06 from the T1 text.*
+
+- **Room 4 (audience):** visitors are told to sit on the hard benches. The lesser cleric steps out for 2d12 minutes, then asks their business. For the chief cleric, nothing proceeds until a contribution for the needy is given (about 1–10 gp per level of the party's strongest character). There is a 50% chance the person sought is unavailable, and the routine repeats on a later visit. Injured, sick or needy folk are not treated this way, but aid is always given for a return according to the recipient's means.
+- **Room 3 (guidance):** small sticks are tossed on the altar and their pattern picks a holy saying, for example "Square corners can be pounded smooth", "Thick heads are not made of glass", "Evil which cannot be removed must be eliminated" or "Preach quietly but have a large cudgel handy".
+- **Funds:** contributions go to the church funds in Terjon's coffer after 20% for Terjon and 10% for Calmert (their usual salaries). Calmert is anxious to give money to the castle builders, and much of what he collects "for the church" goes to the castle.
+- **Everyday spells:** Calmert (cleric 3): bless, command, detect evil, detect magic; chant, know alignment, silence 15' radius. Terjon (cleric 6): bless, command ×2, cure light wounds, sanctuary; hold person ×2, know alignment, silence 15' radius, slow poison; cure disease, dispel magic. Terjon has rings of invisibility and mammal control, chain mail, shield +1 and a mace.
+- **Calmert's gear:** plate mail, shield, mace +4 (as listed in the module); S 8, I 10, W 16, D 15, C 9, Ch 11; hp 14. He gives holy water, available only here (the traders sell plain water as holy water).
+- **Terjon:** S 11, I 10, W 16, D 12, C 16, Ch 8; hp 41. Wants to go adventuring and stays only at the Archcleric of Veluna's request.
+
+## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Overview
 

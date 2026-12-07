@@ -16,7 +16,21 @@ updated: 2026-12-06
 
 The primary social hub of [[Wiki/Locations/Village-of-Hommlet]], renowned for excellent food and drink across the region. Area 7 in the village. Three floors plus cellar, run by Ostler Gundigoot (F2, militia sergeant).
 
-Map: exits are in the `## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
+Map: exits are in the `## Additional Details
+
+*Added 2026-12-06 from the T1 text.*
+
+- **Common room NPCs:** the guests in upper rooms 1, 5, 8 and 9 each have a 50% chance per hour of being in the common room.
+- **Stables:** a young stableboy and a groom (0L, shield, spear, club; hp 3) tend the animals and live in the stables. Staff also includes Gundigoot's goodwife and two daughters, a serving wench or two, and two potboy apprentices.
+- **Zert (upper 1):** S 16, I 13, W 9, D 15, C 11, Ch 10. Carries 20 gp; a plain-view pouch holds 40 gp, 12 ep, 27 sp. The traders know who and what he is; he doesn't know they're Temple minions. He will go with adventurers for an equal share and as readily betray and rob them.
+- **Spugnoir (upper 5):** S 11, I 15, W 11, D 15, C 14, Ch 7. Wallet: 11 pp, 9 gp, 7 sp; three 50 gp gems in his cloak hem. A large trunk holds magical paraphernalia and dungeoneering gear (GM's choice). Dresses plainly to hide that he is a magic-user.
+- **Furnok of Ferd (upper 8):** S 8, I 14, W 10, D 18, C 15, Ch 13. Thirty-seven 50 gp gems, 12 sp and 12 gp for gambling. Careful not to be caught cheating.
+- **Kobort and Turuko (upper 9):** Kobort is neutral (not bright enough for any alignment; S 18/10, I 16, W 8, D 17, C 16, Ch 11). Turuko (S 15, I 9, W 15, D 15, C 14, Ch 5) is lawful evil and thinks himself clever. They have 12 gp, 5 sp, 40 cp between them. If not hired, they spy on a large group and attack only after it is weakened.
+- **Rooms 11–15:** room 11 (potboys, scullions) gets a fire on cold nights; room 12 has four cots for the two wenches; the two daughters sleep in 13; 15 is the family parlor.
+- **Gundigoot's attic:** the ladder from his small side room leads to a loft, with a concealed door to the attic. If a guest looks highly suspicious, he fetches the Druid of the Grove and spies on the room through small sliding ceiling panels.
+- **Cellar 8, extra arms:** 3 glaive-guisarmes, 2 bill-guisarmes, 4 partisans, 2 morning stars, 1 bardiche; 10 bucklers and 17 shields on the walls; helmets and 12 leather jacks in a great wooden chest.
+
+## Exits` section below; images in [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Overview
 
@@ -34,7 +48,7 @@ Gundigoot is sharp-eyed, judges character well, and talks freely while saying li
 - **Room 5 — Kitchen:** Huge fireplace; Goodwife Gundigoot in charge; stairs to cellar and up to owner's apartment
 
 **Upper Floor (guest rooms):**
-- **Room 1 — Zert's Room:** Chaotic evil fighter (F2, hp 12, scale mail + shield + sword + dagger); Temple of Elemental Evil spy waiting for "caravan from south"; immune to heavy drinking (200% capacity); locked coffer hidden under clothing: 100 100-gp gems, 100 pp, 265 gp; medium warhorse + lance in stable
+- **Room 1 — Zert's Room:** Chaotic evil fighter (F2, hp 12, scale mail + shield + sword + dagger); Temple of Elemental Evil spy waiting for "caravan from south"; immune to heavy drinking (200% capacity); locked coffer hidden under clothing: ten 100-gp gems, 100 pp, 265 gp; medium warhorse + lance in stable
 - **Room 2 — Noble Suite:** 5 gp/night with breakfast; sitting room + inner chamber with featherbed
 - **Rooms 3–4 & 6–7:** Standard private rooms (1–2.5 gp/night)
 - **Room 5 — Spugnoir's Room:** Chaotic neutral M-U (level 2, hp 4, knows detect magic / read magic / sleep only); traveled in on merchant wagon; plans to quietly search the Moat House for spells; will join a party if offered all scrolls found; otherwise will shadow the group

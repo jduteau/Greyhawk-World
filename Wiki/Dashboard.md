@@ -13,7 +13,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | Namespace | Content Pages | Hub |
 |-----------|--------------|-----|
 | Modules | 8 | ✓ |
-| Locations | 20 | ✓ |
+| Locations | 22 | ✓ |
 | Maps | 7 | ✓ |
 | NPCs | 34 | ✓ |
 | PCs | 5 | ✓ |
@@ -23,7 +23,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | World | 1 | ✓ |
 | Lore | 0 | ✓ |
 | State | 1 | ✓ |
-| **Total** | **95** (+ 13 hub/meta = **108**) | |
+| **Total** | **97** (+ 13 hub/meta = **110**) | |
 
 By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 

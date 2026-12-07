@@ -43,7 +43,7 @@ Burne and Rufus came to Hommlet three years ago, adventured successfully (defeat
 
 ## Exits
 
-Node IDs: `T1`–`T11` are the tower's numbered levels and rooms, from the main hall to the turret roof; ladders are modelled as `stairs`. Other nodes: `OUT` Outside (drawbridge side); `CAVE` Natural cave beyond cellar (secret door); `PAR` Parapet walk (open, with ballistae). `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+Node IDs `T1`–`T12` are the room numbers above (T8 is the parapet; T12 the turret roof); ladders are modelled as `stairs`. Other nodes: `OUT` Outside (drawbridge side); `CAVE` Natural cave beyond cellar (secret door). The source map graph numbered rooms 8–11 one lower and called the parapet `PAR`; they were renumbered here to match the module key. `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
 
 - OUT ↔ T1 [door] — Entry via drawbridge
 - T1 ↔ T2 [stairs]
@@ -52,11 +52,11 @@ Node IDs: `T1`–`T11` are the tower's numbered levels and rooms, from the main 
 - T4 ↔ T5 [door, medium confidence]
 - T4 ↔ T6 [door, medium confidence]
 - T4 ↔ T7 [stairs] — Ladder from 4 to 7 (kept as stairs)
-- T7 ↔ T8 [door, medium confidence]
-- T7 ↔ T9 [door, medium confidence] — Iron door
-- T7 ↔ PAR [medium confidence]
-- T7 ↔ T10 [stairs] — Ladder from 7 to 10 (kept as stairs)
-- T10 ↔ T11 [stairs] — Ladder from 10 to 11 (kept as stairs)
+- T7 ↔ T9 [door, medium confidence]
+- T7 ↔ T10 [door, medium confidence] — Iron door
+- T7 ↔ T8 [medium confidence]
+- T7 ↔ T11 [stairs] — Ladder from 7 to 11 (kept as stairs)
+- T11 ↔ T12 [stairs] — Ladder from 11 to 12 (kept as stairs)
 - T3 ↔ CAVE [secret door, gm_only, medium confidence] — S marker at the NW end of the cellar
 
 Map images: [[Wiki/Maps/Hommlet-Building-Maps]].

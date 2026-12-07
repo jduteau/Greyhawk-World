@@ -73,8 +73,8 @@ Room-level exits for [[Wiki/Locations/Moat-House]], kept here because adding the
 | `D14` | 14 Burial Crypts (4 ghouls) |  |
 | `DA` | A Ghoul den |  |
 | `DB` | B Warren of small burrows (unmappable) |  |
-| `D15` | 15 Guard passage (6 guardsmen at X posts) |  |
-| `D16` | 16 Guard post chamber (sergeant) |  |
+| `D15` | 15 Escape passage (slants up, exits 400' beyond the map; guarded approach) |  |
+| `D16` | 16 Guard post chamber (6 guardsmen at X posts, sergeant) |  |
 | `D17` | 17 Guards barracks (12 guards, 2 sergeants, lieutenant) |  |
 | `D18` | 18 Chamber of the New Master (Lareth) |  |
 | `DOUT` | OUT: exit passage leading east off map |  |

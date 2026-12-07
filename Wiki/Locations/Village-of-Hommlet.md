@@ -9,7 +9,7 @@ region: "Viscounty of Verbobonc, near the Kron Hills and Gnarley Wood, World of 
 location_status: active
 layer: campaign
 created: 2026-04-21
-updated: 2026-05-03
+updated: 2026-12-06
 ---
 
 # Village of Hommlet
@@ -26,7 +26,7 @@ The ruined Moat House 2–3 miles away on an overgrown track (area 33) is a remn
 
 ## Geography
 
-**Village locations (numbered per module):**
+**Village locations (numbered per module):** full detail (stats, hidden treasure) is on [[Wiki/Locations/Village-of-Hommlet-Buildings-1-19]] and [[Wiki/Locations/Village-of-Hommlet-Buildings-20-33]].
 
 - **1. Prosperous Farm** — goodwife and family (druidical); farmer hides 57 pp + 500 gp gem; militia (father + 2 sons)
 - **2. Modest Farm (Elmo's family)** — elderly retired fighter (F4, militia captain); [[Wiki/NPCs/Elmo]] frequents the inn; son Otis away on quest
@@ -115,6 +115,8 @@ The ruined Moat House 2–3 miles away on an overgrown track (area 33) is a remn
 - [[Wiki/Locations/Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/Locations/Welcome-Wench-Inn]]
+- [[Wiki/Locations/Village-of-Hommlet-Buildings-1-19]]
+- [[Wiki/Locations/Village-of-Hommlet-Buildings-20-33]]
 - [[Wiki/NPCs/Elmo]]
 - [[Wiki/NPCs/Burne]]
 - [[Wiki/NPCs/Rufus]]
