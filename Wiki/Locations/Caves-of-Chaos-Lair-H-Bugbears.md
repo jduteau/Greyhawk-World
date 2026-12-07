@@ -14,7 +14,7 @@ updated: 2026-12-06
 
 # Caves of Chaos — Lair H: Bugbear Clan
 
-Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original.
+Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original. Exits are listed in the `## Exits` section below; overview map: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Lair Description
 
@@ -29,6 +29,25 @@ Deceptive welcoming signs in multiple languages. Guards offer food-on-skewers, t
 - **Room 41 — Slave Pen:** 3 hobgoblins, 2 gnolls, 1 rebel bugbear (will fight all other inhabitants), 1 hero (F4, Str 18, hp 24, evil — will betray or rob rescuers when opportunity arises); chained
 
 *2 bugbears out hunting return day after first party visit with human corpse + 83 gp.*
+
+## Exits
+
+Node IDs are room numbers (`H1`…) except unnumbered map features: `H_mouth` is the cave mouth onto the ravine; `H_jct` Entry hall junction; `H_ncor` North corridor (stairs); `H_slope` Slope. `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- RAVINE ↔ H_mouth
+- H_mouth ↔ H_jct
+- H_jct ↔ H35
+- H_jct ↔ H_slope [slope, medium confidence]
+- H_slope ↔ H38 [slope, medium confidence]
+- H_jct ↔ H39 [stairs, medium confidence] — text: keys hang on wall opposite the stairs
+- H35 ↔ H_ncor [stairs, medium confidence]
+- H_ncor ↔ H36 [door, medium confidence]
+- H_ncor ↔ H37 [door locked, medium confidence]
+- H39 ↔ H40 [door locked]
+- H39 ↔ H41 [door locked]
+- H36 ↔ I43 (Lair I) [secret door, gm_only, medium confidence] — text: chief's escape route to minotaur (I45); map S marks NW of H36
+
+Overview map and ravine links: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Cross-References
 

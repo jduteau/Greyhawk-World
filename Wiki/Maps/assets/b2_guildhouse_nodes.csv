@@ -1,0 +1,14 @@
+id,floor,name,notes
+EXT,0,Outside (Outer Bailey),Area 16 sits in the outer bailey
+F1_N,1,1F north wing office,"Large room, railing/counter divides it, 3 desks, chests; stairs down at north end"
+F1_ND,1,1F stairs down (north end),"Stairs-down symbol, likely to cellar (not described in text)"
+F1_NW,1,1F west room A (far west),"Bed, chest; door to the north wall"
+F1_W2,1,1F west room B (fireplace),"Fireplace, chair, chest; doors north and south"
+F1_SW,1,1F south-west room,"Desk, chest, bed"
+F1_M,1,1F middle rooms (two beds),Two beds and a table; door to north wing
+F1_E,1,1F east room (stair room),"Fireplace with secret door, desk, closet, spiral stairs up"
+F2_N,2,2F north wing dormitory,"Many beds, desk, closet; large room"
+F2_S,2,2F stair landing (south-east),"Stairs down from 2nd floor, end of east wing"
+F2_E,2,2F east rooms,"Beds, fireplace, chest"
+F2_C,2,2F central room (desk),"Desk, chairs, closets, fireplace"
+F2_W,2,2F west rooms,"Beds, desk, fireplace, chests"

@@ -25,3 +25,4 @@ updated: "2026-12-06"
 - [[Wiki/Locations/Caves-of-Chaos-Lair-I-Minotaur-Labyrinth]] — Caves of Chaos, Lair I: Minotaur's Labyrinth
 - [[Wiki/Locations/Caves-of-Chaos-Lair-J-Gnolls]] — Caves of Chaos, Lair J: Gnoll Warband
 - [[Wiki/Locations/Caves-of-Chaos-Lair-K-Shrine]] — Caves of Chaos, Lair K: Shrine of Evil Chaos
+- [[Wiki/Maps/_index]] — Connection maps for the B2 locations (exits and adjacency)

@@ -1,0 +1,65 @@
+from,to,type,confidence,source,bidirectional,note
+OUT,K1,door,high,map+text,True,"Drawbridge usually up, portcullis at entry"
+K1,K3,open,high,map+text,True,Short tunnel; men-at-arms escort visitors through
+K1,K2a,door,low,map,True,Tower access assumed from gate passage
+K1,K2b,door,low,map,True,Tower access assumed from gate passage
+K3,OB,open,high,map+text,True,Entry yard opens into the outer bailey
+OB,K4,door,medium,map,True,
+OB,K5,door,medium,map,True,Chained double doors; corporal has keys
+K4,K5,open,low,map,True,Same long building; no internal door visible
+OB,K6,door,medium,map,True,
+OB,K7s,door,medium,map,True,Doors on the north side of each apartment
+OB,K7a,door,medium,map,True,
+OB,K7b,door,medium,map,True,
+K7a,K7b,blocked,medium,map,True,Dotted partition; separate households
+OB,K7w,door,medium,map,True,
+OB,K8,door,medium,map,True,Door on south face
+OB,K9,door,medium,map,True,
+OB,K10,door,medium,map,True,
+K9,K10,blocked,low,map,True,Dotted partition (next-door shops)
+OB,K11,door,medium,map,True,
+K11,K11c,stairs,high,text,True,Strong room in the cellar
+K11c,K11v,door_locked,high,text,True,Locked iron door
+OB,K12,door,low,map,True,Door into tower assumed
+OB,K13,open,high,map,True,
+OB,K14,door,medium,map,True,
+OB,K15,door,medium,map,True,
+K15,K15c,stairs,medium,text,True,
+OB,K16,door,medium,map,True,
+OB,K17,door,medium,map,True,
+K17,K17c,stairs,high,text,True,Small stair in NW corner behind the pews
+K17,K17s,secret_door,high,text,False,Hidden under the offering box pedestal
+OB,K18,door,high,map+text,True,Passage through the inner wall
+K18,K21,slope,high,text,True,"20ft wide passage, slopes up towards inner courtyard; iron gates"
+K21,K22,door,high,map,True,Only access to 22 (user-confirmed)
+K21,K24,door,high,map+text,True,Solid iron door on the front section
+K24,K24c,stairs,high,text,True,
+K24c,K24d,stairs,high,text,True,
+K26a,K27,door,medium,map,True,
+K26b,K27,door,medium,map,True,
+K24,K25a,door,low,map,True,
+K24,K25b,door,low,map,True,
+K14,K15,blocked,high,map,True,"Dotted line partition only, no door"
+K18,W_K18_K19,open,high,User-confirmed,True,map
+W_K18_K19,K19,open,high,User-confirmed,True,map
+K18,W_K18_K20,open,high,User-confirmed,True,map
+W_K18_K20,K20,open,high,User-confirmed,True,map
+K2a,W_K2a_K19,open,high,User-confirmed,True,map
+W_K2a_K19,K19,open,high,User-confirmed,True,map
+K6,W_K6_K2b,open,high,User-confirmed,True,map
+W_K6_K2b,K2b,open,high,User-confirmed,True,map
+K6,W_K6_K12,open,high,User-confirmed,True,map
+W_K6_K12,K12,open,high,User-confirmed,True,map
+K12,W_K12_K20,open,high,User-confirmed,True,map
+W_K12_K20,K20,open,high,User-confirmed,True,map
+K20,W_K20_K23,open,high,User-confirmed,True,map
+W_K20_K23,K23,open,high,User-confirmed,True,map
+K23,W_K23_K19,open,high,User-confirmed,True,map
+W_K23_K19,K19,open,high,User-confirmed,True,map
+K23,W_K23_K24,open,high,User-confirmed,True,map
+W_K23_K24,K24,open,high,User-confirmed,True,map
+K18,W_K18_K24,open,high,User-confirmed,True,map
+W_K18_K24,K24,open,high,User-confirmed,True,map
+K21,K19,door,high,map,True,User-confirmed
+K21,K20,door,high,map,True,User-confirmed
+K21,K23,door,high,map,True,User-confirmed

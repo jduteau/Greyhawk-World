@@ -1,0 +1,53 @@
+id,zone,name,notes
+OUT,outside,"Outside the Keep (road, crevice)",Drawbridge (usually up) spans a deep crevice
+K1,outer,1 Main Gate,"Gatehouse between two 30ft towers; drawbridge, portcullis, murder holes, far-end gates; 2 men-at-arms escort visitors; weapons put away"
+K2a,outer,2 Flanking Tower (north),"4 crossbowmen on top; 12 men-at-arms inside, 3 floors, 8 resting need 1 turn to arm"
+K2b,outer,2 Flanking Tower (south),Same as north tower
+K3,outer,3 Entry Yard,"Paved; corporal of the watch, scribe, 2 men-at-arms; visitors dismount; lackeys come from 4"
+OB,outer,Outer Bailey (open ground),Unnumbered open area linking all outer-bailey buildings; fountain square 13 is its west part
+K4,outer,4 Common Stable,"15ft, flat roof with parapet; 5-8 lackeys, horses and mules"
+K5,outer,5 Common Warehouse,"Double doors chained and padlocked; corporal has the keys; wagons, goods, wine"
+K6,outer,6 Bailiff's Tower,"40ft, 4 floors: offices (bailiff, scribe), quarters, storage, 12 men-at-arms"
+K7s,outer,"7 Private Apartments (south wall, x5)",Five small family apartments along the south wall
+K7a,outer,7a Jewel Merchant,"Merchant, wife, 2 fighter guards with dogs; locked box and gems"
+K7b,outer,"7b Priest (evil, spy)",Priest and 2 silent acolytes; will join a party for the caves and betray it
+K7w,outer,"7 Private Apartments (west, x2)",Two small apartments by the trader
+K8,outer,8 Smithy and Armorer,"20ft, smith + 2 assistants; family lives upstairs"
+K9,outer,9 Provisioner,Adventuring gear shop; family in small apartment
+K10,outer,10 Trader,"Armor, weapons, bulk goods, buys furs; hidden coins under floorboards of apartment"
+K11,outer,11 Loan Bank,"Banker, clerk (MU2), guard; money changing and loans; cellar strong room"
+K11c,outer,11 Bank Cellar,Cellar holding the strong room
+K11v,outer,11 Bank Vault (12 compartments),"Small vault, 12 locked compartments with needle poison and traps (gas, arrows, 4 pit vipers in #7)"
+K12,outer,12 Watch Tower,45ft; 12 men-at-arms and captain of the watch; observes the bank
+K13,outer,13 Fountain Square,Gushing fountain; market booths on holidays
+K14,outer,14 Travelers Inn,"5 private rooms, common room for 12, innkeeper's loft"
+K15,outer,15 Tavern,Cellar for stores and servants; loft for the family; hidden coin crock in back room
+K15c,outer,15 Tavern Cellar,"Food and drink storage, servants sleep here"
+K16,outer,16 Guild House,Two-story fee office; guests of the guild eat here
+K17,outer,17 Chapel,"Peaked roof, one big room; altar east, offering box on pedestal SE"
+K17c,outer,17 Chapel Cellar,Quarters of the Curate (C5) and 3 acolytes; locked room with clerics' armor and weapons
+K17s,outer,17 Secret compartment (under offering-box pedestal),"Magic potions and scroll; two locks, only Curate and Castellan hold keys; door not findable unless pedestal is moved"
+K18,inner,18 Inner Gatehouse,"Fort-like; 20ft wide passage sloping up to inner courtyard; armory, Sergeant and Captain of the Guard quarters, 24 guardsmen upstairs"
+K19,inner,19 Small Tower,8 guardsmen; base solid except the small stair up (map shows ballista)
+K20,inner,20 Guard Tower,50ft; 24 guardsmen and a corporal; map shows catapult
+K21,inner,21 Inner Bailey,Grass-covered; troops drill; always a dozen or more soldiers
+K22,inner,22 Cavalry Stables,"30 war horses, riding horses, 2 lackeys, 2 men-at-arms; L-shaped along north and east inner walls"
+K23,inner,23 Great Tower,60ft; 24 guardsmen and a corporal; as 20
+K24,inner,24 Keep Fortress (lower level),"Iron door; great hall, cavalry armory, side chambers; round flanking towers 60ft"
+K24c,inner,24 Fortress Cellars,"Provisions, quarters for ~20 servants, cistern"
+K24d,inner,24 Dungeon (4 cells),Dungeon area with four stout cells below the fortress
+K25a,inner,25 Tower (west),"40ft, men-at-arms; arrow slits cover the west corner"
+K25b,inner,25 Tower (east),"40ft, men-at-arms; arrow slits cover the east corner"
+K26a,inner,26 Central Tower (west),20ft above fortress roof; 12 men-at-arms; lower floors hold Castellan's assistants (cleric scribe)
+K26b,inner,26 Central Tower (east),As west; lower floors hold the elf advisor
+K27,inner,27 Castellan's Chamber,10ft above main roof; the Castellan (F6) lives here
+W_K18_K19,walkway,Walkway K18 - K19,
+W_K18_K20,walkway,Walkway K18 - K20,
+W_K2a_K19,walkway,Walkway K2a - K19,
+W_K6_K2b,walkway,Walkway K6 - K2b,
+W_K6_K12,walkway,Walkway K6 - K12,
+W_K12_K20,walkway,Walkway K12 - K20,
+W_K20_K23,walkway,Walkway K20 - K23,
+W_K23_K19,walkway,Walkway K23 - K19,
+W_K23_K24,walkway,Walkway K23 - K24,
+W_K18_K24,walkway,Walkway K18 - K24,

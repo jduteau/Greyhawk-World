@@ -19,6 +19,7 @@ Content is organized into namespaces:
 | `World`      | Greyhawk canon: geography, politics, deities                                             |
 | `Lore`       | In-world documents, rumors, legends, inscriptions                                        |
 | `State`      | Current session state block (overwritten each session)                                   |
+| `Maps`       | Connection maps for locations: exits, adjacency, map images                              |
 
 ## How it works
 

@@ -1,0 +1,137 @@
+{
+ "nodes": [
+  {
+   "id": "KEEP",
+   "name": "The Keep",
+   "notes": "Fortress on the borderlands; see Keep graph"
+  },
+  {
+   "id": "CAVES",
+   "name": "Caves of Chaos",
+   "notes": "Ravine with 11 cave mouths; see caves graph"
+  },
+  {
+   "id": "W1",
+   "name": "1 Mound of the Lizard Men",
+   "notes": "Lizard men lair in the fens (map position SW/fens; number-to-name mapping from OCR order, medium)"
+  },
+  {
+   "id": "W2",
+   "name": "2 Spiders' Lair",
+   "notes": "2 black widows (tamarack stand per map position)"
+  },
+  {
+   "id": "W3",
+   "name": "3 Raider Camp",
+   "notes": "Leader, lieutenant, 2 bowmen, 8 spearmen"
+  },
+  {
+   "id": "W4",
+   "name": "4 The Mad Hermit",
+   "notes": "3rd-level thief with a mountain lion"
+  },
+  {
+   "id": "UNK",
+   "name": "Cave of the Unknown",
+   "notes": "Unkeyed by the module; DM places it southwest of the Caves"
+  },
+  {
+   "id": "ROAD",
+   "name": "Road / trail from the Keep",
+   "notes": ""
+  },
+  {
+   "id": "FENS",
+   "name": "Fens",
+   "notes": "Marshy ground"
+  },
+  {
+   "id": "FOREST",
+   "name": "Forest",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "KEEP",
+   "to": "ROAD",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Road leads from the Keep"
+  },
+  {
+   "from": "ROAD",
+   "to": "CAVES",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Trail to the ravine; travel takes time and risk of encounters"
+  },
+  {
+   "from": "CAVES",
+   "to": "UNK",
+   "type": "open",
+   "confidence": "low",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Text says Cave of the Unknown lies off the Caves map; not on the area map"
+  },
+  {
+   "from": "ROAD",
+   "to": "W1",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Mapped by position only"
+  },
+  {
+   "from": "ROAD",
+   "to": "W2",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Mapped by position only"
+  },
+  {
+   "from": "ROAD",
+   "to": "W3",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Mapped by position only"
+  },
+  {
+   "from": "ROAD",
+   "to": "W4",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Mapped by position only"
+  },
+  {
+   "from": "W1",
+   "to": "FENS",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Lair sits in the fens"
+  },
+  {
+   "from": "W4",
+   "to": "FOREST",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Hermit's place in the forest"
+  }
+ ]
+}

@@ -9,12 +9,14 @@ region: "Kron Hills / Gnarley Wood borderlands, Viscounty of Verbobonc"
 location_status: visited
 layer: campaign
 created: 2026-04-21
-updated: 2026-05-06
+updated: 2026-12-06
 ---
 
 # The Keep on the Borderlands
 
 A well-garrisoned frontier fortress serving as the primary home base for adventurers in [[Wiki/Modules/B2-Keep-on-the-Borderlands]]. Built of granite blocks with multiple defensive layers, it houses the Castellan, his garrison, merchants, clerics, and various travelers.
+
+Map: [[Wiki/Maps/Keep-Map]]; exits are in the `## Exits` section below.
 
 ## Overview
 
@@ -59,6 +61,67 @@ The Keep consists of an Outer Bailey and an Inner Bailey.
 - **25. Corner Towers (40')** — men-at-arms quarters
 - **26. Central Towers** — Castellan's assistants: Scribe (C2, plate+shield, hold person scroll, light spell, gold holy symbol 150 gp); Advisor (E3, Dex 16, plate+1, ring of fire resistance, short bow at +2, arrows+1, spells charm/read magic/web, jeweled pendant 1,000 gp)
 - **27. Castellan's Chamber** — private room of [[Wiki/NPCs/Sherlane]]; silver mirror (300 gp), malachite bowl (750 gp), fox robe (1,200 gp), silver case (450 gp) with 40 pp + 12 gems (100 gp each); spear +1 by door
+
+## Exits
+
+Node IDs are the Keep's numbered areas (`K1`…`K27`); letters mark sub-areas: `OUT` Outside the Keep (road, crevice); `K2a` 2 Flanking Tower (north); `K2b` 2 Flanking Tower (south); `OB` Outer Bailey (open ground); `K7s` 7 Private Apartments (south wall, x5); `K7a` 7a Jewel Merchant; `K7b` 7b Priest (evil, spy); `K7w` 7 Private Apartments (west, x2); `K11c` 11 Bank Cellar; `K11v` 11 Bank Vault (12 compartments); `K15c` 15 Tavern Cellar; `K17c` 17 Chapel Cellar; `K17s` 17 Secret compartment (under offering-box pedestal); `K24c` 24 Fortress Cellars; `K24d` 24 Dungeon (4 cells); `K25a` 25 Tower (west); `K25b` 25 Tower (east); `K26a` 26 Central Tower (west); `K26b` 26 Central Tower (east). `W_` walkway nodes are collapsed to `[walkway]` links. `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- OUT ↔ K1 [door] — Drawbridge usually up, portcullis at entry
+- K1 ↔ K3 — Short tunnel; men-at-arms escort visitors through
+- K1 ↔ K2a [door, low confidence] — Tower access assumed from gate passage
+- K1 ↔ K2b [door, low confidence] — Tower access assumed from gate passage
+- K3 ↔ OB — Entry yard opens into the outer bailey
+- OB ↔ K4 [door, medium confidence]
+- OB ↔ K5 [door, medium confidence] — Chained double doors; corporal has keys
+- K4 ↔ K5 [low confidence] — Same long building; no internal door visible
+- OB ↔ K6 [door, medium confidence]
+- OB ↔ K7s [door, medium confidence] — Doors on the north side of each apartment
+- OB ↔ K7a [door, medium confidence]
+- OB ↔ K7b [door, medium confidence]
+- K7a ↔ K7b [blocked, medium confidence] — Dotted partition; separate households
+- OB ↔ K7w [door, medium confidence]
+- OB ↔ K8 [door, medium confidence] — Door on south face
+- OB ↔ K9 [door, medium confidence]
+- OB ↔ K10 [door, medium confidence]
+- K9 ↔ K10 [blocked, low confidence] — Dotted partition (next-door shops)
+- OB ↔ K11 [door, medium confidence]
+- K11 ↔ K11c [stairs] — Strong room in the cellar
+- K11c ↔ K11v [door locked] — Locked iron door
+- OB ↔ K12 [door, low confidence] — Door into tower assumed
+- OB ↔ K13
+- OB ↔ K14 [door, medium confidence]
+- OB ↔ K15 [door, medium confidence]
+- K15 ↔ K15c [stairs, medium confidence]
+- OB ↔ K16 [door, medium confidence]
+- OB ↔ K17 [door, medium confidence]
+- K17 ↔ K17c [stairs] — Small stair in NW corner behind the pews
+- K17 → K17s [secret door, gm_only] — Hidden under the offering box pedestal
+- OB ↔ K18 [door] — Passage through the inner wall
+- K18 ↔ K21 [slope] — 20ft wide passage, slopes up towards inner courtyard; iron gates
+- K21 ↔ K22 [door] — Only access to 22 (user-confirmed)
+- K21 ↔ K24 [door] — Solid iron door on the front section
+- K24 ↔ K24c [stairs]
+- K24c ↔ K24d [stairs]
+- K26a ↔ K27 [door, medium confidence]
+- K26b ↔ K27 [door, medium confidence]
+- K24 ↔ K25a [door, low confidence]
+- K24 ↔ K25b [door, low confidence]
+- K14 ↔ K15 [blocked] — Dotted line partition only, no door
+- K18 ↔ K19 [walkway]
+- K18 ↔ K20 [walkway]
+- K2a ↔ K19 [walkway]
+- K6 ↔ K2b [walkway]
+- K6 ↔ K12 [walkway]
+- K12 ↔ K20 [walkway]
+- K20 ↔ K23 [walkway]
+- K23 ↔ K19 [walkway]
+- K23 ↔ K24 [walkway]
+- K18 ↔ K24 [walkway]
+- K21 ↔ K19 [door]
+- K21 ↔ K20 [door]
+- K21 ↔ K23 [door]
+
+Map image and Guild House interior: [[Wiki/Maps/Keep-Map]], [[Wiki/Maps/Guild-House-Map]].
 
 ## Current Status
 

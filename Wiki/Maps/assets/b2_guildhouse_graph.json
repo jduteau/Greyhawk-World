@@ -1,0 +1,228 @@
+{
+ "nodes": [
+  {
+   "id": "EXT",
+   "floor": "0",
+   "name": "Outside (Outer Bailey)",
+   "notes": "Area 16 sits in the outer bailey"
+  },
+  {
+   "id": "F1_N",
+   "floor": "1",
+   "name": "1F north wing office",
+   "notes": "Large room, railing/counter divides it, 3 desks, chests; stairs down at north end"
+  },
+  {
+   "id": "F1_ND",
+   "floor": "1",
+   "name": "1F stairs down (north end)",
+   "notes": "Stairs-down symbol, likely to cellar (not described in text)"
+  },
+  {
+   "id": "F1_NW",
+   "floor": "1",
+   "name": "1F west room A (far west)",
+   "notes": "Bed, chest; door to the north wall"
+  },
+  {
+   "id": "F1_W2",
+   "floor": "1",
+   "name": "1F west room B (fireplace)",
+   "notes": "Fireplace, chair, chest; doors north and south"
+  },
+  {
+   "id": "F1_SW",
+   "floor": "1",
+   "name": "1F south-west room",
+   "notes": "Desk, chest, bed"
+  },
+  {
+   "id": "F1_M",
+   "floor": "1",
+   "name": "1F middle rooms (two beds)",
+   "notes": "Two beds and a table; door to north wing"
+  },
+  {
+   "id": "F1_E",
+   "floor": "1",
+   "name": "1F east room (stair room)",
+   "notes": "Fireplace with secret door, desk, closet, spiral stairs up"
+  },
+  {
+   "id": "F2_N",
+   "floor": "2",
+   "name": "2F north wing dormitory",
+   "notes": "Many beds, desk, closet; large room"
+  },
+  {
+   "id": "F2_S",
+   "floor": "2",
+   "name": "2F stair landing (south-east)",
+   "notes": "Stairs down from 2nd floor, end of east wing"
+  },
+  {
+   "id": "F2_E",
+   "floor": "2",
+   "name": "2F east rooms",
+   "notes": "Beds, fireplace, chest"
+  },
+  {
+   "id": "F2_C",
+   "floor": "2",
+   "name": "2F central room (desk)",
+   "notes": "Desk, chairs, closets, fireplace"
+  },
+  {
+   "id": "F2_W",
+   "floor": "2",
+   "name": "2F west rooms",
+   "notes": "Beds, desk, fireplace, chests"
+  }
+ ],
+ "edges": [
+  {
+   "from": "EXT",
+   "to": "F1_N",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door on east wall of north wing"
+  },
+  {
+   "from": "F1_N",
+   "to": "F1_ND",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Stairs down at north end"
+  },
+  {
+   "from": "F1_N",
+   "to": "F1_M",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door at the wing junction"
+  },
+  {
+   "from": "F1_N",
+   "to": "F1_E",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "S marker beside the fireplace on the wall between wings"
+  },
+  {
+   "from": "F1_N",
+   "to": "F1_E",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Open gap with chair near the east end"
+  },
+  {
+   "from": "EXT",
+   "to": "F1_NW",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door on north wall"
+  },
+  {
+   "from": "EXT",
+   "to": "F1_W2",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door on north wall"
+  },
+  {
+   "from": "EXT",
+   "to": "F1_E",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door on north wall, east end"
+  },
+  {
+   "from": "F1_W2",
+   "to": "F1_SW",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door south of the fireplace room"
+  },
+  {
+   "from": "F1_M",
+   "to": "F1_SW",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door in the south partition of the middle rooms"
+  },
+  {
+   "from": "F1_E",
+   "to": "F2_S",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "map+symbol",
+   "bidirectional": true,
+   "note": "Spiral stairs up in the south-east corner"
+  },
+  {
+   "from": "F2_S",
+   "to": "F2_E",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F2_E",
+   "to": "F2_C",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F2_C",
+   "to": "F2_W",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F2_N",
+   "to": "F2_C",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "S marker at the wing junction"
+  },
+  {
+   "from": "F2_N",
+   "to": "F2_E",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Wings share a long wall; opening unclear"
+  }
+ ]
+}

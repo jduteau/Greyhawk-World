@@ -1,0 +1,894 @@
+{
+ "nodes": [
+  {
+   "id": "OUT",
+   "zone": "outside",
+   "name": "Outside the Keep (road, crevice)",
+   "notes": "Drawbridge (usually up) spans a deep crevice"
+  },
+  {
+   "id": "K1",
+   "zone": "outer",
+   "name": "1 Main Gate",
+   "notes": "Gatehouse between two 30ft towers; drawbridge, portcullis, murder holes, far-end gates; 2 men-at-arms escort visitors; weapons put away"
+  },
+  {
+   "id": "K2a",
+   "zone": "outer",
+   "name": "2 Flanking Tower (north)",
+   "notes": "4 crossbowmen on top; 12 men-at-arms inside, 3 floors, 8 resting need 1 turn to arm"
+  },
+  {
+   "id": "K2b",
+   "zone": "outer",
+   "name": "2 Flanking Tower (south)",
+   "notes": "Same as north tower"
+  },
+  {
+   "id": "K3",
+   "zone": "outer",
+   "name": "3 Entry Yard",
+   "notes": "Paved; corporal of the watch, scribe, 2 men-at-arms; visitors dismount; lackeys come from 4"
+  },
+  {
+   "id": "OB",
+   "zone": "outer",
+   "name": "Outer Bailey (open ground)",
+   "notes": "Unnumbered open area linking all outer-bailey buildings; fountain square 13 is its west part"
+  },
+  {
+   "id": "K4",
+   "zone": "outer",
+   "name": "4 Common Stable",
+   "notes": "15ft, flat roof with parapet; 5-8 lackeys, horses and mules"
+  },
+  {
+   "id": "K5",
+   "zone": "outer",
+   "name": "5 Common Warehouse",
+   "notes": "Double doors chained and padlocked; corporal has the keys; wagons, goods, wine"
+  },
+  {
+   "id": "K6",
+   "zone": "outer",
+   "name": "6 Bailiff's Tower",
+   "notes": "40ft, 4 floors: offices (bailiff, scribe), quarters, storage, 12 men-at-arms"
+  },
+  {
+   "id": "K7s",
+   "zone": "outer",
+   "name": "7 Private Apartments (south wall, x5)",
+   "notes": "Five small family apartments along the south wall"
+  },
+  {
+   "id": "K7a",
+   "zone": "outer",
+   "name": "7a Jewel Merchant",
+   "notes": "Merchant, wife, 2 fighter guards with dogs; locked box and gems"
+  },
+  {
+   "id": "K7b",
+   "zone": "outer",
+   "name": "7b Priest (evil, spy)",
+   "notes": "Priest and 2 silent acolytes; will join a party for the caves and betray it"
+  },
+  {
+   "id": "K7w",
+   "zone": "outer",
+   "name": "7 Private Apartments (west, x2)",
+   "notes": "Two small apartments by the trader"
+  },
+  {
+   "id": "K8",
+   "zone": "outer",
+   "name": "8 Smithy and Armorer",
+   "notes": "20ft, smith + 2 assistants; family lives upstairs"
+  },
+  {
+   "id": "K9",
+   "zone": "outer",
+   "name": "9 Provisioner",
+   "notes": "Adventuring gear shop; family in small apartment"
+  },
+  {
+   "id": "K10",
+   "zone": "outer",
+   "name": "10 Trader",
+   "notes": "Armor, weapons, bulk goods, buys furs; hidden coins under floorboards of apartment"
+  },
+  {
+   "id": "K11",
+   "zone": "outer",
+   "name": "11 Loan Bank",
+   "notes": "Banker, clerk (MU2), guard; money changing and loans; cellar strong room"
+  },
+  {
+   "id": "K11c",
+   "zone": "outer",
+   "name": "11 Bank Cellar",
+   "notes": "Cellar holding the strong room"
+  },
+  {
+   "id": "K11v",
+   "zone": "outer",
+   "name": "11 Bank Vault (12 compartments)",
+   "notes": "Small vault, 12 locked compartments with needle poison and traps (gas, arrows, 4 pit vipers in #7)"
+  },
+  {
+   "id": "K12",
+   "zone": "outer",
+   "name": "12 Watch Tower",
+   "notes": "45ft; 12 men-at-arms and captain of the watch; observes the bank"
+  },
+  {
+   "id": "K13",
+   "zone": "outer",
+   "name": "13 Fountain Square",
+   "notes": "Gushing fountain; market booths on holidays"
+  },
+  {
+   "id": "K14",
+   "zone": "outer",
+   "name": "14 Travelers Inn",
+   "notes": "5 private rooms, common room for 12, innkeeper's loft"
+  },
+  {
+   "id": "K15",
+   "zone": "outer",
+   "name": "15 Tavern",
+   "notes": "Cellar for stores and servants; loft for the family; hidden coin crock in back room"
+  },
+  {
+   "id": "K15c",
+   "zone": "outer",
+   "name": "15 Tavern Cellar",
+   "notes": "Food and drink storage, servants sleep here"
+  },
+  {
+   "id": "K16",
+   "zone": "outer",
+   "name": "16 Guild House",
+   "notes": "Two-story fee office; guests of the guild eat here"
+  },
+  {
+   "id": "K17",
+   "zone": "outer",
+   "name": "17 Chapel",
+   "notes": "Peaked roof, one big room; altar east, offering box on pedestal SE"
+  },
+  {
+   "id": "K17c",
+   "zone": "outer",
+   "name": "17 Chapel Cellar",
+   "notes": "Quarters of the Curate (C5) and 3 acolytes; locked room with clerics' armor and weapons"
+  },
+  {
+   "id": "K17s",
+   "zone": "outer",
+   "name": "17 Secret compartment (under offering-box pedestal)",
+   "notes": "Magic potions and scroll; two locks, only Curate and Castellan hold keys; door not findable unless pedestal is moved"
+  },
+  {
+   "id": "K18",
+   "zone": "inner",
+   "name": "18 Inner Gatehouse",
+   "notes": "Fort-like; 20ft wide passage sloping up to inner courtyard; armory, Sergeant and Captain of the Guard quarters, 24 guardsmen upstairs"
+  },
+  {
+   "id": "K19",
+   "zone": "inner",
+   "name": "19 Small Tower",
+   "notes": "8 guardsmen; base solid except the small stair up (map shows ballista)"
+  },
+  {
+   "id": "K20",
+   "zone": "inner",
+   "name": "20 Guard Tower",
+   "notes": "50ft; 24 guardsmen and a corporal; map shows catapult"
+  },
+  {
+   "id": "K21",
+   "zone": "inner",
+   "name": "21 Inner Bailey",
+   "notes": "Grass-covered; troops drill; always a dozen or more soldiers"
+  },
+  {
+   "id": "K22",
+   "zone": "inner",
+   "name": "22 Cavalry Stables",
+   "notes": "30 war horses, riding horses, 2 lackeys, 2 men-at-arms; L-shaped along north and east inner walls"
+  },
+  {
+   "id": "K23",
+   "zone": "inner",
+   "name": "23 Great Tower",
+   "notes": "60ft; 24 guardsmen and a corporal; as 20"
+  },
+  {
+   "id": "K24",
+   "zone": "inner",
+   "name": "24 Keep Fortress (lower level)",
+   "notes": "Iron door; great hall, cavalry armory, side chambers; round flanking towers 60ft"
+  },
+  {
+   "id": "K24c",
+   "zone": "inner",
+   "name": "24 Fortress Cellars",
+   "notes": "Provisions, quarters for ~20 servants, cistern"
+  },
+  {
+   "id": "K24d",
+   "zone": "inner",
+   "name": "24 Dungeon (4 cells)",
+   "notes": "Dungeon area with four stout cells below the fortress"
+  },
+  {
+   "id": "K25a",
+   "zone": "inner",
+   "name": "25 Tower (west)",
+   "notes": "40ft, men-at-arms; arrow slits cover the west corner"
+  },
+  {
+   "id": "K25b",
+   "zone": "inner",
+   "name": "25 Tower (east)",
+   "notes": "40ft, men-at-arms; arrow slits cover the east corner"
+  },
+  {
+   "id": "K26a",
+   "zone": "inner",
+   "name": "26 Central Tower (west)",
+   "notes": "20ft above fortress roof; 12 men-at-arms; lower floors hold Castellan's assistants (cleric scribe)"
+  },
+  {
+   "id": "K26b",
+   "zone": "inner",
+   "name": "26 Central Tower (east)",
+   "notes": "As west; lower floors hold the elf advisor"
+  },
+  {
+   "id": "K27",
+   "zone": "inner",
+   "name": "27 Castellan's Chamber",
+   "notes": "10ft above main roof; the Castellan (F6) lives here"
+  },
+  {
+   "id": "W_K18_K19",
+   "zone": "walkway",
+   "name": "Walkway K18 - K19",
+   "notes": ""
+  },
+  {
+   "id": "W_K18_K20",
+   "zone": "walkway",
+   "name": "Walkway K18 - K20",
+   "notes": ""
+  },
+  {
+   "id": "W_K2a_K19",
+   "zone": "walkway",
+   "name": "Walkway K2a - K19",
+   "notes": ""
+  },
+  {
+   "id": "W_K6_K2b",
+   "zone": "walkway",
+   "name": "Walkway K6 - K2b",
+   "notes": ""
+  },
+  {
+   "id": "W_K6_K12",
+   "zone": "walkway",
+   "name": "Walkway K6 - K12",
+   "notes": ""
+  },
+  {
+   "id": "W_K12_K20",
+   "zone": "walkway",
+   "name": "Walkway K12 - K20",
+   "notes": ""
+  },
+  {
+   "id": "W_K20_K23",
+   "zone": "walkway",
+   "name": "Walkway K20 - K23",
+   "notes": ""
+  },
+  {
+   "id": "W_K23_K19",
+   "zone": "walkway",
+   "name": "Walkway K23 - K19",
+   "notes": ""
+  },
+  {
+   "id": "W_K23_K24",
+   "zone": "walkway",
+   "name": "Walkway K23 - K24",
+   "notes": ""
+  },
+  {
+   "id": "W_K18_K24",
+   "zone": "walkway",
+   "name": "Walkway K18 - K24",
+   "notes": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "OUT",
+   "to": "K1",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Drawbridge usually up, portcullis at entry"
+  },
+  {
+   "from": "K1",
+   "to": "K3",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Short tunnel; men-at-arms escort visitors through"
+  },
+  {
+   "from": "K1",
+   "to": "K2a",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Tower access assumed from gate passage"
+  },
+  {
+   "from": "K1",
+   "to": "K2b",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Tower access assumed from gate passage"
+  },
+  {
+   "from": "K3",
+   "to": "OB",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Entry yard opens into the outer bailey"
+  },
+  {
+   "from": "OB",
+   "to": "K4",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Chained double doors; corporal has keys"
+  },
+  {
+   "from": "K4",
+   "to": "K5",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Same long building; no internal door visible"
+  },
+  {
+   "from": "OB",
+   "to": "K6",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K7s",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Doors on the north side of each apartment"
+  },
+  {
+   "from": "OB",
+   "to": "K7a",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K7b",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K7a",
+   "to": "K7b",
+   "type": "blocked",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Dotted partition; separate households"
+  },
+  {
+   "from": "OB",
+   "to": "K7w",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K8",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door on south face"
+  },
+  {
+   "from": "OB",
+   "to": "K9",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K10",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K9",
+   "to": "K10",
+   "type": "blocked",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Dotted partition (next-door shops)"
+  },
+  {
+   "from": "OB",
+   "to": "K11",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K11",
+   "to": "K11c",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Strong room in the cellar"
+  },
+  {
+   "from": "K11c",
+   "to": "K11v",
+   "type": "door_locked",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Locked iron door"
+  },
+  {
+   "from": "OB",
+   "to": "K12",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Door into tower assumed"
+  },
+  {
+   "from": "OB",
+   "to": "K13",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K14",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K15",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K15",
+   "to": "K15c",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K16",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "OB",
+   "to": "K17",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K17",
+   "to": "K17c",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "Small stair in NW corner behind the pews"
+  },
+  {
+   "from": "K17",
+   "to": "K17s",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": false,
+   "note": "Hidden under the offering box pedestal"
+  },
+  {
+   "from": "OB",
+   "to": "K18",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Passage through the inner wall"
+  },
+  {
+   "from": "K18",
+   "to": "K21",
+   "type": "slope",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "20ft wide passage, slopes up towards inner courtyard; iron gates"
+  },
+  {
+   "from": "K21",
+   "to": "K22",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Only access to 22 (user-confirmed)"
+  },
+  {
+   "from": "K21",
+   "to": "K24",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "Solid iron door on the front section"
+  },
+  {
+   "from": "K24",
+   "to": "K24c",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K24c",
+   "to": "K24d",
+   "type": "stairs",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K26a",
+   "to": "K27",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K26b",
+   "to": "K27",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K24",
+   "to": "K25a",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K24",
+   "to": "K25b",
+   "type": "door",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K14",
+   "to": "K15",
+   "type": "blocked",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "Dotted line partition only, no door"
+  },
+  {
+   "from": "K18",
+   "to": "W_K18_K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K18_K19",
+   "to": "K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K18",
+   "to": "W_K18_K20",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K18_K20",
+   "to": "K20",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K2a",
+   "to": "W_K2a_K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K2a_K19",
+   "to": "K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K6",
+   "to": "W_K6_K2b",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K6_K2b",
+   "to": "K2b",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K6",
+   "to": "W_K6_K12",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K6_K12",
+   "to": "K12",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K12",
+   "to": "W_K12_K20",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K12_K20",
+   "to": "K20",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K20",
+   "to": "W_K20_K23",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K20_K23",
+   "to": "K23",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K23",
+   "to": "W_K23_K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K23_K19",
+   "to": "K19",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K23",
+   "to": "W_K23_K24",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K23_K24",
+   "to": "K24",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K18",
+   "to": "W_K18_K24",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "W_K18_K24",
+   "to": "K24",
+   "type": "open",
+   "confidence": "high",
+   "source": "User-confirmed",
+   "bidirectional": true,
+   "note": "map"
+  },
+  {
+   "from": "K21",
+   "to": "K19",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "User-confirmed"
+  },
+  {
+   "from": "K21",
+   "to": "K20",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "User-confirmed"
+  },
+  {
+   "from": "K21",
+   "to": "K23",
+   "type": "door",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": "User-confirmed"
+  }
+ ]
+}

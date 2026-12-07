@@ -14,7 +14,7 @@ updated: 2026-12-06
 
 # Caves of Chaos — Lair B: Orc Tribe B
 
-Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original.
+Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original. Exits are listed in the `## Exits` section below; overview map: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Lair Description
 
@@ -28,6 +28,26 @@ Entry decorated with skulls. Watcher (area g.) disguised as a trophy — ducks a
 - **Area i — Alcove:** 2 chain mail suits, 4 swords, locked iron chest (205 cp + 286 sp + 81 gp + 13 pp); niche hides potion of healing + scroll with 6-die fireball spell
 
 *If leader slain: all orcs flee to Lair C, taking all valuables; Lair B deserted thereafter.*
+
+## Exits
+
+Node IDs are room numbers (`B1`…) except unnumbered map features: `B_mouth` is the cave mouth onto the ravine; `B_g` Watcher post (g); `B_t` Alcove (t); `B_slope` Slope passage. `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- RAVINE ↔ B_mouth
+- B_mouth ↔ B9
+- B_mouth ↔ B7 [medium confidence]
+- B_mouth ↔ B_g [medium confidence]
+- B_g ↔ B8 [medium confidence]
+- B8 ↔ B9 [medium confidence] — guards rush west then south
+- B9 ↔ B10
+- B9 ↔ B_slope [medium confidence]
+- B10 ↔ B_slope [medium confidence]
+- B_slope ↔ B11 [door locked, medium confidence]
+- B_slope ↔ B12 [door, medium confidence]
+- B12 ↔ B_t [medium confidence]
+- B12 ↔ C13 (Lair C) [secret door, gm_only] — rival orc tribe; known to both leaders
+
+Overview map and ravine links: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Cross-References
 

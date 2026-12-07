@@ -1,0 +1,105 @@
+id,cave,name,notes
+RAVINE,-,Ravine floor (hub),"All eleven cave mouths open onto the ravine; ~200' wide, ~440' long, walls ~100' high."
+A_mouth,A,Cave mouth A,Entrance to lair A
+B_mouth,B,Cave mouth B,Entrance to lair B
+C_mouth,C,Cave mouth C,Entrance to lair C
+D_mouth,D,Cave mouth D,Entrance to lair D
+E_mouth,E,Cave mouth E,Entrance to lair E
+F_mouth,F,Cave mouth F,Entrance to lair F
+G_mouth,G,Cave mouth G,Entrance to lair G
+H_mouth,H,Cave mouth H,Entrance to lair H
+I_mouth,I,Cave mouth I,Entrance to lair I
+J_mouth,J,Cave mouth J,Entrance to lair J
+K_mouth,K,Cave mouth K,Entrance to lair K
+A_pit,A,Pit trap,30' inside entrance; 10' deep; lid closes. Planks stored at A1.
+A1,A,Guard room,6 kobold guards; throw spears; one runs to warn A4/A6
+A2,A,Giant rats,"18 giant rats (kobold pets), disease; leader rat wears silver chain"
+A3,A,Food storage,Locked; key on chieftain (A5)
+A4,A,Guard room,"3 large kobolds, chain mail, bows; fire down passage"
+A5,A,Kobold chieftain's room,Chieftain (battle axe) + 5 females; locked chest; key to A3
+A6,A,Common chamber,"17 male, 23 female, 8 young kobolds; join defence"
+A_cor,A,Corridor junction,Unnumbered passage joining A1/A3/A4/A6 (map-derived)
+B_g,B,Watcher post (g),Orc watcher behind fake 'trophy head' window; alerts B8
+B7,B,Guard room,4 orcs with spears
+B8,B,Guard room,4 orcs; flank west then south to B7/B9
+B9,B,Banquet area,30'x50'; empty; orcs from B10 set crossbow ambush here after first attack
+B10,B,Common room,"12 male, 18 female, 9 young orcs"
+B11,B,Storage chamber,Locked door
+B12,B,Orc leader's room,Leader + 2 mates; tapestries; secret door south to C13; catch needs 1 on d6 twice
+B_t,B,Alcove (t),"Orc leader's arms/treasure store; chest, boulder-covered niche with potion + scroll"
+B_slope,B,Slope passage,Unnumbered N-S slope connecting B9/B10 to the northern corridor
+C_cor,C,Entry passage,Trip strings ~10' in drop a weighted net and sound an alarm
+C14,C,Common chamber,"9 male, 8 female, 3 young orcs; reach entrance in 1 round"
+C15,C,Common hall,"6 male (2 crossbows), 4 female; reach entrance in 3 rounds"
+C_band,C,North E-W passage,Unnumbered passage north of entry; leads to C16 door and secret door to C13
+C16,C,Leader's room,"Guard (g) just inside door cannot be surprised; supplies; orc leader (3 HD, thrown hand axe) + mate"
+C13,C,Forgotten room,Secret meeting place of the B and C orc leaders; 2 giant centipedes; hidden gems
+D_jct,D,Inner passage junction,Unnumbered passage just inside the cave mouth
+D17,D,Guard chamber,"6 goblin guards, 60 spears; watch both passages (incl. hobgoblins from south)"
+D18,D,Guard chamber,6 goblin guards watching east; sack of 250 gp to hire ogre via secret door
+D19,D,Common room,"10 male, 14 female, 6 young goblins (+6 wandering goblins if not yet met)"
+D20,D,Chieftain's room,Goblin chief + 3 guards + females; treasure in bench secret drawer
+D21,D,Storage chamber,Goblin-scale stores; 4 goblin guards with crossbows at (g); hobgoblins raid via secret door
+D_stairs,D,Stairs,Stairs linking goblin guard chamber D17 with hobgoblin common room F23
+E22,E,Ogre cave,Ogre mercenary; bearskin bed; bag of 7 sacks; hidden magic items; secret door to D18
+F_door,F,Barred door,Barred oaken door with skulls; secret slide mechanism (1 in 6 to find); alerts F26 if forced
+F_jct,F,Inner passage junction,Unnumbered passage inside the barred door (map-derived)
+F_jct_left,F,Left Inner passage junction,Unnumbered passage to the left of the inner junction (map-derived)
+F_jct_right,F,Right Inner passage junction,Unnumbered passage to the right of the inner junction (map-derived)
+F26,F,Guard room,6 hobgoblins (3 crossbows); rush to entry in 2 rounds; alert F27
+F27,F,Armory,3 hobgoblin guards; large arms stock; secret entrance to F31
+F31,F,Guard room,4 hobgoblins; pass word to F29/F30/F27
+F29,F,Guard room,2 hobgoblins + 2 females; alert F30/F31; stairs to F28
+F30,F,Hobgoblin chief's quarters,Chief (5 HD) + 4 females; false-bottom box; wand in kindling
+F28,F,Storeroom,Goods stolen from goblins; 1 guard (+4 hobgoblin looting party); secret door to D21
+F_south,F,South passage + stairs,Stairs down from the barred-door area to the lower E-W hall (map-derived)
+F25,F,Common chamber,"Prepared for a feast; 4 male, 5 female, 9 young hobgoblins"
+F24,F,Prisoners,"Captives awaiting the feast (orc, 2 men-at-arms, merchant's wife, crazy gnoll, etc.)"
+F23,F,Common room,"5 male, 8 female, 3 young hobgoblins; east door to goblin lair"
+G32a,G,Empty gallery,"Bones/rotting corpses; searching can attract owlbear (G34), rats or gray ooze (G33)"
+G32b,G,Empty gallery,as G32a
+G32c,G,Empty gallery,as G32a
+G32d,G,Empty gallery,as G32a
+G33,G,Shallow pool,2-3 gray oozes (ceiling/pool edge); jeweled goblet in water
+G34,G,Owlbear's den,Owlbear; protection-from-undead scroll in bone tube
+H_jct,H,Entry hall junction,Unnumbered junction inside entrance; signs welcome humanoids (trap)
+H35,H,Guard room,3 bugbears; gong
+H_ncor,H,North corridor (stairs),Unnumbered N-S corridor with stairs leading to H36/H37
+H36,H,Chieftain's room,Bugbear chief + mate; high gray chest; knows secret door (escape route)
+H37,H,Spoils room,Locked; key on chieftain; breaking in alerts H35/H36
+H_slope,H,Slope,Slope from entry area up to H38
+H38,H,Common room,"3 male, 7 female, 3 young bugbears"
+H39,H,Guard room,2 male + 3 female bugbears; keys to H40/H41; stairs
+H40,H,Slave pen,"Iron door, barred/chained/padlocked; mixed humanoid + human slaves"
+H41,H,Slave pen,"Iron door, barred/chained/padlocked; hobgoblins, gnolls, rebel bugbear, 4th-level 'Hero'"
+I42,I,Stirge cave,13 stirges; labyrinth direction-confusion begins 30' past mouth
+I43,I,Fire beetles,3 fire beetles; map shows secret door (S) toward H36
+I44,I,Fire beetles,2 fire beetles
+I45,I,Minotaur,Minotaur; treasure behind stone slab (secret door); escape route to H36 per text
+J46,J,Guard room,4 gnolls (2 bows)
+J_jct,J,Stair junction,Passage north of J46 with stairs; leads to J47/J49 (map-derived)
+J47,J,Guard room,3 male + 5 female gnolls
+J48,J,Locked room,Store/armory; cursed sword; leaking ale barrel
+J49,J,Common room,"Gnoll tribe's common room (males, females, 18 young)"
+J50,J,Gnoll chieftain's quarters,Chief + 2 sons + 4 females; fireplace chimney escape; SECRET door to K63
+K_j,K,Entry junction,Unnumbered junction inside entrance; zombies investigate noise
+K54,K,Acolytes' chamber,4 acolytes (1st-level clerics)
+K_w,K,West corridor / slope,Long unnumbered corridor west of junction (map-derived)
+K55,K,Chapel of Evil Chaos,Altar with cursed relic vessels; tapestry
+K56,K,Adepts' chamber,4 adepts (2nd-level clerics); evil books; will strike the great bell (K58)
+K_ne,K,Corridor to temple/priest,"Unnumbered corridor between K56, K57, temple and K59 (map-derived)"
+K57,K,Hall of undead warriors,20 skeletons + 20 zombies; march to temple when bell rings
+K58,K,Temple of Evil Chaos,Great iron bell; altars; dais/throne with gems; mesmerizing wall forms
+K59g,K,Anteroom (59g),Guest anteroom; 3 zombie guards; golden flagon/cups
+K59,K,Chambers of the evil priest,High priest; bed with demon idol; wardrobe secret door -> corridor
+K_e,K,East corridor hub,Unnumbered corridor system east of junction (map-derived)
+K60,K,Guest chamber,Lower room for important guests
+K61,K,Torture chamber,Torturer; viewing area
+K62,K,Crypt,Door bolted; tombs; one holds a wight
+K63,K,Storage chamber,Gelatinous cube may arrive; SECRET door to gnoll chieftain J50
+K64,K,Cell,"Iron door, locked and barred, window; dangerous prisoner/guardian"
+K_s,K,South corridor,Corridor south from K junction towards K52 (map-derived)
+K52,K,Hall of skeletons,Dais/throne with 4 garnets; 12 skeletons animate when touched
+K53,K,Guard room,8 zombies at either end of hall; attack unless robed/amulet
+K51,K,Boulder-filled passage,Sealed tunnel (~400 man-turns to clear); DM may lead outside SW or to Cave of the Unknown
+K_offmap,K,Off map (beyond boulders),"Area beyond the boulder-filled passage; DM's choice: outside SW of the Caves of Chaos, or on to the Cave of the Unknown"

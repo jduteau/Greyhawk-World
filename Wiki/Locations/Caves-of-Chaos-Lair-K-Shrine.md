@@ -14,7 +14,7 @@ updated: 2026-12-06
 
 # Caves of Chaos — Lair K: Shrine of Evil Chaos
 
-Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original.
+Part of the [[Wiki/Locations/Caves-of-Chaos]]. Split out from the parent page on 2026-12-06; content is unchanged from the original. Exits are listed in the `## Exits` section below; overview map: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Lair Description
 
@@ -35,6 +35,38 @@ Foul draft at entrance. Worn, echoing corridors (+2 chance of being surprised). 
 - **Room 62 — The Crypt:** Bolted door; many coffins and sarcophagi; sixth tomb holds Wight (HD 3★, drains 1 level); secret compartment in wight's tomb: sword +2, scroll of protection from undead, helm of alignment change, silver dagger with gems (800 gp)
 - **Room 63 — Storage Chamber:** Gelatinous cube arrives after 3 rounds (AC 8, HD 4★, paralyzation); cube contains d12 each cp/sp/ep/gp/pp + wand of enemy detection (9 charges, ruined in 1 turn by digestive juices); secret door leads to Gnoll Room 50
 - **Room 64 — Cell:** Iron door, locked and barred; medusa prisoner (AC 8, HD 4★★, hp 20; bite = asp hair = save vs. poison or die; looking at face = save or turn to stone); has potion of stone to flesh (6 uses) but will not give it willingly; captive medusa will promise to help if freed, then attempt to stone her rescuers
+
+## Exits
+
+Node IDs are room numbers (`K1`…) except unnumbered map features: `K_mouth` is the cave mouth onto the ravine; `K_j` Entry junction; `K_w` West corridor / slope; `K_ne` Corridor to temple/priest; `K_e` East corridor hub; `K_s` South corridor; `K_offmap` Off map (beyond boulders). `↔` is two-way, `→` one-way. Confidence is shown only when below high. Secret doors are `gm_only`.
+
+- RAVINE ↔ K_mouth
+- J50 (Lair J) ↔ K63 [secret door, gm_only] — passage unknown to gnolls
+- K_mouth ↔ K_j
+- K_j ↔ K54 [door, medium confidence]
+- K_j ↔ K_w [slope, medium confidence]
+- K_w ↔ K55 [medium confidence]
+- K_w ↔ K56 [door, medium confidence]
+- K_w ↔ K_ne [low confidence]
+- K_ne ↔ K57 [door, medium confidence] — 57 has south door + north exit to temple
+- K57 ↔ K58 [curtain, medium confidence]
+- K_ne ↔ K58 [curtain, low confidence]
+- K58 ↔ K59g [low confidence]
+- K59g ↔ K59 [door, medium confidence]
+- K59 ↔ K_ne [secret door, gm_only, medium confidence] — wardrobe secret door -> short passage -> second secret door
+- K_j ↔ K_e [door, medium confidence] — door + stairs east of junction
+- K_e ↔ K60 [door, medium confidence]
+- K_e ↔ K61 [stairs, medium confidence]
+- K_e ↔ K62 [door bolted, low confidence]
+- K_e ↔ K63 [medium confidence]
+- K_e ↔ K64 [door locked, medium confidence]
+- K_j ↔ K_s [low confidence]
+- K_s ↔ K51 [low confidence]
+- K52 ↔ K51 [low confidence]
+- K_s ↔ K53 [low confidence]
+- K51 ↔ K_offmap [blocked] — ~400 man-turns to clear a human-sized gap
+
+Overview map and ravine links: [[Wiki/Maps/Caves-Overview-Map]].
 
 ## Cross-References
 

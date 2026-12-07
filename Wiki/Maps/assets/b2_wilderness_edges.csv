@@ -1,0 +1,10 @@
+from,to,type,confidence,source,bidirectional,note
+KEEP,ROAD,open,medium,map,True,Road leads from the Keep
+ROAD,CAVES,open,medium,map+text,True,Trail to the ravine; travel takes time and risk of encounters
+CAVES,UNK,open,low,text,True,Text says Cave of the Unknown lies off the Caves map; not on the area map
+ROAD,W1,open,low,map,True,Mapped by position only
+ROAD,W2,open,low,map,True,Mapped by position only
+ROAD,W3,open,low,map,True,Mapped by position only
+ROAD,W4,open,low,map,True,Mapped by position only
+W1,FENS,open,medium,map,True,Lair sits in the fens
+W4,FOREST,open,low,map,True,Hermit's place in the forest

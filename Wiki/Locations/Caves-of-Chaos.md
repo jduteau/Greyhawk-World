@@ -16,6 +16,8 @@ updated: 2026-12-06
 
 A ravine complex containing seven distinct humanoid lairs and a shrine to evil chaos. The primary adventuring site in [[Wiki/Modules/B2-Keep-on-the-Borderlands]], located in the wilderness near [[Wiki/Locations/Keep-on-the-Borderlands]].
 
+Map: [[Wiki/Maps/Caves-Overview-Map]] (ravine and links between lairs). Room-level exits are in each lair page's `## Exits` section.
+
 ## Overview
 
 The Caves of Chaos fill a ravine of worn, cave-pocked rock. Each lair is semi-independent but loosely connected through alliances, rivalries, and the overarching influence of the [[Wiki/Factions/Temple-of-Evil-Chaos]] (Lair K). Monster losses in all lairs cannot be replaced during normal play — the Caves grow safer with each successful raid.

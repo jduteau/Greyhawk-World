@@ -14,6 +14,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 |-----------|--------------|-----|
 | Modules | 8 | ✓ |
 | Locations | 19 | ✓ |
+| Maps | 4 | ✓ |
 | NPCs | 34 | ✓ |
 | PCs | 5 | ✓ |
 | Factions | 11 | ✓ |
@@ -22,7 +23,7 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | World | 1 | ✓ |
 | Lore | 0 | ✓ |
 | State | 1 | ✓ |
-| **Total** | **87** (+ 12 hub/meta = **99**) | |
+| **Total** | **91** (+ 13 hub/meta = **104**) | |
 
 By type: entity 58 · knowledge 16 · project 2 · hub 11 · schema 1
 

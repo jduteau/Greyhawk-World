@@ -12,7 +12,7 @@ agent (querying during play). Write every page to serve both.
 
 ## Namespace Conventions
 
-- Top-Level: Wiki/Locations, Wiki/NPCs, Wiki/PCs, Wiki/Factions, Wiki/Sessions, Wiki/Conspiracy, Wiki/World, Wiki/Lore, Wiki/Modules, Wiki/State
+- Top-Level: Wiki/Locations, Wiki/NPCs, Wiki/PCs, Wiki/Factions, Wiki/Sessions, Wiki/Conspiracy, Wiki/World, Wiki/Lore, Wiki/Modules, Wiki/State, Wiki/Maps
 - Page Naming: Title Case, hyphens for multi-word (`Wiki/Projects/My-Project`)
 - Max Depth: 3 levels (e.g., `Wiki/NPCs/Person/NPCName`)
 - Hub Pages: Every namespace level has a hub page listing its children
@@ -32,6 +32,7 @@ agent (querying during play). Write every page to serve both.
 | `Wiki/Lore` | In-world documents, rumors, legends, inscriptions | knowledge |
 | `Wiki/Modules` | Module metadata and campaign placement notes | knowledge |
 | `Wiki/State` | Current session state block (overwritten each session) | knowledge |
+| `Wiki/Maps` | Connection maps: overview, Keep, interior and wilderness maps (domain: map) | knowledge |
 
 
 ## Page Types and Required Properties
@@ -289,12 +290,13 @@ module metadata.
 - In-world documents, rumors, legends, inscriptions → domain: lore
 - Module catalogue entry and campaign placement notes → domain: module
 - Current session state block → domain: state
+- Map of a location's connections → domain: map
 
 **Required YAML frontmatter (all knowledge pages):**
 
 ```yaml
 type: knowledge
-domain: conspiracy | world | lore | module | state
+domain: conspiracy | world | lore | module | state | map
 confidence: canon | established | inferred | emergent
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -593,6 +595,40 @@ Do not silently resolve contradictions. Surface them for human review.
 11. Set `updated` on all changed pages
 12. Git commit after ingest
 
+#### domain: map
+
+Maps give an AI GM exits and adjacency as **text**. Images are for human
+browsing only; the JSON/CSV graph files in `Wiki/Maps/assets/` are source
+data for people and tooling and are never read by the GM.
+
+Additional required fields:
+
+```yaml
+covers: "[[Wiki/Locations/...]]"
+```
+
+**Where exits live:**
+
+- Room-level exits go in an `## Exits` section on the Location page itself
+  (one lair, one building), so a lookup needs one page, not two.
+- Overview, image and low-confidence maps get a page in `Wiki/Maps`.
+- Each Location with a map links to it with a `Map:` line near the top;
+  each Map page links back to its Location in `covers` and the body.
+
+**Exits section format:** one line per connection, `A ↔ B` for two-way,
+`A → B` for one-way, with `[type]` only when not a plain opening, and
+`confidence` only when below high. Types: open, door, door locked,
+door barred, door bolted, secret door, stairs, slope, trap, curtain,
+blocked, walkway. Secret doors carry `gm_only`. Unnumbered map features
+(`B_slope`, `A_cor`) are explained in a legend line.
+
+**Campaign overrides:** when play changes a connection (collapsed passage,
+barred door), edit that exits line and tag it `[Session N]`, and mention it
+in the Session page. Map pages and Exits sections are otherwise append-only.
+
+**Confidence:** map-derived guesses are inferred or medium/low per edge.
+Guild House labels and the Wilderness layout are `inferred` until verified.
+
 ## Lint Rules
 
 **Standard rules:**
@@ -619,6 +655,10 @@ Do not silently resolve contradictions. Surface them for human review.
 - **Credential Leak** — scan for token/password/secret patterns
 - **Empty Pages** — only properties, no content
 - **Cross-Ref Minimum** — fewer than 1 outgoing link
+- **Map Links** — every Location with a `Map:` line must link to an existing
+  Map page; every Map page's `covers` target must link back; every node ID
+  in an exits line must exist on that page; every Exits line must use a
+  known type; every secret door must carry `gm_only`.
 - **Large Page (advisory)** — page body over **2,000 words** → info-level
   warning suggesting a split into a parent overview plus child pages
   (same namespace, parent links every child). Never enforced and never

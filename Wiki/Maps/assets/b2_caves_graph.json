@@ -1,0 +1,1656 @@
+{
+ "nodes": [
+  {
+   "id": "RAVINE",
+   "cave": "-",
+   "name": "Ravine floor (hub)",
+   "notes": "All eleven cave mouths open onto the ravine; ~200' wide, ~440' long, walls ~100' high."
+  },
+  {
+   "id": "A_mouth",
+   "cave": "A",
+   "name": "Cave mouth A",
+   "notes": "Entrance to lair A"
+  },
+  {
+   "id": "B_mouth",
+   "cave": "B",
+   "name": "Cave mouth B",
+   "notes": "Entrance to lair B"
+  },
+  {
+   "id": "C_mouth",
+   "cave": "C",
+   "name": "Cave mouth C",
+   "notes": "Entrance to lair C"
+  },
+  {
+   "id": "D_mouth",
+   "cave": "D",
+   "name": "Cave mouth D",
+   "notes": "Entrance to lair D"
+  },
+  {
+   "id": "E_mouth",
+   "cave": "E",
+   "name": "Cave mouth E",
+   "notes": "Entrance to lair E"
+  },
+  {
+   "id": "F_mouth",
+   "cave": "F",
+   "name": "Cave mouth F",
+   "notes": "Entrance to lair F"
+  },
+  {
+   "id": "G_mouth",
+   "cave": "G",
+   "name": "Cave mouth G",
+   "notes": "Entrance to lair G"
+  },
+  {
+   "id": "H_mouth",
+   "cave": "H",
+   "name": "Cave mouth H",
+   "notes": "Entrance to lair H"
+  },
+  {
+   "id": "I_mouth",
+   "cave": "I",
+   "name": "Cave mouth I",
+   "notes": "Entrance to lair I"
+  },
+  {
+   "id": "J_mouth",
+   "cave": "J",
+   "name": "Cave mouth J",
+   "notes": "Entrance to lair J"
+  },
+  {
+   "id": "K_mouth",
+   "cave": "K",
+   "name": "Cave mouth K",
+   "notes": "Entrance to lair K"
+  },
+  {
+   "id": "A_pit",
+   "cave": "A",
+   "name": "Pit trap",
+   "notes": "30' inside entrance; 10' deep; lid closes. Planks stored at A1."
+  },
+  {
+   "id": "A1",
+   "cave": "A",
+   "name": "Guard room",
+   "notes": "6 kobold guards; throw spears; one runs to warn A4/A6"
+  },
+  {
+   "id": "A2",
+   "cave": "A",
+   "name": "Giant rats",
+   "notes": "18 giant rats (kobold pets), disease; leader rat wears silver chain"
+  },
+  {
+   "id": "A3",
+   "cave": "A",
+   "name": "Food storage",
+   "notes": "Locked; key on chieftain (A5)"
+  },
+  {
+   "id": "A4",
+   "cave": "A",
+   "name": "Guard room",
+   "notes": "3 large kobolds, chain mail, bows; fire down passage"
+  },
+  {
+   "id": "A5",
+   "cave": "A",
+   "name": "Kobold chieftain's room",
+   "notes": "Chieftain (battle axe) + 5 females; locked chest; key to A3"
+  },
+  {
+   "id": "A6",
+   "cave": "A",
+   "name": "Common chamber",
+   "notes": "17 male, 23 female, 8 young kobolds; join defence"
+  },
+  {
+   "id": "A_cor",
+   "cave": "A",
+   "name": "Corridor junction",
+   "notes": "Unnumbered passage joining A1/A3/A4/A6 (map-derived)"
+  },
+  {
+   "id": "B_g",
+   "cave": "B",
+   "name": "Watcher post (g)",
+   "notes": "Orc watcher behind fake 'trophy head' window; alerts B8"
+  },
+  {
+   "id": "B7",
+   "cave": "B",
+   "name": "Guard room",
+   "notes": "4 orcs with spears"
+  },
+  {
+   "id": "B8",
+   "cave": "B",
+   "name": "Guard room",
+   "notes": "4 orcs; flank west then south to B7/B9"
+  },
+  {
+   "id": "B9",
+   "cave": "B",
+   "name": "Banquet area",
+   "notes": "30'x50'; empty; orcs from B10 set crossbow ambush here after first attack"
+  },
+  {
+   "id": "B10",
+   "cave": "B",
+   "name": "Common room",
+   "notes": "12 male, 18 female, 9 young orcs"
+  },
+  {
+   "id": "B11",
+   "cave": "B",
+   "name": "Storage chamber",
+   "notes": "Locked door"
+  },
+  {
+   "id": "B12",
+   "cave": "B",
+   "name": "Orc leader's room",
+   "notes": "Leader + 2 mates; tapestries; secret door south to C13; catch needs 1 on d6 twice"
+  },
+  {
+   "id": "B_t",
+   "cave": "B",
+   "name": "Alcove (t)",
+   "notes": "Orc leader's arms/treasure store; chest, boulder-covered niche with potion + scroll"
+  },
+  {
+   "id": "B_slope",
+   "cave": "B",
+   "name": "Slope passage",
+   "notes": "Unnumbered N-S slope connecting B9/B10 to the northern corridor"
+  },
+  {
+   "id": "C_cor",
+   "cave": "C",
+   "name": "Entry passage",
+   "notes": "Trip strings ~10' in drop a weighted net and sound an alarm"
+  },
+  {
+   "id": "C14",
+   "cave": "C",
+   "name": "Common chamber",
+   "notes": "9 male, 8 female, 3 young orcs; reach entrance in 1 round"
+  },
+  {
+   "id": "C15",
+   "cave": "C",
+   "name": "Common hall",
+   "notes": "6 male (2 crossbows), 4 female; reach entrance in 3 rounds"
+  },
+  {
+   "id": "C_band",
+   "cave": "C",
+   "name": "North E-W passage",
+   "notes": "Unnumbered passage north of entry; leads to C16 door and secret door to C13"
+  },
+  {
+   "id": "C16",
+   "cave": "C",
+   "name": "Leader's room",
+   "notes": "Guard (g) just inside door cannot be surprised; supplies; orc leader (3 HD, thrown hand axe) + mate"
+  },
+  {
+   "id": "C13",
+   "cave": "C",
+   "name": "Forgotten room",
+   "notes": "Secret meeting place of the B and C orc leaders; 2 giant centipedes; hidden gems"
+  },
+  {
+   "id": "D_jct",
+   "cave": "D",
+   "name": "Inner passage junction",
+   "notes": "Unnumbered passage just inside the cave mouth"
+  },
+  {
+   "id": "D17",
+   "cave": "D",
+   "name": "Guard chamber",
+   "notes": "6 goblin guards, 60 spears; watch both passages (incl. hobgoblins from south)"
+  },
+  {
+   "id": "D18",
+   "cave": "D",
+   "name": "Guard chamber",
+   "notes": "6 goblin guards watching east; sack of 250 gp to hire ogre via secret door"
+  },
+  {
+   "id": "D19",
+   "cave": "D",
+   "name": "Common room",
+   "notes": "10 male, 14 female, 6 young goblins (+6 wandering goblins if not yet met)"
+  },
+  {
+   "id": "D20",
+   "cave": "D",
+   "name": "Chieftain's room",
+   "notes": "Goblin chief + 3 guards + females; treasure in bench secret drawer"
+  },
+  {
+   "id": "D21",
+   "cave": "D",
+   "name": "Storage chamber",
+   "notes": "Goblin-scale stores; 4 goblin guards with crossbows at (g); hobgoblins raid via secret door"
+  },
+  {
+   "id": "D_stairs",
+   "cave": "D",
+   "name": "Stairs",
+   "notes": "Stairs linking goblin guard chamber D17 with hobgoblin common room F23"
+  },
+  {
+   "id": "E22",
+   "cave": "E",
+   "name": "Ogre cave",
+   "notes": "Ogre mercenary; bearskin bed; bag of 7 sacks; hidden magic items; secret door to D18"
+  },
+  {
+   "id": "F_door",
+   "cave": "F",
+   "name": "Barred door",
+   "notes": "Barred oaken door with skulls; secret slide mechanism (1 in 6 to find); alerts F26 if forced"
+  },
+  {
+   "id": "F_jct",
+   "cave": "F",
+   "name": "Inner passage junction",
+   "notes": "Unnumbered passage inside the barred door (map-derived)"
+  },
+  {
+   "id": "F_jct_left",
+   "cave": "F",
+   "name": "Left Inner passage junction",
+   "notes": "Unnumbered passage to the left of the inner junction (map-derived)"
+  },
+  {
+   "id": "F_jct_right",
+   "cave": "F",
+   "name": "Right Inner passage junction",
+   "notes": "Unnumbered passage to the right of the inner junction (map-derived)"
+  },
+  {
+   "id": "F26",
+   "cave": "F",
+   "name": "Guard room",
+   "notes": "6 hobgoblins (3 crossbows); rush to entry in 2 rounds; alert F27"
+  },
+  {
+   "id": "F27",
+   "cave": "F",
+   "name": "Armory",
+   "notes": "3 hobgoblin guards; large arms stock; secret entrance to F31"
+  },
+  {
+   "id": "F31",
+   "cave": "F",
+   "name": "Guard room",
+   "notes": "4 hobgoblins; pass word to F29/F30/F27"
+  },
+  {
+   "id": "F29",
+   "cave": "F",
+   "name": "Guard room",
+   "notes": "2 hobgoblins + 2 females; alert F30/F31; stairs to F28"
+  },
+  {
+   "id": "F30",
+   "cave": "F",
+   "name": "Hobgoblin chief's quarters",
+   "notes": "Chief (5 HD) + 4 females; false-bottom box; wand in kindling"
+  },
+  {
+   "id": "F28",
+   "cave": "F",
+   "name": "Storeroom",
+   "notes": "Goods stolen from goblins; 1 guard (+4 hobgoblin looting party); secret door to D21"
+  },
+  {
+   "id": "F_south",
+   "cave": "F",
+   "name": "South passage + stairs",
+   "notes": "Stairs down from the barred-door area to the lower E-W hall (map-derived)"
+  },
+  {
+   "id": "F25",
+   "cave": "F",
+   "name": "Common chamber",
+   "notes": "Prepared for a feast; 4 male, 5 female, 9 young hobgoblins"
+  },
+  {
+   "id": "F24",
+   "cave": "F",
+   "name": "Prisoners",
+   "notes": "Captives awaiting the feast (orc, 2 men-at-arms, merchant's wife, crazy gnoll, etc.)"
+  },
+  {
+   "id": "F23",
+   "cave": "F",
+   "name": "Common room",
+   "notes": "5 male, 8 female, 3 young hobgoblins; east door to goblin lair"
+  },
+  {
+   "id": "G32a",
+   "cave": "G",
+   "name": "Empty gallery",
+   "notes": "Bones/rotting corpses; searching can attract owlbear (G34), rats or gray ooze (G33)"
+  },
+  {
+   "id": "G32b",
+   "cave": "G",
+   "name": "Empty gallery",
+   "notes": "as G32a"
+  },
+  {
+   "id": "G32c",
+   "cave": "G",
+   "name": "Empty gallery",
+   "notes": "as G32a"
+  },
+  {
+   "id": "G32d",
+   "cave": "G",
+   "name": "Empty gallery",
+   "notes": "as G32a"
+  },
+  {
+   "id": "G33",
+   "cave": "G",
+   "name": "Shallow pool",
+   "notes": "2-3 gray oozes (ceiling/pool edge); jeweled goblet in water"
+  },
+  {
+   "id": "G34",
+   "cave": "G",
+   "name": "Owlbear's den",
+   "notes": "Owlbear; protection-from-undead scroll in bone tube"
+  },
+  {
+   "id": "H_jct",
+   "cave": "H",
+   "name": "Entry hall junction",
+   "notes": "Unnumbered junction inside entrance; signs welcome humanoids (trap)"
+  },
+  {
+   "id": "H35",
+   "cave": "H",
+   "name": "Guard room",
+   "notes": "3 bugbears; gong"
+  },
+  {
+   "id": "H_ncor",
+   "cave": "H",
+   "name": "North corridor (stairs)",
+   "notes": "Unnumbered N-S corridor with stairs leading to H36/H37"
+  },
+  {
+   "id": "H36",
+   "cave": "H",
+   "name": "Chieftain's room",
+   "notes": "Bugbear chief + mate; high gray chest; knows secret door (escape route)"
+  },
+  {
+   "id": "H37",
+   "cave": "H",
+   "name": "Spoils room",
+   "notes": "Locked; key on chieftain; breaking in alerts H35/H36"
+  },
+  {
+   "id": "H_slope",
+   "cave": "H",
+   "name": "Slope",
+   "notes": "Slope from entry area up to H38"
+  },
+  {
+   "id": "H38",
+   "cave": "H",
+   "name": "Common room",
+   "notes": "3 male, 7 female, 3 young bugbears"
+  },
+  {
+   "id": "H39",
+   "cave": "H",
+   "name": "Guard room",
+   "notes": "2 male + 3 female bugbears; keys to H40/H41; stairs"
+  },
+  {
+   "id": "H40",
+   "cave": "H",
+   "name": "Slave pen",
+   "notes": "Iron door, barred/chained/padlocked; mixed humanoid + human slaves"
+  },
+  {
+   "id": "H41",
+   "cave": "H",
+   "name": "Slave pen",
+   "notes": "Iron door, barred/chained/padlocked; hobgoblins, gnolls, rebel bugbear, 4th-level 'Hero'"
+  },
+  {
+   "id": "I42",
+   "cave": "I",
+   "name": "Stirge cave",
+   "notes": "13 stirges; labyrinth direction-confusion begins 30' past mouth"
+  },
+  {
+   "id": "I43",
+   "cave": "I",
+   "name": "Fire beetles",
+   "notes": "3 fire beetles; map shows secret door (S) toward H36"
+  },
+  {
+   "id": "I44",
+   "cave": "I",
+   "name": "Fire beetles",
+   "notes": "2 fire beetles"
+  },
+  {
+   "id": "I45",
+   "cave": "I",
+   "name": "Minotaur",
+   "notes": "Minotaur; treasure behind stone slab (secret door); escape route to H36 per text"
+  },
+  {
+   "id": "J46",
+   "cave": "J",
+   "name": "Guard room",
+   "notes": "4 gnolls (2 bows)"
+  },
+  {
+   "id": "J_jct",
+   "cave": "J",
+   "name": "Stair junction",
+   "notes": "Passage north of J46 with stairs; leads to J47/J49 (map-derived)"
+  },
+  {
+   "id": "J47",
+   "cave": "J",
+   "name": "Guard room",
+   "notes": "3 male + 5 female gnolls"
+  },
+  {
+   "id": "J48",
+   "cave": "J",
+   "name": "Locked room",
+   "notes": "Store/armory; cursed sword; leaking ale barrel"
+  },
+  {
+   "id": "J49",
+   "cave": "J",
+   "name": "Common room",
+   "notes": "Gnoll tribe's common room (males, females, 18 young)"
+  },
+  {
+   "id": "J50",
+   "cave": "J",
+   "name": "Gnoll chieftain's quarters",
+   "notes": "Chief + 2 sons + 4 females; fireplace chimney escape; SECRET door to K63"
+  },
+  {
+   "id": "K_j",
+   "cave": "K",
+   "name": "Entry junction",
+   "notes": "Unnumbered junction inside entrance; zombies investigate noise"
+  },
+  {
+   "id": "K54",
+   "cave": "K",
+   "name": "Acolytes' chamber",
+   "notes": "4 acolytes (1st-level clerics)"
+  },
+  {
+   "id": "K_w",
+   "cave": "K",
+   "name": "West corridor / slope",
+   "notes": "Long unnumbered corridor west of junction (map-derived)"
+  },
+  {
+   "id": "K55",
+   "cave": "K",
+   "name": "Chapel of Evil Chaos",
+   "notes": "Altar with cursed relic vessels; tapestry"
+  },
+  {
+   "id": "K56",
+   "cave": "K",
+   "name": "Adepts' chamber",
+   "notes": "4 adepts (2nd-level clerics); evil books; will strike the great bell (K58)"
+  },
+  {
+   "id": "K_ne",
+   "cave": "K",
+   "name": "Corridor to temple/priest",
+   "notes": "Unnumbered corridor between K56, K57, temple and K59 (map-derived)"
+  },
+  {
+   "id": "K57",
+   "cave": "K",
+   "name": "Hall of undead warriors",
+   "notes": "20 skeletons + 20 zombies; march to temple when bell rings"
+  },
+  {
+   "id": "K58",
+   "cave": "K",
+   "name": "Temple of Evil Chaos",
+   "notes": "Great iron bell; altars; dais/throne with gems; mesmerizing wall forms"
+  },
+  {
+   "id": "K59g",
+   "cave": "K",
+   "name": "Anteroom (59g)",
+   "notes": "Guest anteroom; 3 zombie guards; golden flagon/cups"
+  },
+  {
+   "id": "K59",
+   "cave": "K",
+   "name": "Chambers of the evil priest",
+   "notes": "High priest; bed with demon idol; wardrobe secret door -> corridor"
+  },
+  {
+   "id": "K_e",
+   "cave": "K",
+   "name": "East corridor hub",
+   "notes": "Unnumbered corridor system east of junction (map-derived)"
+  },
+  {
+   "id": "K60",
+   "cave": "K",
+   "name": "Guest chamber",
+   "notes": "Lower room for important guests"
+  },
+  {
+   "id": "K61",
+   "cave": "K",
+   "name": "Torture chamber",
+   "notes": "Torturer; viewing area"
+  },
+  {
+   "id": "K62",
+   "cave": "K",
+   "name": "Crypt",
+   "notes": "Door bolted; tombs; one holds a wight"
+  },
+  {
+   "id": "K63",
+   "cave": "K",
+   "name": "Storage chamber",
+   "notes": "Gelatinous cube may arrive; SECRET door to gnoll chieftain J50"
+  },
+  {
+   "id": "K64",
+   "cave": "K",
+   "name": "Cell",
+   "notes": "Iron door, locked and barred, window; dangerous prisoner/guardian"
+  },
+  {
+   "id": "K_s",
+   "cave": "K",
+   "name": "South corridor",
+   "notes": "Corridor south from K junction towards K52 (map-derived)"
+  },
+  {
+   "id": "K52",
+   "cave": "K",
+   "name": "Hall of skeletons",
+   "notes": "Dais/throne with 4 garnets; 12 skeletons animate when touched"
+  },
+  {
+   "id": "K53",
+   "cave": "K",
+   "name": "Guard room",
+   "notes": "8 zombies at either end of hall; attack unless robed/amulet"
+  },
+  {
+   "id": "K51",
+   "cave": "K",
+   "name": "Boulder-filled passage",
+   "notes": "Sealed tunnel (~400 man-turns to clear); DM may lead outside SW or to Cave of the Unknown"
+  },
+  {
+   "id": "K_offmap",
+   "cave": "K",
+   "name": "Off map (beyond boulders)",
+   "notes": "Area beyond the boulder-filled passage; DM's choice: outside SW of the Caves of Chaos, or on to the Cave of the Unknown"
+  }
+ ],
+ "edges": [
+  {
+   "from": "RAVINE",
+   "to": "A_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "B_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "C_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "D_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "E_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "F_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "G_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "H_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "I_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "J_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "RAVINE",
+   "to": "K_mouth",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A_mouth",
+   "to": "A_pit",
+   "type": "trap",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "pit lid closes"
+  },
+  {
+   "from": "A_pit",
+   "to": "A1",
+   "type": "open",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A1",
+   "to": "A2",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "noise at pit attracts A1 and A2"
+  },
+  {
+   "from": "A1",
+   "to": "A_cor",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A_cor",
+   "to": "A3",
+   "type": "door_locked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A_cor",
+   "to": "A4",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A4",
+   "to": "A5",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "A_cor",
+   "to": "A6",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_mouth",
+   "to": "B9",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_mouth",
+   "to": "B7",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_mouth",
+   "to": "B_g",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_g",
+   "to": "B8",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B8",
+   "to": "B9",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "guards rush west then south"
+  },
+  {
+   "from": "B9",
+   "to": "B10",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B9",
+   "to": "B_slope",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B10",
+   "to": "B_slope",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_slope",
+   "to": "B11",
+   "type": "door_locked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B_slope",
+   "to": "B12",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B12",
+   "to": "B_t",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "B12",
+   "to": "C13",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "rival orc tribe; known to both leaders"
+  },
+  {
+   "from": "C_mouth",
+   "to": "C_cor",
+   "type": "trap",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "net trap trip-strings ~10' from entrance"
+  },
+  {
+   "from": "C_cor",
+   "to": "C14",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C_cor",
+   "to": "C15",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C_cor",
+   "to": "C_band",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C_band",
+   "to": "C16",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "C_band",
+   "to": "C13",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D_mouth",
+   "to": "D_jct",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D_jct",
+   "to": "D17",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D_jct",
+   "to": "D18",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D17",
+   "to": "D_stairs",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D_stairs",
+   "to": "F23",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "F23 'east door communicates with goblin lair'"
+  },
+  {
+   "from": "D18",
+   "to": "D19",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D19",
+   "to": "D20",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "D20",
+   "to": "D21",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "via the (g) guard post"
+  },
+  {
+   "from": "D18",
+   "to": "E22",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "ogre hired through it"
+  },
+  {
+   "from": "D21",
+   "to": "F28",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "hobgoblins steal supplies via it"
+  },
+  {
+   "from": "E_mouth",
+   "to": "E22",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_mouth",
+   "to": "F_door",
+   "type": "door_barred",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_door",
+   "to": "F_jct",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct",
+   "to": "F_jct_left",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct_left",
+   "to": "F26",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct_left",
+   "to": "F27",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F27",
+   "to": "F31",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "text says 'secret entrance' to alert chief"
+  },
+  {
+   "from": "F31",
+   "to": "F29",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F31",
+   "to": "F30",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F29",
+   "to": "F30",
+   "type": "door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "F29 females alert F30 and F31"
+  },
+  {
+   "from": "F29",
+   "to": "F28",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct",
+   "to": "F_south",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_south",
+   "to": "F25",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct",
+   "to": "F_jct_right",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct_right",
+   "to": "F24",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "F_jct_right",
+   "to": "F23",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G_mouth",
+   "to": "G32a",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G32a",
+   "to": "G32b",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G32b",
+   "to": "G32c",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G32c",
+   "to": "G32d",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G32b",
+   "to": "G33",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "G32d",
+   "to": "G34",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_mouth",
+   "to": "H_jct",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_jct",
+   "to": "H35",
+   "type": "open",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_jct",
+   "to": "H_slope",
+   "type": "slope",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_slope",
+   "to": "H38",
+   "type": "slope",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_jct",
+   "to": "H39",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "text: keys hang on wall opposite the stairs"
+  },
+  {
+   "from": "H35",
+   "to": "H_ncor",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_ncor",
+   "to": "H36",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H_ncor",
+   "to": "H37",
+   "type": "door_locked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H39",
+   "to": "H40",
+   "type": "door_locked",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H39",
+   "to": "H41",
+   "type": "door_locked",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "H36",
+   "to": "I43",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "text: chief's escape route to minotaur (I45); map S marks NW of H36"
+  },
+  {
+   "from": "I_mouth",
+   "to": "I42",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "I42",
+   "to": "I43",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "I43",
+   "to": "I44",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "I44",
+   "to": "I45",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "labyrinth; route not traced"
+  },
+  {
+   "from": "J_mouth",
+   "to": "J46",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J46",
+   "to": "J_jct",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J_jct",
+   "to": "J47",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J47",
+   "to": "J48",
+   "type": "door_locked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J_jct",
+   "to": "J49",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J49",
+   "to": "J50",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "J50",
+   "to": "K63",
+   "type": "secret_door",
+   "confidence": "high",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "passage unknown to gnolls"
+  },
+  {
+   "from": "K_mouth",
+   "to": "K_j",
+   "type": "open",
+   "confidence": "high",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_j",
+   "to": "K54",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_j",
+   "to": "K_w",
+   "type": "slope",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_w",
+   "to": "K55",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_w",
+   "to": "K56",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_w",
+   "to": "K_ne",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_ne",
+   "to": "K57",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "57 has south door + north exit to temple"
+  },
+  {
+   "from": "K57",
+   "to": "K58",
+   "type": "curtain",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_ne",
+   "to": "K58",
+   "type": "curtain",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K58",
+   "to": "K59g",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K59g",
+   "to": "K59",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K59",
+   "to": "K_ne",
+   "type": "secret_door",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": "wardrobe secret door -> short passage -> second secret door"
+  },
+  {
+   "from": "K_j",
+   "to": "K_e",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": "door + stairs east of junction"
+  },
+  {
+   "from": "K_e",
+   "to": "K60",
+   "type": "door",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_e",
+   "to": "K61",
+   "type": "stairs",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_e",
+   "to": "K62",
+   "type": "door_bolted",
+   "confidence": "low",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_e",
+   "to": "K63",
+   "type": "open",
+   "confidence": "medium",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_e",
+   "to": "K64",
+   "type": "door_locked",
+   "confidence": "medium",
+   "source": "map+text",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_j",
+   "to": "K_s",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_s",
+   "to": "K51",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K52",
+   "to": "K51",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K_s",
+   "to": "K53",
+   "type": "open",
+   "confidence": "low",
+   "source": "map",
+   "bidirectional": true,
+   "note": ""
+  },
+  {
+   "from": "K51",
+   "to": "K_offmap",
+   "type": "blocked",
+   "confidence": "high",
+   "source": "text",
+   "bidirectional": true,
+   "note": "~400 man-turns to clear a human-sized gap"
+  }
+ ]
+}

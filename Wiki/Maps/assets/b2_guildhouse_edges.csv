@@ -1,0 +1,17 @@
+from,to,type,confidence,source,bidirectional,note
+EXT,F1_N,door,medium,map,True,Door on east wall of north wing
+F1_N,F1_ND,open,medium,map,True,Stairs down at north end
+F1_N,F1_M,door,medium,map,True,Door at the wing junction
+F1_N,F1_E,secret_door,medium,map,True,S marker beside the fireplace on the wall between wings
+F1_N,F1_E,open,low,map,True,Open gap with chair near the east end
+EXT,F1_NW,door,medium,map,True,Door on north wall
+EXT,F1_W2,door,medium,map,True,Door on north wall
+EXT,F1_E,door,medium,map,True,"Door on north wall, east end"
+F1_W2,F1_SW,door,medium,map,True,Door south of the fireplace room
+F1_M,F1_SW,door,low,map,True,Door in the south partition of the middle rooms
+F1_E,F2_S,stairs,high,map+symbol,True,Spiral stairs up in the south-east corner
+F2_S,F2_E,open,medium,map,True,
+F2_E,F2_C,door,medium,map,True,
+F2_C,F2_W,door,medium,map,True,
+F2_N,F2_C,secret_door,medium,map,True,S marker at the wing junction
+F2_N,F2_E,open,low,map,True,Wings share a long wall; opening unclear
