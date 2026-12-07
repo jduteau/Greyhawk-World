@@ -31,9 +31,16 @@ Images for the building interiors whose exits are written on their Location page
 
 ![[Wiki/Maps/assets/t1_guard_tower_graph.png]]
 
+## Traders' Establishment
+
+[[Wiki/Locations/Traders-Establishment]]
+
+![[Wiki/Maps/assets/t1_trader_graph.png]]
+
 ## Cross-References
 
 - [[Wiki/Locations/Welcome-Wench-Inn]]
 - [[Wiki/Locations/Church-of-St-Cuthbert]]
 - [[Wiki/Locations/Burne-Rufus-Tower]]
+- [[Wiki/Locations/Traders-Establishment]]
 - [[Wiki/Maps/_index]]

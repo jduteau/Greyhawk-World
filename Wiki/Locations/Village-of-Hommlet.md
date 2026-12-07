@@ -16,7 +16,7 @@ updated: 2026-05-03
 
 A prosperous frontier village in the Viscounty of Verbobonc, situated near the Kron Hills and the Gnarley Wood. Home base for the T1 series. The village is politically stable but honeycombed with [[Wiki/Factions/Temple-of-Elemental-Evil]] spies.
 
-Map: [[Wiki/Maps/Village-Map]] (roads and building links); the Trader's establishment is in [[Wiki/Maps/Trader-Map]].
+Map: [[Wiki/Maps/Village-Map]] (roads and building links); the Traders' Establishment (area 13) is [[Wiki/Locations/Traders-Establishment]].
 
 ## Overview
 

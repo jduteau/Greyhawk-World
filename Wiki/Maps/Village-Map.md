@@ -11,7 +11,7 @@ updated: 2026-12-06
 
 # Village of Hommlet — Map
 
-Roads and building links for [[Wiki/Locations/Village-of-Hommlet]] (buildings `V1`–`V33`). **Inferred:** the village map has no doors, so road and frontage links are read from the map and have not been fully checked. Interiors: the Inn, Church and Guard Tower have `## Exits` on their Location pages; the Trader is [[Wiki/Maps/Trader-Map]].
+Roads and building links for [[Wiki/Locations/Village-of-Hommlet]] (buildings `V1`–`V33`). **Inferred:** the village map has no doors, so road and frontage links are read from the map and have not been fully checked. Interiors: the Inn, Church and Guard Tower have `## Exits` on their Location pages; the Traders' Establishment is [[Wiki/Locations/Traders-Establishment]].
 
 ![[Wiki/Maps/assets/t1_village_graph.png]]
 
@@ -123,6 +123,6 @@ Building numbers match the village key. `track`, `path`, `road` and `frontage` l
 ## Cross-References
 
 - [[Wiki/Locations/Village-of-Hommlet]]
-- [[Wiki/Maps/Trader-Map]]
+- [[Wiki/Locations/Traders-Establishment]]
 - [[Wiki/Maps/Hommlet-Building-Maps]]
 - [[Wiki/Maps/_index]]

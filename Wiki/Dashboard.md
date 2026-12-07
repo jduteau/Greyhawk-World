@@ -13,8 +13,8 @@ Last lint: 2026-12-05 (`/wiki lint --fix`) | Last ingest: 2026-05-06 (Session 2 
 | Namespace | Content Pages | Hub |
 |-----------|--------------|-----|
 | Modules | 8 | ✓ |
-| Locations | 19 | ✓ |
-| Maps | 8 | ✓ |
+| Locations | 20 | ✓ |
+| Maps | 7 | ✓ |
 | NPCs | 34 | ✓ |
 | PCs | 5 | ✓ |
 | Factions | 11 | ✓ |

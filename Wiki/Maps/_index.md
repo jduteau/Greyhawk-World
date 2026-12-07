@@ -14,5 +14,4 @@ Connection maps for the B2 and T1 locations. The exits are written as text on ea
 - [[Wiki/Maps/Wilderness-Map]] — Keep, road and nearby lairs; inferred
 - [[Wiki/Maps/Village-Map]] — Hommlet roads and building links (T1); inferred, not fully checked
 - [[Wiki/Maps/Moat-House-Map]] — Moat House upper and dungeon level exits (T1)
-- [[Wiki/Maps/Trader-Map]] — Traders' Establishment interior (T1)
-- [[Wiki/Maps/Hommlet-Building-Maps]] — Images for the Inn, Church and Guard Tower; their exits are on the Location pages
+- [[Wiki/Maps/Hommlet-Building-Maps]] — Images for the Inn, Church, Guard Tower and Traders' Establishment; exits are on their Location pages

@@ -14,7 +14,7 @@ faction: "[[Wiki/Factions/Temple-of-Elemental-Evil]]"
 first_session: 0
 gm_only: true
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-06
 ---
 
 # Gremag
@@ -99,3 +99,4 @@ No session history yet.
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
+- [[Wiki/Locations/Traders-Establishment]] — their shop (area 13)

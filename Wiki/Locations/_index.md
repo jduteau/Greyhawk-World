@@ -25,4 +25,5 @@ updated: "2026-12-06"
 - [[Wiki/Locations/Caves-of-Chaos-Lair-I-Minotaur-Labyrinth]] — Caves of Chaos, Lair I: Minotaur's Labyrinth
 - [[Wiki/Locations/Caves-of-Chaos-Lair-J-Gnolls]] — Caves of Chaos, Lair J: Gnoll Warband
 - [[Wiki/Locations/Caves-of-Chaos-Lair-K-Shrine]] — Caves of Chaos, Lair K: Shrine of Evil Chaos
+- [[Wiki/Locations/Traders-Establishment]] — Building 13 in Hommlet; equipment shop run by Rannos Davi and Gremag; Temple spy post (T1)
 - [[Wiki/Maps/_index]] — Connection maps for the B2 locations (exits and adjacency)
