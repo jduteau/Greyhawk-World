@@ -46,7 +46,9 @@ The wilderness between [[Wiki/Locations/Keep-on-the-Borderlands]] and [[Wiki/Loc
 
 ## Camping
 
-No wandering monster checks while camped outdoors unless the camp is within 60 feet of a numbered encounter area (presumably `W1`–`W4` above). This replaces the normal OSRIC night check. Full rule: [[Wiki/Modules/B2-Keep-on-the-Borderlands]].
+Make no wandering monster checks. This replaces the normal OSRIC night check. If the party knowingly camps at a lair (lizard men, spiders, raiders or the hermit), play it as that encounter at your discretion. Campaign ruling; see [[Wiki/Modules/B2-Keep-on-the-Borderlands]].
+
+**Theatre of the mind:** do not rely on the lair positions or connections on this page for play.
 
 ## Cross-References
 

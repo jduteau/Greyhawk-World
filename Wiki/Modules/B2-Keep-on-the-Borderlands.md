@@ -35,11 +35,11 @@ B2 serves as an introductory sandbox. The Keep provides a safe hub with merchant
 - Area 51 (boulder-filled passage in the Shrine) may connect to an exterior exit or a "Cave of the Unknown" — DM's option.
 - Monster losses in all lairs cannot be replaced during normal play.
 
-### Wandering Monsters While Camped (B2)
+### Camping Outdoors (B2)
 
-When the party camps outdoors, make NO wandering monster checks unless the camp is within 60 feet of a numbered encounter area. This replaces the normal OSRIC night check.
+Make no wandering monster checks. This replaces the normal OSRIC night check. If the party knowingly camps at a lair (lizard men, spiders, raiders or the hermit), play it as that encounter at your discretion.
 
-Numbered areas are shown on [[Wiki/Maps/Wilderness-Map]].
+*Campaign ruling (2026-12-08), for theatre-of-the-mind play: replaces the module's condition of camping within 60 feet of a numbered encounter area. The lair exception is part of this ruling, not the module.*
 
 ## Linked Content
 
