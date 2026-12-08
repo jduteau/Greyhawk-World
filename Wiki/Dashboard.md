@@ -39,7 +39,7 @@ By type: entity 71 · knowledge 23 · project 0 · hub 12 · schema 1
 - Various location/NPC pages: "secret" in game text triggers cred-leak rule — not actual credentials (secret door, secret compartment, secret store, etc.)
 - Lore _index hub is empty — expected until in-world documents are discovered in play
 - Schema.md placeholder links (`[[Wiki/Entity/Name]]`, `[[Wiki/...]]`, etc.) — template examples, not real refs
-- Campaign reset 2026-12-07: no sessions played. Three new PCs added; their combat stats, saves, equipment and spells are TBD.
+- Campaign reset 2026-12-07: no sessions played. Three new PCs added with full sheets.
 - Caves-of-Chaos split into parent + 11 lair pages (2026-12-06) to stay under the 2,000-word advisory limit; no content removed.
 
 ## Namespaces

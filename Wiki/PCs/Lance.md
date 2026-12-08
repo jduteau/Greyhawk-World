@@ -54,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Long bow, 24 arrows, long sword, studded leather armour, shield, backpack, grappling hook, 50' rope, iron spikes ×8, waterskin.
+Long bow (1d6/1d6, 70 ft range increment), 24 arrows, long sword (1d8/1d12), studded leather armour, shield, backpack, grappling hook, 50' rope, iron spikes ×8, waterskin.
 
 AC 5 with shield (long sword); AC 6 without shield (long bow).
 

@@ -14,9 +14,9 @@ Party:
 - [[Wiki/PCs/Conrad]] (Thief 1) — 5/5 HP, AC 5
 - [[Wiki/PCs/Lance]] (Ranger 1) — 10/10 HP, AC 5
 - [[Wiki/PCs/Michael]] (Magic-User 1) — 5/5 HP, AC 9
-- [[Wiki/PCs/Hilde-Brannoc]] (Dwarf Fighter 1) — HP TBD, AC TBD
-- [[Wiki/PCs/Sirel-Vane]] (Elf Fighter/Magic-User 1/1) — HP TBD, AC TBD
-- [[Wiki/PCs/Brother-Oswin]] (Cleric of Trithereon 1) — HP TBD, AC TBD
+- [[Wiki/PCs/Hilde-Brannoc]] (Dwarf Fighter 1) — 8/8 HP, AC 3
+- [[Wiki/PCs/Sirel-Vane]] (Elf Fighter/Magic-User 1/1) — 6/6 HP, AC 3
+- [[Wiki/PCs/Brother-Oswin]] (Cleric of Trithereon 1) — 7/7 HP, AC 5
 
 Location: [[Wiki/Locations/Village-of-Hommlet]]
 

@@ -54,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Dagger, spellbook, backpack, lantern, tinderbox, waterskin.
+Dagger (1d4/1d3), spellbook, backpack, lantern, tinderbox, waterskin.
 
 ## Spells Known / Memorized
 

@@ -54,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Sword, chain mail, shield, holy symbol (St. Cuthbert), lantern, tinderbox, backpack, waterskin.
+Long sword (1d8/1d12), chain mail, shield, holy symbol (St. Cuthbert), lantern, tinderbox, backpack, waterskin.
 
 ## Special Abilities
 

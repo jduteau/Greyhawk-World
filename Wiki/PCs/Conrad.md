@@ -54,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Short sword, sling, 20 sling stones, leather armour, backpack, crowbar, hammer, 10' pole, 30' rope, thieves' tools, waterskin.
+Short sword (1d6/1d8), sling (1d4+1/1d6+1), 24 sling bullets, leather armour, backpack, crowbar, hammer, 10' pole, 30' rope, thieves' tools, waterskin.
 
 ## Special Abilities
 

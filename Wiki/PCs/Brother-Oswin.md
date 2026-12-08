@@ -17,12 +17,12 @@ wis: 16
 dex: 12
 con: 14
 cha: 14
-hp_current: TBD
-hp_max: TBD
-ac: TBD
-thac0: TBD
+hp_current: 7
+hp_max: 7
+ac: 5
+thac0: 20
 xp_current: 0
-xp_next_level: TBD
+xp_next_level: 1500
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
@@ -48,23 +48,25 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 | Save | Target |
 |------|--------|
-| Aimed Magic Items | TBD |
-| Breath Weapons | TBD |
-| Death / Paralysis / Poison | TBD |
-| Petrification / Polymorph | TBD |
-| Spells / Unlisted | TBD |
+| Aimed Magic Items | 14 |
+| Breath Weapons | 16 |
+| Death / Paralysis / Poison | 10 |
+| Petrification / Polymorph | 13 |
+| Spells / Unlisted | 15 |
 
 ## Equipment & Inventory
 
-TBD
+Heavy flail (1d6+1/2d4), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, holy symbol (Trithereon), backpack, waterskin.
 
 ## Spells Known / Memorized
 
-TBD
+**Memorized (Level 1 — 3 spells):** Cure Light Wounds (1d8 HP) x 2, Bless (+1 to hit and +5% to morale)
 
 ## Special Abilities
 
-TBD
+- **Turn Undead:** Turns undead as Cleric Level 1
+- **Spells:** 3 first-level spells per day at Level 1 (1 base + 2 bonus from WIS 16)
+- **WIS 16:** +2 to mental saving throws
 
 ## Party Relationships
 

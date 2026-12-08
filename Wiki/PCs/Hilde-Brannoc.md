@@ -12,17 +12,18 @@ level: 1
 alignment: "Neutral Good"
 deity: ""
 str: 18
+str_exceptional: 79
 int: 12
 wis: 13
 dex: 8
 con: 16
 cha: 8
-hp_current: TBD
-hp_max: TBD
-ac: TBD
-thac0: TBD
+hp_current: 8
+hp_max: 8
+ac: 3
+thac0: 20
 xp_current: 0
-xp_next_level: TBD
+xp_next_level: 2000
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
@@ -48,19 +49,25 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 | Save | Target |
 |------|--------|
-| Aimed Magic Items | TBD |
-| Breath Weapons | TBD |
-| Death / Paralysis / Poison | TBD |
-| Petrification / Polymorph | TBD |
-| Spells / Unlisted | TBD |
+| Aimed Magic Items | 16 |
+| Breath Weapons | 17 |
+| Death / Paralysis / Poison | 14 |
+| Petrification / Polymorph | 15 |
+| Spells / Unlisted | 17 |
 
 ## Equipment & Inventory
 
-TBD
+Heavy warhammer (1d6+1/1d6), banded mail, shield, backpack, waterskin.
 
 ## Special Abilities
 
-TBD
+- **STR 18/79:** +2 to hit and +4 damage with melee or thrown weapons
+- **Size:** Small
+- **Infravision:** 60 ft
+- **Giant Slayer:** -4 AC against giants
+- **Grudge Bearer:** +1 to hit goblins, half-orcs, hobgoblins and orcs
+- **Stalwart:** +4 to saving throws against aimed magic items, poison, spells and magic effects (table above shows the unadjusted targets)
+- **Stone-Kenning:** detect slopes and grades 75%; detect new construction 75%; detect sliding or shifting rooms or walls 65%; detect traps involving stonework 50%; determine depth underground 50%
 
 ## Party Relationships
 

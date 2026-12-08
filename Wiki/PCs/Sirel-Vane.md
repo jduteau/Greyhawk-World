@@ -17,12 +17,12 @@ wis: 4
 dex: 17
 con: 11
 cha: 9
-hp_current: TBD
-hp_max: TBD
-ac: TBD
-thac0: TBD
+hp_current: 6
+hp_max: 6
+ac: 3
+thac0: 20
 xp_current: 0
-xp_next_level: TBD
+xp_next_level: "2000/2400"
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
@@ -48,23 +48,36 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 | Save | Target |
 |------|--------|
-| Aimed Magic Items | TBD |
-| Breath Weapons | TBD |
-| Death / Paralysis / Poison | TBD |
-| Petrification / Polymorph | TBD |
-| Spells / Unlisted | TBD |
+| Aimed Magic Items | 11 |
+| Breath Weapons | 15 |
+| Death / Paralysis / Poison | 14 |
+| Petrification / Polymorph | 13 |
+| Spells / Unlisted | 12 |
 
 ## Equipment & Inventory
 
-TBD
+Long bow (1d6/1d6, 70 ft range increment), 24 arrows, long sword (1d8/1d12), studded leather armour, shield, backpack, waterskin.
+
+AC 3 with shield (long sword); AC 4 without shield (long bow).
 
 ## Spells Known / Memorized
 
-TBD
+**Spellbook:** Read Magic, Magic Missile, Sleep, Shield.
+
+**Memorized (Level 1 — 1 spell):** Sleep
 
 ## Special Abilities
 
-TBD
+- **STR 16:** +1 damage with melee or thrown weapons
+- **DEX 17:** +2 surprise modifier, +2 missile to hit, -2 to initiative segment, +2 to agility saving throws
+- **Infravision:** 60 ft
+- **Fey Deftness:** +1 to hit with pulled bows and short or long swords
+- **Keen Detection:** 1 in 6 to notice concealed or secret doors/items just passing by; actively searching, 1–2 in 6 for secret and 1–3 in 6 for concealed
+- **Lightfooted:** 1–4 in 6 to surprise if unarmoured or in leather, studded leather or padded armour, with no non-lightfooted characters within 90 ft
+- **Strength of Will:** 90% chance that charm and sleep spells have no effect
+- **INT 18:** Maximum spell level access; exceptional chance to learn any spell; no limit on spells per level in spellbook
+- **Scroll Use:** Can use magic-user scrolls
+- **Spell Research:** Can research new spells and create magic items at higher levels
 
 ## Party Relationships
 

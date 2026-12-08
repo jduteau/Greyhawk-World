@@ -54,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Mace, sling, 15 sling stones, chain mail, shield, holy symbol (St. Cuthbert), backpack, waterskin.
+Heavy mace (1d6+1/1d6), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, shield, holy symbol (St. Cuthbert), backpack, waterskin.
 
 ## Spells Known / Memorized
 
