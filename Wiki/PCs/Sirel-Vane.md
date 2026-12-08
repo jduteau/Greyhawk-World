@@ -11,10 +11,10 @@ class: "Fighter/Magic-User"
 level: "1/1"
 alignment: "Chaotic Good"
 deity: ""
-str: 15
+str: 16
 int: 18
 wis: 4
-dex: 16
+dex: 17
 con: 11
 cha: 9
 hp_current: TBD

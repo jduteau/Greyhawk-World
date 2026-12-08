@@ -11,12 +11,12 @@ class: "Fighter"
 level: 1
 alignment: "Neutral Good"
 deity: ""
-str: 17
+str: 18
 int: 12
 wis: 13
 dex: 8
-con: 14
-cha: 9
+con: 16
+cha: 8
 hp_current: TBD
 hp_max: TBD
 ac: TBD
