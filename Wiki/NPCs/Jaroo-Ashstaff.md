@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Neutral Good druid, keeper of the Grove; expects offerings from visitors"
 allegiance_true: "Neutral — agent of the Druids of Gnarley Wood; sent to confirm Temple of Elemental Evil is destroyed and repress evil resurgence"
 faction: ""
-first_session: 0
+first_session: 1
 gm_only: true
 created: 2026-04-21
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # Jaroo Ashstaff
@@ -55,7 +55,11 @@ Will follow a suspicious group at a distance to observe what they're doing. Has 
 
 ## Memories
 
-*Has not yet met the party. No shared history.*
+*[Session 1 — NPC perspective]*
+
+[MAJOR] Brother Oswin, cleric of Trithereon, and Hilde, a dwarf fighter, came to the Grove seeking information. Oswin gave a 2 gp offering. They asked about strange happenings and the moathouse—I told them the forest grows uneasy toward the east and old evil stirs there. I advised them to speak with Burne and Rufus, and Lord Sherlane at the Keep about humanoid troubles. Hilde asked about Kardal the missing woodcutter. I told them Marek came to me three days past, and something moves in the woods northeast toward the Low Road where Kardal was last seen.
+
+Thomas the paladin asked if humanoid troubles on the roads are linked to disturbances at the moathouse. Canon Terjon had recommended they speak with Sherlane at the Keep. I shared my suspicions honestly—the forest warns me something festers at the moathouse, and I speculated that Temple remnants might be rebuilding, using humanoid raiders and banditry. I told him I have no proof, only druidic unease, and asked him to report back if the threads connect.
 
 ## Character Relationship
 
@@ -63,11 +67,13 @@ Will follow a suspicious group at a distance to observe what they're doing. Has 
 
 ## Party Relationship
 
-Not yet met.
+[Session 1] Received the party at the Grove after a 2 gp offering from [[Wiki/PCs/Brother-Oswin]]. Asked to hear if the moathouse and humanoid troubles connect.
 
 ## What the Party Knows
 
 Known as the Druid of the Grove. Respected figure, member of the village council. Visitors to the Grove must make an offering.
+
+[Session 1] The forest is uneasy to the east. He suspects, without proof, that Temple remnants use humanoid raiders and banditry. Attended by a great black bear, Grimjaw.
 
 ## GM Truth
 
@@ -110,6 +116,10 @@ Jaroo's specific mission is to confirm the Temple of Elemental Evil is destroyed
 
 Sent to Hommlet by the Druids of Gnarley Wood at an unspecified point after the Temple war.
 
+[Session 1] Advised the party to see Sherlane; pointed them to the crossroads where Kardal may have gone.
+
+> ⚠️ CONTRADICTION [Session 1]: Jaroo dated the fall of the Temple "fifteen years past". The Battle of Emridy Meadows (569 CY) was about seven years before 576 CY.
+
 ## Cross-References
 
 - [[Wiki/Locations/Village-of-Hommlet]]
@@ -122,3 +132,4 @@ Sent to Hommlet by the Druids of Gnarley Wood at an unspecified point after the 
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

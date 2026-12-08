@@ -21,13 +21,13 @@ hp_current: 7
 hp_max: 7
 ac: 4
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: 1500
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-04-28
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Aldric
@@ -56,6 +56,8 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 Heavy mace (1d6+1/1d6), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, shield, holy symbol (St. Cuthbert), backpack, waterskin.
 
+[Session 1] Holy water ×1 vial (genuine, from [[Wiki/NPCs/Calmert]]).
+
 ## Spells Known / Memorized
 
 **Memorized (Level 1 — 3 spells):** Cure Light Wounds (1d8 HP) x 2, Bless (+1 to hit and +5% to morale)
@@ -76,9 +78,13 @@ He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion t
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Visited [[Wiki/NPCs/Terjon]] with Thomas; received holy water from [[Wiki/NPCs/Calmert]]. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Cleric, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274.
 
 ## Cross-References
 
@@ -90,3 +96,5 @@ He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion t
 - [[Wiki/PCs/Michael]]
 - [[Wiki/PCs/Hilde-Brannoc]]
 - [[Wiki/PCs/Brother-Oswin]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

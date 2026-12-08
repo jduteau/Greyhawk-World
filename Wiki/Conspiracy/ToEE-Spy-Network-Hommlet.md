@@ -4,10 +4,10 @@ domain: conspiracy
 confidence: canon
 conspiracy_tier: surface
 conspiracy_status: active
-party_awareness: unaware
+party_awareness: partial
 source: T1
 created: 2026-04-21
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # Temple of Elemental Evil Spy Network — Hommlet
@@ -42,7 +42,7 @@ The network has three tiers of assets in Hommlet, operating independently — th
 
 ## Known Evidence
 
-Nothing discovered by the party yet. Campaign has not begun.
+[Session 1] [[Wiki/NPCs/Gundigoot]] finds the traders too watchful; [[Wiki/NPCs/Calmert]] says they sell counterfeit holy water. No spy link known to the party.
 
 ## Hidden Evidence
 
@@ -117,3 +117,4 @@ See [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]] for the full consequence chain
 - [[Wiki/Locations/Moat-House]]
 - [[Wiki/Conspiracy/Temple-Spy-Thread]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

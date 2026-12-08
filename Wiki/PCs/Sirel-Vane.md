@@ -21,13 +21,13 @@ hp_current: 6
 hp_max: 6
 ac: 3
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: "2000/2400"
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Sirel Vane
@@ -88,9 +88,13 @@ AC 3 with shield (long sword); AC 4 without shield (long bow).
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Picked a defensible campsite on the road to the Keep. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1/1 Fighter/Magic-User, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274. Multi-class: 274 is the combined total.
 
 ## Cross-References
 
@@ -98,3 +102,5 @@ AC 3 with shield (long sword); AC 4 without shield (long bow).
 - [[Wiki/Locations/Veluna]]
 - [[Wiki/PCs/Michael]]
 - [[Wiki/PCs/Thomas]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

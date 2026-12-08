@@ -6,10 +6,10 @@ status: active
 source: B2
 confidence: canon
 region: "Kron Hills / Gnarley Wood borderlands, Viscounty of Verbobonc"
-location_status: pristine
+location_status: active
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # The Keep on the Borderlands
@@ -125,7 +125,7 @@ Map image and Guild House interior: [[Wiki/Maps/Keep-Map]], [[Wiki/Maps/Guild-Ho
 
 ## Current Status
 
-Not yet visited by the party. All areas pristine.
+[Session 1] Visited; Sherlane offers it as a base and pays for intelligence.
 
 ## Known Inhabitants
 
@@ -138,7 +138,7 @@ Not yet visited by the party. All areas pristine.
 
 ## Party History
 
-No visits recorded.
+[Session 1] Registered at the gate, met Sherlane, stayed one night at the inn.
 
 ## GM Notes
 
@@ -162,3 +162,4 @@ No visits recorded.
 - [[Wiki/NPCs/The-Curate]]
 - [[Wiki/NPCs/Evil-Priest-Spy]]
 - [[Wiki/Factions/Keep-Garrison]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

@@ -9,7 +9,7 @@ region: "Village of Hommlet, Viscounty of Verbobonc"
 location_status: pristine
 layer: campaign
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Traders' Establishment
@@ -46,6 +46,8 @@ The traders buy finds at 40–70% of book price and sell at 110% of book value o
 
 [Session 1] The party has arrived in the village but has not visited the traders. The spy post is undetected.
 
+[Session 1] Passed in the street; not entered. The party now has reasons to suspect the traders.
+
 ## Known Inhabitants
 
 - [[Wiki/NPCs/Rannos-Davi]] — evil trader, Temple spy
@@ -55,7 +57,7 @@ The traders buy finds at 40–70% of book price and sell at 110% of book value o
 
 ## Party History
 
-None yet.
+[Session 1] Walked past; the traders watched the party.
 
 ## GM Notes
 
@@ -96,3 +98,4 @@ Node IDs: `S1`–`S10` are the trading-house areas 1–10 (places within one ope
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Maps/Village-Map]]
 - [[Wiki/Maps/Hommlet-Building-Maps]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

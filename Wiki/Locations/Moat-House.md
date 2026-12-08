@@ -9,7 +9,7 @@ region: "Viscounty of Verbobonc, 2–3 miles east of Hommlet"
 location_status: pristine
 layer: campaign
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # The Moat House
@@ -45,6 +45,8 @@ The Moat House is now **reoccupied** — bandits and monsters have moved back in
 
 Not yet visited by the party. The Moat House is actively occupied by a bandit company and associated monsters. The dungeon level conceals a Temple of Elemental Evil operative directing operations.
 
+[Session 1] Not yet visited. Investigation deferred until after more intelligence; Burne wants to be seen first.
+
 ## Known Inhabitants
 
 *gm_only*
@@ -74,7 +76,7 @@ What Gundigoot ([[Wiki/NPCs/Gundigoot]]) will tell adventurers:
 
 ## Party History
 
-No visits recorded.
+[Session 1] No visit. Heard of lights, torchlight and missing travellers.
 
 ## GM Notes
 
@@ -153,3 +155,4 @@ Access via stairs in area 13 (upper level).
 - [[Wiki/NPCs/Kobort-and-Turuko]]
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

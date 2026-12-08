@@ -21,13 +21,13 @@ hp_current: 4
 hp_max: 4
 ac: 4
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: 2750
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-04-28
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Thomas
@@ -75,9 +75,13 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/M
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Led talks with [[Wiki/NPCs/Elmo]], [[Wiki/NPCs/Terjon]], [[Wiki/NPCs/Burne]], [[Wiki/NPCs/Jaroo-Ashstaff]] and [[Wiki/NPCs/Sherlane]]. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Paladin, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274.
 
 ## Cross-References
 
@@ -89,3 +93,5 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/M
 - [[Wiki/PCs/Michael]]
 - [[Wiki/PCs/Sirel-Vane]]
 - [[Wiki/PCs/Brother-Oswin]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

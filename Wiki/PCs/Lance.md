@@ -21,13 +21,13 @@ hp_current: 10
 hp_max: 10
 ac: 5
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: 2250
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-04-28
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Lance
@@ -74,9 +74,13 @@ Friends with [[Wiki/PCs/Conrad]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]].
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Tracked [[Wiki/NPCs/Kardal]] to his clearing, confirmed the trail to [[Wiki/NPCs/Sherlane]] and scouted the Caves ravine. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Ranger, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274.
 
 ## Cross-References
 
@@ -87,3 +91,5 @@ Friends with [[Wiki/PCs/Conrad]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]].
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Michael]]
 - [[Wiki/PCs/Hilde-Brannoc]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

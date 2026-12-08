@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Church-of-St-Cuthbert]]"
 allegiance_known: "3rd level priest of St. Cuthbert; zealous in obtaining contributions"
 allegiance_true: "Lawful — honest; diverting most collected funds to Burne and Rufus's castle construction"
 faction: ""
-first_session: 0
+first_session: 1
 gm_only: true
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # Calmert
@@ -73,9 +73,13 @@ He is known throughout the village for his zeal in obtaining contributions.
 
 Not yet met. He is the first person any party encounters at the Church of St. Cuthbert — courteous, procedural, and conspicuously attentive to the poorbox.
 
+[Session 1] Admitted Thomas and Aldric to Terjon after a silver donation; gave Aldric a vial of holy water.
+
 ## What the Party Knows
 
 Known as the zealous contribution-collector at the Church of St. Cuthbert. Friendly enough once the poorbox has been acknowledged. Gatekeeps access to Terjon.
+
+[Session 1] Says the traders sell counterfeit holy water.
 
 ## GM Truth
 
@@ -87,7 +91,9 @@ Known as the zealous contribution-collector at the Church of St. Cuthbert. Frien
 
 ## History
 
-No session history yet.
+[Session 1] Gave [[Wiki/PCs/Aldric]] a vial of genuine holy water.
+
+> ⚠️ CONTRADICTION [Session 1]: [[Wiki/NPCs/Gundigoot]] referred to a carter also called Calmert.
 
 ## Cross-References
 
@@ -97,3 +103,4 @@ No session history yet.
 - [[Wiki/NPCs/Burne]]
 - [[Wiki/NPCs/Rufus]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

@@ -1,9 +1,11 @@
 ---
 type: hub
 namespace: "Wiki/Sessions"
-updated: "2026-04-28"
+updated: "2026-12-08"
 ---
 
 # Sessions
 
-No sessions recorded yet. Add pages here as play begins.
+## Session Log
+
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]] — Session 1: All for One and One for All (2026-12-08)

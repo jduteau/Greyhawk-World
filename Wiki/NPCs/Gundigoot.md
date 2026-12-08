@@ -11,11 +11,11 @@ last_location: "[[Wiki/Locations/Welcome-Wench-Inn]]"
 allegiance_known: "Neutral innkeeper and community pillar"
 allegiance_true: "Lawful good; active militia sergeant; covert cooperator with Elmo and Jaroo"
 faction: ""
-first_session: 0
+first_session: 1
 gm_only: true
 region: "Village of Hommlet, Viscounty of Verbobonc"
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # Ostler Gundigoot
@@ -66,11 +66,13 @@ His manner: **talks freely while saying little.** He is voluble on safe topics �
 
 ## Party Relationship
 
-Not yet met. Status: unknown.
+[Session 1] Hosted the party at the Welcome Wench; rooms held for their return.
 
 ## What the Party Knows
 
 Nothing yet. He is publicly known as the innkeeper of the Welcome Wench — any local can name him.
+
+[Session 1] Named Burne, Rufus, Jaroo, Terjon and the Elder as people to see; warned the party about the traders.
 
 ## GM Truth
 
@@ -107,7 +109,9 @@ He will **not** volunteer:
 
 ## History
 
-No session history yet.
+[Session 1] Briefed [[Wiki/PCs/Conrad]] on village figures and the traders.
+
+> ⚠️ CONTRADICTION [Session 1]: Gundigoot named Calmert as "the carter" who runs goods to Verbobonc. [[Wiki/NPCs/Calmert]] is the cleric at the church; the carter (area 14) is unnamed in this wiki.
 
 ## Cross-References
 
@@ -121,3 +125,4 @@ No session history yet.
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

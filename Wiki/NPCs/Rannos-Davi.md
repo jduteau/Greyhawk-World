@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Neutral merchant, deals with anyone for a price"
 allegiance_true: "Chaotic Evil — servant of the Temple of Elemental Evil; reports activity via brigand courier"
 faction: "[[Wiki/Factions/Temple-of-Elemental-Evil]]"
-first_session: 0
+first_session: 1
 gm_only: true
 created: 2026-04-21
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Rannos Davi
@@ -67,9 +67,13 @@ Secretly: reports all significant adventuring activity in Hommlet to a brigand c
 
 Not yet met. Will appear helpful, pragmatic, and profit-driven.
 
+[Session 1] Not yet spoken to. The party passed the trading post and was watched.
+
 ## What the Party Knows
 
 Nothing suspicious yet. The traders are a known fixture. The carter (area 14) dislikes them but can't explain why.
+
+[Session 1] Called Rannos Davl in play. Gundigoot distrusts the traders; Calmert says they sell counterfeit holy water.
 
 ## GM Truth
 
@@ -101,6 +105,8 @@ Rannos and Gremag know about Zert (the Temple fighter at the Welcome Wench inn, 
 
 No session events yet. Present in village when module begins.
 
+[Session 1] Party warned about the traders; saw them from the street.
+
 ## Cross-References
 
 - [[Wiki/Locations/Village-of-Hommlet]]
@@ -111,3 +117,4 @@ No session events yet. Present in village when module begins.
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Locations/Traders-Establishment]] — their shop (area 13)
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

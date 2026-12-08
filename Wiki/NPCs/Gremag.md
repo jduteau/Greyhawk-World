@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Trader and business partner of Rannos Davi"
 allegiance_true: "Chaotic Evil — 7th level assassin; Temple of Elemental Evil agent"
 faction: "[[Wiki/Factions/Temple-of-Elemental-Evil]]"
-first_session: 0
+first_session: 1
 gm_only: true
 created: 2026-04-25
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Gremag
@@ -68,9 +68,13 @@ Gremag is the more immediately dangerous of the two. He is armed for assassinati
 
 Not yet met. He will deal with all customers pleasantly enough, fussing and apologizing and appearing helpful.
 
+[Session 1] Not yet spoken to. The party passed the trading post and was watched.
+
 ## What the Party Knows
 
 Unpleasant business partner, possible fussbudget. Nothing alarming.
+
+[Session 1] Gundigoot distrusts the traders; Calmert says they sell counterfeit holy water.
 
 ## GM Truth
 
@@ -87,7 +91,7 @@ Unpleasant business partner, possible fussbudget. Nothing alarming.
 
 ## History
 
-No session history yet.
+[Session 1] Party warned about the traders; saw them from the street.
 
 ## Cross-References
 
@@ -100,3 +104,4 @@ No session history yet.
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Locations/Traders-Establishment]] — their shop (area 13)
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

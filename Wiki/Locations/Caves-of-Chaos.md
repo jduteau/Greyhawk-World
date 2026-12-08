@@ -6,10 +6,10 @@ status: active
 source: B2
 confidence: canon
 region: "Kron Hills / Gnarley Wood borderlands, Viscounty of Verbobonc"
-location_status: pristine
+location_status: active
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Caves of Chaos
@@ -44,7 +44,7 @@ Room-by-room detail, encounter notes and treasure for each lair live on its own 
 
 ## Current Status
 
-Not yet visited. All lairs pristine.
+[Session 1] Located and viewed from the ravine edge. No lair entered. Party intends to start with the goblin cave (Lair D).
 
 ## Known Inhabitants
 
@@ -62,7 +62,9 @@ Not yet visited. All lairs pristine.
 
 ## Party History
 
-No visits recorded.
+[Session 1] Lance scouted the rim: signs of kobolds, orcs, goblins, hobgoblins (iron-banded door) and a higher cave with very large tracks and welcoming signs.
+
+> ⚠️ CONTRADICTION [Session 1]: Sherlane first put the Caves about a day's travel from the Keep, then "four miles east". The party reached them by mid-morning.
 
 ## GM Notes
 
@@ -114,3 +116,4 @@ These distinctions matter for encounter feel and tactical consequences.
 - [[Wiki/Factions/Bugbear-Clan-H]]
 - [[Wiki/NPCs/The-Minotaur]]
 - [[Wiki/Factions/Gnoll-Warband-J]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

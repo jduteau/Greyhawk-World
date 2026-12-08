@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: pristine
+location_status: active
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Inn of the Welcome Wench
@@ -108,7 +108,7 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 
-Not yet visited. All rooms pristine.
+[Session 1] Party stayed one night (4 rooms, 2 gp); rooms held for their return.
 
 ## Known Inhabitants
 
@@ -121,7 +121,7 @@ Not yet visited. All rooms pristine.
 
 ## Party History
 
-No visits recorded.
+[Session 1] Met Gundigoot, Elmo and Marek.
 
 ## GM Notes
 
@@ -143,3 +143,4 @@ No visits recorded.
 - [[Wiki/NPCs/Elmo]]
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

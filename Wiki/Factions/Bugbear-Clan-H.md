@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: false
+known_to_party: partial
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Bugbear Clan H
@@ -34,7 +34,7 @@ Prey acquisition and slave-keeping. The hunting parties suggest an active raidin
 
 ## Party Relationship
 
-Not yet encountered.
+[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
 
 ## Conspiracy Connections
 
@@ -80,3 +80,4 @@ Other humanoids in the Caves fear the bugbears. They do not integrate into facti
 - [[Wiki/NPCs/The-Minotaur]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-H-Bugbears]] — Lair H (home lair)
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

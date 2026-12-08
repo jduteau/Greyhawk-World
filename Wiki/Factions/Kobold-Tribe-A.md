@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: false
+known_to_party: partial
 faction_type: other
 created: 2026-04-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Kobold Tribe A
@@ -33,7 +33,7 @@ Survival and defense of the lair. Keep the giant rat colony fed. Avoid the orcs 
 
 ## Party Relationship
 
-Not yet encountered.
+[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
 
 ## Conspiracy Connections
 
@@ -73,3 +73,4 @@ Nothing recorded. The module gives the kobolds no stated connection to the [[Wik
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-A-Kobolds]] — Lair A (home lair)
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

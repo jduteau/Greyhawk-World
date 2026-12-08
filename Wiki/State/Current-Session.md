@@ -3,7 +3,7 @@ type: knowledge
 domain: state
 confidence: established
 created: 2026-04-28
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Current Session State
@@ -18,13 +18,16 @@ Party:
 - [[Wiki/PCs/Sirel-Vane]] (Elf Fighter/Magic-User 1/1) — 6/6 HP, AC 3
 - [[Wiki/PCs/Brother-Oswin]] (Cleric of Trithereon 1) — 7/7 HP, AC 5
 
-Location: [[Wiki/Locations/Village-of-Hommlet]]
+Location: [[Wiki/Locations/Caves-of-Chaos]]
 
-Situation: Party has just arrived from Veluna to investigate rumours of increased humanoid activity and evil goings-on in the region; no encounters yet.
+Situation: At the ravine's edge, preparing to assault the goblin cave in search of the missing woodcutter Kardal.
 
 Active Threads:
-- Rumours of humanoid activity in the Kron Hills / Gnarley Wood area
-- Reports of evil activity — possible [[Wiki/Factions/Temple-of-Elemental-Evil]] reactivation
-- [[Wiki/Locations/Moat-House]] — former Temple warpost, current status unknown
+- Assault the goblin cave ([[Wiki/Locations/Caves-of-Chaos-Lair-D-Goblins]]) to search for [[Wiki/NPCs/Kardal]]
+- Find what coordinates the humanoid tribes ([[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]])
+- Return to Hommlet to investigate the [[Wiki/Locations/Moat-House]]; see [[Wiki/NPCs/Burne]] first; one third of treasure owed
+- Report to [[Wiki/NPCs/Sherlane]] for payment
+- Investigate the traders [[Wiki/NPCs/Rannos-Davi]] and [[Wiki/NPCs/Gremag]]
+- Report to [[Wiki/NPCs/Terjon]] and [[Wiki/NPCs/Jaroo-Ashstaff]]
 
-Last Session: None — Session 1 not yet played.
+Last Session: [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

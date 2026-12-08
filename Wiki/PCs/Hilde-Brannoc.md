@@ -22,13 +22,13 @@ hp_current: 8
 hp_max: 8
 ac: 3
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: 2000
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Hilde Brannoc
@@ -78,9 +78,13 @@ Heavy warhammer (1d6+1/1d6), banded mail, shield, backpack, waterskin.
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Accepted [[Wiki/NPCs/Marek]]'s plea to find Kardal and argued for starting with the goblin cave. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Fighter, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274.
 
 ## GM Notes
 
@@ -95,3 +99,5 @@ Heavy warhammer (1d6+1/1d6), banded mail, shield, backpack, waterskin.
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/Factions/Brotherhood-of-Slave-Lords]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

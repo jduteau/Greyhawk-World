@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: false
+known_to_party: partial
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Orc Tribe C
@@ -34,7 +34,7 @@ Territorial defense. Maintain covert alliance with Orc Tribe B. Accumulate wealt
 
 ## Party Relationship
 
-Not yet encountered.
+[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
 
 ## Conspiracy Connections
 
@@ -73,3 +73,4 @@ Like Tribe B, orcs C fight desperately under pressure rather than scattering. If
 - [[Wiki/Factions/Gnoll-Warband-J]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-C-Orcs-C]] — Lair C (home lair)
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

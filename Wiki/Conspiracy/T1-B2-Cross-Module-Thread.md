@@ -4,10 +4,10 @@ domain: conspiracy
 confidence: emergent
 conspiracy_tier: intermediate
 conspiracy_status: active
-party_awareness: unaware
+party_awareness: partial
 source: emergent
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-08
 ---
 
 # T1/B2 Cross-Module Thread
@@ -24,7 +24,7 @@ The [[Wiki/NPCs/Evil-Priest-Spy]] in the Keep receives monthly instructions from
 
 ## Known Evidence
 
-Nothing discovered by the party yet. Campaign has not begun.
+[Session 1] Tribes at the Caves coordinate and take travellers alive. [[Wiki/NPCs/Jaroo-Ashstaff]] suspects, without proof, a link to the moathouse.
 
 ## Hidden Evidence
 
@@ -99,6 +99,8 @@ These consequences make expedition speed and information security meaningful: a 
 
 Active. No disruption yet. Party unaware.
 
+[Session 1] Party suspects a link; nothing disrupted.
+
 ## Cross-References
 
 - [[Wiki/NPCs/Lareth-the-Beautiful]]
@@ -114,3 +116,4 @@ Active. No disruption yet. Party unaware.
 - [[Wiki/Conspiracy/Temple-Spy-Thread]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Conspiracy/Lareth-Shrine-Command-Chain]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

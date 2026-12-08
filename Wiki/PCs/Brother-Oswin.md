@@ -21,13 +21,13 @@ hp_current: 7
 hp_max: 7
 ac: 5
 thac0: 20
-xp_current: 0
+xp_current: 274
 xp_next_level: 1500
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
+last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Brother Oswin
@@ -78,9 +78,13 @@ Heavy flail (1d6+1/2d4), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, holy
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
+[Session 1] — Made a 2 gp offering to [[Wiki/NPCs/Jaroo-Ashstaff]] at the Grove. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
+
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Cleric, 0 XP.
+
+[Session 1] — +274 XP (Feats of Exploration). Total 274.
 
 ## Cross-References
 
@@ -89,3 +93,5 @@ Heavy flail (1d6+1/2d4), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, holy
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Thomas]]
 - [[Wiki/PCs/Conrad]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
+- [[Wiki/Locations/Caves-of-Chaos]]

@@ -9,7 +9,7 @@ region: "Viscounty of Verbobonc, near the Kron Hills and Gnarley Wood, World of 
 location_status: active
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Village of Hommlet
@@ -80,6 +80,8 @@ The ruined Moat House 2–3 miles away on an overgrown track (area 33) is a remn
 
 [Session 1] — Party has arrived; village locations not yet explored. Temple spy network (traders at area 13, worker at area 32) remains undetected.
 
+[Session 1] Party gathered intelligence here and left for the Keep on day two. Kardal's disappearance is known to them.
+
 ## Known Inhabitants
 
 - [[Wiki/NPCs/Elmo]] — undercover Viscount agent, area 2/7
@@ -92,6 +94,8 @@ The ruined Moat House 2–3 miles away on an overgrown track (area 33) is a remn
 ## Party History
 
 [Session 1] — [[Wiki/PCs/Thomas]], [[Wiki/PCs/Aldric]], [[Wiki/PCs/Conrad]], [[Wiki/PCs/Lance]], [[Wiki/PCs/Michael]], [[Wiki/PCs/Hilde-Brannoc]], [[Wiki/PCs/Sirel-Vane]], and [[Wiki/PCs/Brother-Oswin]] arrived from [[Wiki/Locations/Veluna]] to investigate rumours of increased humanoid activity and evil goings-on in the region.
+
+[Session 1] Arrived, stayed one night, visited the inn, church, tower and Grove, then left for the Keep.
 
 ## GM Notes
 
@@ -128,3 +132,4 @@ The ruined Moat House 2–3 miles away on an overgrown track (area 33) is a remn
 - [[Wiki/PCs/Hilde-Brannoc]]
 - [[Wiki/PCs/Sirel-Vane]]
 - [[Wiki/PCs/Brother-Oswin]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

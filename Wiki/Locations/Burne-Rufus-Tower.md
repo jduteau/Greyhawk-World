@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: pristine
+location_status: active
 layer: campaign
 created: 2026-04-25
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Burne and Rufus's Tower
@@ -65,6 +65,8 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 Not yet visited. Fully garrisoned and operational.
 
+[Session 1] Visited; agreement made with Burne and Rufus.
+
 ## Known Inhabitants
 
 - [[Wiki/NPCs/Burne]] — M-U 8; resident; will aid party for 1/3 treasure
@@ -74,7 +76,7 @@ Not yet visited. Fully garrisoned and operational.
 
 ## Party History
 
-No visits recorded.
+[Session 1] Party agreed to the one-third treasure share in the main hall.
 
 ## GM Notes
 
@@ -93,3 +95,4 @@ No visits recorded.
 - [[Wiki/NPCs/Burne]]
 - [[Wiki/NPCs/Rufus]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
+- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
