@@ -9,7 +9,7 @@ player: TBD
 race: Human
 class: "Cleric"
 level: 1
-alignment: "Neutral Good"
+alignment: "Lawful Good"
 deity: "St. Cuthbert"
 str: 15
 int: 8
@@ -27,12 +27,12 @@ first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Aldric
 
-Level 1 Cleric of St. Cuthbert (Human, Neutral Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
+Level 1 Cleric of St. Cuthbert (Human, Lawful Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
 
 ## Description
 

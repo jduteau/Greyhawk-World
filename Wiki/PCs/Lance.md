@@ -9,7 +9,7 @@ player: TBD
 race: Human
 class: "Ranger"
 level: 1
-alignment: "Lawful Neutral"
+alignment: "Chaotic Good"
 deity: ""
 str: 13
 int: 13
@@ -27,12 +27,12 @@ first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Lance
 
-Level 1 Ranger (Human, Lawful Neutral). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
+Level 1 Ranger (Human, Chaotic Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
 
 ## Description
 

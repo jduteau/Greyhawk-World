@@ -9,7 +9,7 @@ player: TBD
 race: Human
 class: "Thief"
 level: 1
-alignment: "True Neutral"
+alignment: "Neutral Good"
 deity: ""
 str: 12
 int: 12
@@ -27,12 +27,12 @@ first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Conrad
 
-Level 1 Thief (Human, True Neutral). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
+Level 1 Thief (Human, Neutral Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
 
 ## Description
 
