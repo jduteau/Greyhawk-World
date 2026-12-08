@@ -9,7 +9,7 @@ region: "Kron Hills / Gnarley Wood borderlands, Viscounty of Verbobonc"
 location_status: active
 layer: campaign
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Caves of Chaos — Lair A: Kobold Tribe
@@ -47,5 +47,3 @@ Overview map and ravine links: [[Wiki/Maps/Caves-Overview-Map]].
 
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/Factions/Kobold-Tribe-A]]
-- [[Wiki/NPCs/Chief-Ishka]]
-- [[Wiki/NPCs/Kobold-Shaman]]

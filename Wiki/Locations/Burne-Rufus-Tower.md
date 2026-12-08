@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: visited
+location_status: pristine
 layer: campaign
 created: 2026-04-25
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Burne and Rufus's Tower
@@ -63,7 +63,7 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 
-Visited by the party in Session 1 (576 CY). The party was received in the main hall and met with both [[Wiki/NPCs/Burne]] and [[Wiki/NPCs/Rufus]]. No other areas of the tower were accessed. Garrison remains fully operational.
+Not yet visited. Fully garrisoned and operational.
 
 ## Known Inhabitants
 
@@ -74,7 +74,7 @@ Visited by the party in Session 1 (576 CY). The party was received in the main h
 
 ## Party History
 
-- **[[Wiki/Sessions/Session-1-Hommlet-to-the-Keep]]** — The full party met with [[Wiki/NPCs/Burne]] and [[Wiki/NPCs/Rufus]] the morning after arriving in Hommlet. Burne questioned the party's capabilities, warned them that [[Wiki/NPCs/Zert]] at the [[Wiki/Locations/Welcome-Wench-Inn]] was suspicious, recommended [[Wiki/NPCs/Elmo]] as a reliable local guide, and provided a map of the area. Both Burne and Rufus confirmed the [[Wiki/Locations/Moat-House]] warranted investigation but advised seeking [[Wiki/NPCs/Sherlane]] at the [[Wiki/Locations/Keep-on-the-Borderlands]] first.
+No visits recorded.
 
 ## GM Notes
 

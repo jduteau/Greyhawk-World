@@ -21,13 +21,13 @@ hp_current: 10
 hp_max: 10
 ac: 5
 thac0: 20
-xp_current: 657
+xp_current: 0
 xp_next_level: 2250
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Keep-on-the-Borderlands]]"
+last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-07-30
+updated: 2026-04-29
 ---
 
 # Lance
@@ -70,15 +70,11 @@ Friends with [[Wiki/PCs/Conrad]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]].
 
 ## History
 
-[Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours. Spoke for the party and presented proper offerings at [[Wiki/NPCs/Jaroo-Ashstaff]]'s Grove. Spotted seven figures traveling the road pre-dawn during the overnight camp between Hommlet and the Keep. Traveled to [[Wiki/Locations/Keep-on-the-Borderlands]]; party now in Keep's inner bailey preparing to investigate [[Wiki/Locations/Caves-of-Chaos]].
+[Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Ranger, 0 XP.
-
-[Session 1] — Feats of Exploration award: +185 XP (Rumor ×2, Location ×1). Running total: 185 XP.
-
-[Session 2] — Feats of Exploration award: +472 XP (Exploration ×1, Rumor ×1, Secret ×1, Trap ×1, NPC ×1, Faction ×1, Location ×1). Running total: 657 XP.
 
 ## Cross-References
 

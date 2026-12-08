@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: visited
+location_status: pristine
 layer: campaign
 created: 2026-04-25
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Church of St. Cuthbert
@@ -83,7 +83,7 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 
-Visited by the party in Session 1 (576 CY). [[Wiki/PCs/Thomas]] and [[Wiki/PCs/Aldric]] met with [[Wiki/NPCs/Terjon]] in the study and audience chamber (room 4). No other areas accessed. [[Wiki/NPCs/Calmert]] and [[Wiki/NPCs/Y-dey]]'s hidden cache remain undiscovered.
+Not yet visited. Terjon and Calmert are in residence. Y'dey is absent on a quest.
 
 ## Known Inhabitants
 
@@ -93,7 +93,7 @@ Visited by the party in Session 1 (576 CY). [[Wiki/PCs/Thomas]] and [[Wiki/PCs/A
 
 ## Party History
 
-- **[[Wiki/Sessions/Session-1-Hommlet-to-the-Keep]]** — [[Wiki/PCs/Thomas]] and [[Wiki/PCs/Aldric]] consulted [[Wiki/NPCs/Terjon]], who reported troubling activity near the [[Wiki/Locations/Moat-House]] and disclosed that [[Wiki/NPCs/Y-dey]] had gone to investigate the Temple situation and never returned. Terjon counseled the party to seek [[Wiki/NPCs/Sherlane]] at the [[Wiki/Locations/Keep-on-the-Borderlands]] before taking action.
+No visits recorded.
 
 ## GM Notes
 

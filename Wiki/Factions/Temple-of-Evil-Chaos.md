@@ -10,7 +10,7 @@ scale: regional
 known_to_party: false
 faction_type: religious
 created: 2026-04-21
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Temple of Evil Chaos
@@ -63,17 +63,11 @@ If the spy priest is exposed or killed, the Temple loses its entire intelligence
 
 **Amulet of protection from turning:** All undead guard groups and clerics wear these. Effect: clerics attempt to turn them as if one category higher (zombies turned as ghouls, skeletons turned as zombies, etc.). Proper robes (red/black for acolytes, black/maroon for adepts) plus a matching amulet allow passage without attack — unless the priest commands the undead to attack anyway.
 
-## Session 2 Intelligence
-
-*Added 2026-12-05.* The party has not identified the Temple by name (`known_to_party` stays false), but [[Wiki/Sessions/Session-2-The-Caves-and-the-Kobold-Parley]] produced partial intelligence via the [[Wiki/Factions/Kobold-Tribe-A]] shaman: the tribes are being commanded by an unknown force; prisoners are taken alive to the deep caves; chanting is heard at night; and something old dwells in the large cave at the back of the ravine. The Curate has also warned the party about a suspicious priest in the Keep's outer bailey ([[Wiki/NPCs/The-Curate]], [[Wiki/NPCs/Evil-Priest-Spy]]).
-
-**Unreconciled:** the module treats the tribes as buffer forces the Temple does not command, while the shaman reports a coordinating commander. GM to decide whether the Shrine is more directly in control than the module states.
-
 ## What the Caves Factions Know
 
 | Faction | Knowledge |
 |---|---|
-| [[Wiki/Factions/Kobold-Tribe-A]] | Partial (see above) |
+| [[Wiki/Factions/Kobold-Tribe-A]] | Nothing recorded |
 | [[Wiki/Factions/Orc-Tribe-B]] | Nothing recorded |
 | [[Wiki/Factions/Orc-Tribe-C]] | Nothing recorded |
 | [[Wiki/Factions/Goblin-Tribe-D]] | None |

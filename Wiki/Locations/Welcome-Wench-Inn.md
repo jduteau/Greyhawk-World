@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: visited
+location_status: pristine
 layer: campaign
 created: 2026-04-21
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Inn of the Welcome Wench
@@ -108,7 +108,7 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 ## Current Status
 
-Visited by the party in Session 1 (576 CY). The party took rooms and meals; the common room was active. [[Wiki/NPCs/Elmo]] and [[Wiki/NPCs/Zert]] were both present. All guest rooms otherwise undisturbed — the party did not search the inn or its cellar.
+Not yet visited. All rooms pristine.
 
 ## Known Inhabitants
 
@@ -121,7 +121,7 @@ Visited by the party in Session 1 (576 CY). The party took rooms and meals; the 
 
 ## Party History
 
-- **[[Wiki/Sessions/Session-1-Hommlet-to-the-Keep]]** — Party arrived from [[Wiki/Locations/Veluna]] and took rooms. Met [[Wiki/NPCs/Elmo]] in the common room, who offered to guide them to the [[Wiki/Locations/Moat-House]]. Met [[Wiki/NPCs/Zert]], who claimed to await a caravan and engaged the party — particularly [[Wiki/PCs/Conrad]] — in conversation about their intentions. Party departed the next morning for the [[Wiki/Locations/Keep-on-the-Borderlands]] without recruiting either contact.
+No visits recorded.
 
 ## GM Notes
 
