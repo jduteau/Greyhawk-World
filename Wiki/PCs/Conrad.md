@@ -77,6 +77,8 @@ Short sword, sling, 20 sling stones, leather armour, backpack, crowbar, hammer, 
 
 Friends with [[Wiki/PCs/Lance]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. Closest with [[Wiki/PCs/Thomas]], despite different motives and alignments.
 
+- [[Wiki/PCs/Brother-Oswin]] — Conrad can tell there's a story Oswin hasn't told.
+
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
@@ -93,3 +95,4 @@ Friends with [[Wiki/PCs/Lance]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. 
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
+- [[Wiki/PCs/Brother-Oswin]]

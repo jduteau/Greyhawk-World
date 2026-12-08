@@ -27,7 +27,7 @@ first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Thomas
@@ -68,6 +68,9 @@ Sword, chain mail, shield, holy symbol (St. Cuthbert), lantern, tinderbox, backp
 
 Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/Michael]]. Works closely with [[Wiki/PCs/Aldric]] — the two have known each other through their shared devotion to St. Cuthbert, Aldric having served at a chantry in the same region where Thomas trained. A competitive dynamic exists with [[Wiki/PCs/Lance]].
 
+- [[Wiki/PCs/Sirel-Vane]] — teases him; he takes her teasing literally.
+- [[Wiki/PCs/Brother-Oswin]] — Thomas shares his goal but not his methods.
+
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
@@ -84,3 +87,5 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/M
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
+- [[Wiki/PCs/Sirel-Vane]]
+- [[Wiki/PCs/Brother-Oswin]]

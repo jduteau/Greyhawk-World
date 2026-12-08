@@ -3,7 +3,7 @@ type: knowledge
 domain: state
 confidence: established
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Current Session State
@@ -14,6 +14,9 @@ Party:
 - [[Wiki/PCs/Conrad]] (Thief 1) — 5/5 HP, AC 5
 - [[Wiki/PCs/Lance]] (Ranger 1) — 10/10 HP, AC 5
 - [[Wiki/PCs/Michael]] (Magic-User 1) — 5/5 HP, AC 9
+- [[Wiki/PCs/Hilde-Brannoc]] (Dwarf Fighter 1) — HP TBD, AC TBD
+- [[Wiki/PCs/Sirel-Vane]] (Elf Fighter/Magic-User 1/1) — HP TBD, AC TBD
+- [[Wiki/PCs/Brother-Oswin]] (Cleric of Trithereon 1) — HP TBD, AC TBD
 
 Location: [[Wiki/Locations/Village-of-Hommlet]]
 

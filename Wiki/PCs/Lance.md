@@ -68,6 +68,8 @@ AC 5 with shield (long sword); AC 6 without shield (long bow).
 
 Friends with [[Wiki/PCs/Conrad]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. Closest with [[Wiki/PCs/Michael]]; has a competitive dynamic with [[Wiki/PCs/Thomas]].
 
+- [[Wiki/PCs/Hilde-Brannoc]] — Lance is as lost underground as she is at home there.
+
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
@@ -84,3 +86,4 @@ Friends with [[Wiki/PCs/Conrad]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]].
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Michael]]
+- [[Wiki/PCs/Hilde-Brannoc]]

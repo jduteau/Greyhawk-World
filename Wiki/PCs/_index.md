@@ -1,7 +1,7 @@
 ---
 type: hub
 namespace: Wiki/PCs
-updated: 2026-04-28
+updated: 2026-12-07
 ---
 
 # PCs
@@ -11,3 +11,6 @@ updated: 2026-04-28
 - [[Wiki/PCs/Conrad]] — Level 1 Thief
 - [[Wiki/PCs/Lance]] — Level 1 Ranger
 - [[Wiki/PCs/Michael]] — Level 1 Magic-User
+- [[Wiki/PCs/Hilde-Brannoc]] — Level 1 Dwarf Fighter
+- [[Wiki/PCs/Sirel-Vane]] — Level 1/1 Elf Fighter/Magic-User
+- [[Wiki/PCs/Brother-Oswin]] — Level 1 Cleric of Trithereon

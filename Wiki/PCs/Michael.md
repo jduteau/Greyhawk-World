@@ -27,7 +27,7 @@ first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-04-29
+updated: 2026-12-07
 ---
 
 # Michael
@@ -72,6 +72,8 @@ Dagger, spellbook, backpack, lantern, tinderbox, waterskin.
 
 Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/Thomas]].
 
+- [[Wiki/PCs/Sirel-Vane]] — she finds his theories charming and occasionally wrong.
+
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
@@ -88,3 +90,4 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/T
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
+- [[Wiki/PCs/Sirel-Vane]]

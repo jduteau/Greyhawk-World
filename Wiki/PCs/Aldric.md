@@ -69,6 +69,9 @@ Mace, sling, 15 sling stones, chain mail, shield, holy symbol (St. Cuthbert), ba
 
 He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion to St. Cuthbert — Aldric served at a St. Cuthbert chantry in the same region where Thomas trained. When Thomas was dispatched to Hommlet, Aldric came with him — on the grounds that the pay was acceptable and that Thomas, whatever his faults, was unlikely to get him killed through sheer stupidity.
 
+- [[Wiki/PCs/Hilde-Brannoc]] — they compare aches.
+- [[Wiki/PCs/Brother-Oswin]] — a fellow healer; Aldric thinks Oswin is exhausting.
+
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
@@ -85,3 +88,5 @@ He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion t
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
+- [[Wiki/PCs/Hilde-Brannoc]]
+- [[Wiki/PCs/Brother-Oswin]]
