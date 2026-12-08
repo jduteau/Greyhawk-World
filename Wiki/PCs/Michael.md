@@ -22,7 +22,7 @@ hp_max: 5
 ac: 9
 thac0: 20
 xp_current: 0
-xp_next_level: 2500
+xp_next_level: 2400
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
