@@ -6,7 +6,7 @@ confidence: inferred
 source: B2
 covers: "[[Wiki/Locations/Keep-on-the-Borderlands]]"
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Borderlands Wilderness — Map
@@ -43,6 +43,10 @@ The wilderness between [[Wiki/Locations/Keep-on-the-Borderlands]] and [[Wiki/Loc
 - ROAD ↔ W4 [low confidence] — Mapped by position only
 - W1 ↔ FENS [medium confidence] — Lair sits in the fens
 - W4 ↔ FOREST [low confidence] — Hermit's place in the forest
+
+## Camping
+
+No wandering monster checks while camped outdoors unless the camp is within 60 feet of a numbered encounter area (presumably `W1`–`W4` above). This replaces the normal OSRIC night check. Full rule: [[Wiki/Modules/B2-Keep-on-the-Borderlands]].
 
 ## Cross-References
 

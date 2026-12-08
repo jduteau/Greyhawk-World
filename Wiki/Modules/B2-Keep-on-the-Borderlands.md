@@ -12,7 +12,7 @@ campaign_placement: "Kron Hills / Gnarley Wood borderlands — within a day's tr
 campaign_status: not-started
 party_progress: "Not yet begun"
 created: 2026-04-21
-updated: 2026-04-29
+updated: 2026-12-08
 ---
 
 # B2 — The Keep on the Borderlands
@@ -34,6 +34,12 @@ B2 serves as an introductory sandbox. The Keep provides a safe hub with merchant
 - The Minotaur (I) is a mercenary who works with the bugbears.
 - Area 51 (boulder-filled passage in the Shrine) may connect to an exterior exit or a "Cave of the Unknown" — DM's option.
 - Monster losses in all lairs cannot be replaced during normal play.
+
+### Wandering Monsters While Camped (B2)
+
+When the party camps outdoors, make NO wandering monster checks unless the camp is within 60 feet of a numbered encounter area. This replaces the normal OSRIC night check.
+
+Numbered areas are shown on [[Wiki/Maps/Wilderness-Map]].
 
 ## Linked Content
 
