@@ -21,7 +21,7 @@ hp_current: 5
 hp_max: 5
 ac: 9
 thac0: 20
-xp_current: 274
+xp_current: 271
 xp_next_level: 2400
 first_session: 1
 pc_status: active
@@ -84,7 +84,7 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/T
 
 [Session 1] — Starting: Level 1 Magic-User, 0 XP.
 
-[Session 1] — +274 XP (Feats of Exploration). Total 274.
+[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 

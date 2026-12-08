@@ -1,6 +1,6 @@
 # Greyhawk World Wiki
 
-A structured campaign knowledge base for running AD&D adventures set in the **World of Greyhawk (576 CY)**. Built on the [llm-wiki](https://github.com/MehmetGoekce/llm-wiki) framework, this wiki serves two consumers simultaneously: the GM browsing notes in Obsidian, and an AI world arbiter agent querying during live play.
+A structured campaign knowledge base for running AD&D adventures set in the **World of Greyhawk (579 CY)**. Built on the [llm-wiki](https://github.com/MehmetGoekce/llm-wiki) framework, this wiki serves two consumers simultaneously: the GM browsing notes in Obsidian, and an AI world arbiter agent querying during live play.
 
 ## What's in here
 
@@ -44,4 +44,4 @@ Run `/wiki lint` (via the llm-wiki skill in Claude Code) to check for orphaned p
 
 ## Setting
 
-**World of Greyhawk**, 576 CY. The campaign begins at the frontier borderlands of B2 and branches toward the Temple of Elemental Evil threat surfaced in T1. A spy network connecting the Temple of Evil Chaos to the Temple of Elemental Evil is the central conspiracy thread.
+**World of Greyhawk**, 579 CY. The campaign begins at the frontier borderlands of B2 and branches toward the Temple of Elemental Evil threat surfaced in T1. A spy network connecting the Temple of Evil Chaos to the Temple of Elemental Evil is the central conspiracy thread.

@@ -21,7 +21,7 @@ hp_current: 6
 hp_max: 6
 ac: 3
 thac0: 20
-xp_current: 274
+xp_current: 271
 xp_next_level: "2000/2400"
 first_session: 1
 pc_status: active
@@ -94,7 +94,7 @@ AC 3 with shield (long sword); AC 4 without shield (long bow).
 
 [Session 1] — Starting: Level 1/1 Fighter/Magic-User, 0 XP.
 
-[Session 1] — +274 XP (Feats of Exploration). Total 274. Multi-class: 274 is the combined total.
+[Session 1] — +271 XP (Feats of Exploration). Total 271. Multi-class: 271 is the combined total.
 
 ## Cross-References
 

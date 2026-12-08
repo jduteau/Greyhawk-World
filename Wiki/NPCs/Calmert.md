@@ -93,8 +93,6 @@ Known as the zealous contribution-collector at the Church of St. Cuthbert. Frien
 
 [Session 1] Gave [[Wiki/PCs/Aldric]] a vial of genuine holy water.
 
-> ⚠️ CONTRADICTION [Session 1]: [[Wiki/NPCs/Gundigoot]] referred to a carter also called Calmert.
-
 ## Cross-References
 
 - [[Wiki/Locations/Church-of-St-Cuthbert]]

@@ -22,7 +22,7 @@ hp_current: 8
 hp_max: 8
 ac: 3
 thac0: 20
-xp_current: 274
+xp_current: 271
 xp_next_level: 2000
 first_session: 1
 pc_status: active
@@ -84,7 +84,7 @@ Heavy warhammer (1d6+1/1d6), banded mail, shield, backpack, waterskin.
 
 [Session 1] — Starting: Level 1 Fighter, 0 XP.
 
-[Session 1] — +274 XP (Feats of Exploration). Total 274.
+[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## GM Notes
 

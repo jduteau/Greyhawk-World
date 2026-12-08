@@ -118,7 +118,7 @@ Sent to Hommlet by the Druids of Gnarley Wood at an unspecified point after the 
 
 [Session 1] Advised the party to see Sherlane; pointed them to the crossroads where Kardal may have gone.
 
-> ⚠️ CONTRADICTION [Session 1]: Jaroo dated the fall of the Temple "fifteen years past". The Battle of Emridy Meadows (569 CY) was about seven years before 576 CY.
+[Session 1] Told the party the Temple was broken a decade ago.
 
 ## Cross-References
 

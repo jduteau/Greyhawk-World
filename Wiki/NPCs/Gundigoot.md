@@ -111,7 +111,7 @@ He will **not** volunteer:
 
 [Session 1] Briefed [[Wiki/PCs/Conrad]] on village figures and the traders.
 
-> ⚠️ CONTRADICTION [Session 1]: Gundigoot named Calmert as "the carter" who runs goods to Verbobonc. [[Wiki/NPCs/Calmert]] is the cleric at the church; the carter (area 14) is unnamed in this wiki.
+[Session 1] Said the carter (area 14) is also wary of the traders; did not name him.
 
 ## Cross-References
 

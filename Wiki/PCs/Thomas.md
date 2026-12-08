@@ -21,7 +21,7 @@ hp_current: 4
 hp_max: 4
 ac: 4
 thac0: 20
-xp_current: 274
+xp_current: 271
 xp_next_level: 2750
 first_session: 1
 pc_status: active
@@ -81,7 +81,7 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/M
 
 [Session 1] — Starting: Level 1 Paladin, 0 XP.
 
-[Session 1] — +274 XP (Feats of Exploration). Total 274.
+[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 

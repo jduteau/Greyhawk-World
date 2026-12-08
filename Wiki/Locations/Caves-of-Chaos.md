@@ -64,7 +64,7 @@ Room-by-room detail, encounter notes and treasure for each lair live on its own 
 
 [Session 1] Lance scouted the rim: signs of kobolds, orcs, goblins, hobgoblins (iron-banded door) and a higher cave with very large tracks and welcoming signs.
 
-> ⚠️ CONTRADICTION [Session 1]: Sherlane first put the Caves about a day's travel from the Keep, then "four miles east". The party reached them by mid-morning.
+[Session 1] Sherlane put the Caves four miles east of the Keep.
 
 ## GM Notes
 

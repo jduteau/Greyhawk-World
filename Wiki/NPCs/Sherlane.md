@@ -57,9 +57,9 @@ Absolute commander of the Keep and all its garrison. Holds audience daily in the
 
 [MAJOR] A party of eight adventurers arrived from Hommlet, sent by Canon Terjon and Jaroo the druid. Their leader, a paladin named Thomas, told me they came from Veluna investigating bandit raids and strange occurrences. They found signs that goblins took a woodcutter named Kardal alive. I told them about the Caves of Chaos - the unusual coordination among different humanoid tribes, and that travelers are being taken alive, not killed. Thomas mentioned the moathouse may be reoccupied; I confirmed I've heard rumors but have no intelligence.
 
-Lance, a ranger in the party, confirmed that the merchant caravan tracks lead north and east toward the Caves of Chaos. I showed them the slate map and explained the route: four miles east, game trail near a lightning-split oak, ravine with cave mouths at various heights. I offered to pay coin for intelligence about the Caves—maps, enemy counts, leadership, and especially whatever coordinates the tribes. Told them the Keep can serve as their base.
+Lance, a ranger in the party, confirmed that the tracks from Kardal's camp lead north and east toward the Caves of Chaos. I showed them the slate map and explained the route: four miles east, game trail near a lightning-split oak, ravine with cave mouths at various heights. I offered to pay coin for intelligence about the Caves—maps, enemy counts, leadership, and especially whatever coordinates the tribes. Told them the Keep can serve as their base.
 
-[MAJOR] Sir Thomas of Eastbrook's party of eight came to inquire about the Caves of Chaos. They have two healers - Aldric and Brother Oswin - and a ranger named Lance. They admitted having no experience against organized humanoids, only sporadic wanderers. I gave them tactical advice: don't try to clear everything at once, retreat when wounded, watch for pursuit and alarms, and beware ambushes. I asked them to report directly to me when they return.
+[MAJOR] Thomas's party of eight came to inquire about the Caves of Chaos. They have two healers - Aldric and Brother Oswin - and a ranger named Lance. They admitted having no experience against organized humanoids, only sporadic wanderers. I gave them tactical advice: don't try to clear everything at once, retreat when wounded, watch for pursuit and alarms, and beware ambushes. I asked them to report directly to me when they return.
 
 ## Character Relationship
 
@@ -108,8 +108,6 @@ Sherlane knows the [[Wiki/Locations/Moat-House]] exists and that it was associat
 ## History
 
 [Session 1] Received the party in the great hall of the [[Wiki/Locations/Keep-on-the-Borderlands]].
-
-> ⚠️ CONTRADICTION [Session 1]: Sherlane's memory says Lance confirmed "merchant caravan tracks"; in play they were Kardal's tracks. The memory also calls Thomas "of Eastbrook", a name not spoken in the transcript.
 
 ## Cross-References
 

@@ -21,7 +21,7 @@ hp_current: 7
 hp_max: 7
 ac: 5
 thac0: 20
-xp_current: 274
+xp_current: 271
 xp_next_level: 1500
 first_session: 1
 pc_status: active
@@ -84,7 +84,7 @@ Heavy flail (1d6+1/2d4), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, holy
 
 [Session 1] — Starting: Level 1 Cleric, 0 XP.
 
-[Session 1] — +274 XP (Feats of Exploration). Total 274.
+[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 

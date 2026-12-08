@@ -4,7 +4,7 @@ status: completed
 session_number: 1
 title: "All for One and One for All"
 date_played: 2026-12-08
-campaign_date: "576 CY (exact date untracked)"
+campaign_date: "579 CY (exact date untracked)"
 party_level: 1
 primary_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-12-08
@@ -95,15 +95,13 @@ Expenses: 2 gp rooms at the Welcome Wench, 1 sp church poorbox, 2 gp offering to
 
 | Feat of Exploration | Instances | Total XP |
 |---|---|---|
-| First arrival at a new settlement | 2 | 730 |
-| Establishing a patron relationship | 2 | 730 |
-| Tracking quarry to destination | 1 | 365 |
-| First sighting of a major adventure site | 1 | 365 |
-| **Total** | **6** | **2,190** |
+| First arrival at a new settlement | 2 | 722 |
+| Establishing a patron relationship | 2 | 722 |
+| Tracking quarry to destination | 1 | 361 |
+| First sighting of a major adventure site | 1 | 361 |
+| **Total** | **6** | **2,166** |
 
-No monster or treasure XP. Awarded: **274 XP** to each of the eight characters.
-
-> ⚠️ CONTRADICTION [Session 1]: The recap awards 274 XP each, but its end-of-session calculation says 273. Its party total of 18,250 also uses 2,500 XP for the magic-user level of Michael and Sirel, where their PC pages say 2,400. The 274 award was recorded as given.
+No monster or treasure XP. Party TXP 18,050. Awarded: **271 XP** to each of the eight characters (2,166 ÷ 8, rounded up).
 
 ## Cross-References
 

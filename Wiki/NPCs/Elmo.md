@@ -110,7 +110,7 @@ If the party reaches the Moat House dungeon level, they have gathered exactly th
 
 [Session 1] Met the party at the [[Wiki/Locations/Welcome-Wench-Inn]]; talked with Thomas and offered his services as a guide.
 
-> ⚠️ CONTRADICTION [Session 1]: Elmo placed the moathouse "south of here"; Burne, Jaroo and this wiki place it east of Hommlet.
+[Session 1] Told the party the moathouse is east of Hommlet.
 
 ## Cross-References
 

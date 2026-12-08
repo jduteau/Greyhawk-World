@@ -6,7 +6,7 @@ type: schema
 ---
 
 # Wiki Schema
-AD&D campaign world knowledge base. Setting: World of Greyhawk, 576 CY.
+AD&D campaign world knowledge base. Setting: World of Greyhawk, 579 CY.
 Serves two consumers: the GM (browsing Obsidian) and the world arbiter
 agent (querying during play). Write every page to serve both.
 

@@ -66,7 +66,7 @@ Spiritual head of the St. Cuthbert congregation in Hommlet. Will dispense healin
 
 *[Session 1 — NPC perspective]*
 
-[MAJOR] A paladin named Thomas and a cleric named Aldric came to me with six companions — eight total, sent from Veluna. They had heard about lights at the moathouse from Elmo at the inn. I told them the moathouse was associated with the Temple of Elemental Evil and that reoccupation would be serious. I directed them to speak with Sherlane at the Keep on the Borderlands for intelligence before acting. I offered them church resources.
+[MAJOR] A paladin named Thomas and a cleric named Aldric came to me, sent from Veluna. They had heard about lights at the moathouse from Elmo at the inn. I told them the moathouse was associated with the Temple of Elemental Evil and that reoccupation would be serious. I directed them to speak with Sherlane at the Keep on the Borderlands for intelligence before acting. I offered them church resources.
 
 Thomas asked what I know about threats between Hommlet and the Keep. I told him reports speak of humanoids, goblinkin, movement at night — not simple bandits. I admitted I cannot give tactical details from my position here. I explained why I recommend Sherlane so strongly: he actively tracks these movements while I am bound to hold Canoness Y'dey's seat in her absence. She is away investigating the Temple situation herself. I urged them to learn what Sherlane knows before approaching the moathouse.
 
@@ -102,8 +102,6 @@ Stern replacement cleric; the Canoness Y'dey is away on a quest and hasn't retur
 ## History
 
 [Session 1] Counselled Thomas and Aldric at the [[Wiki/Locations/Church-of-St-Cuthbert]].
-
-> ⚠️ CONTRADICTION [Session 1]: Terjon's memory says all eight came to the church. In the transcript only Thomas and Aldric went.
 
 ## Cross-References
 
