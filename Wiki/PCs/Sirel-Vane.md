@@ -2,6 +2,8 @@
 type: entity
 entity-type: pc
 name: "Sirel Vane"
+aliases:
+  - Sirel
 status: active
 source: player-created
 confidence: established
@@ -20,6 +22,17 @@ cha: 9
 hp_current: 6
 hp_max: 6
 ac: 3
+armour: studded leather
+shield: medium
+weapons:
+  - name: long bow
+    damage: 1d6/1d6
+    kind: missile
+    count: 24
+    range: 70
+  - name: long sword
+    damage: 1d8/1d12
+    kind: melee
 thac0: 20
 xp_current: 271
 xp_next_level: "2000/2400"
@@ -43,6 +56,17 @@ Playful, restless and over a century old, though she doesn't act it. Magic to he
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on.
 
 **Wants:** To see everything once.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Studded leather | 7 |
+| Medium shield (blocks 2 attacks a round) | −1 |
+| DEX 17 | −3 |
+| **Total** | **3** |
+| Rear attack (no shield, no DEX) | 7 |
+| Flank, or attacker unseen (no shield) | 4 |
 
 ## Saving Throws
 

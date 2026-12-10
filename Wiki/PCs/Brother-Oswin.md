@@ -2,6 +2,8 @@
 type: entity
 entity-type: pc
 name: "Brother Oswin"
+aliases:
+  - Oswin
 status: active
 source: player-created
 confidence: established
@@ -20,6 +22,16 @@ cha: 14
 hp_current: 7
 hp_max: 7
 ac: 5
+armour: chain mail
+shield: none
+weapons:
+  - name: heavy flail
+    damage: 1d6+1/2d4
+    kind: melee
+  - name: sling
+    damage: 1d4+1/1d6+1
+    kind: missile
+    count: 12
 thac0: 20
 xp_current: 271
 xp_next_level: 1500
@@ -43,6 +55,13 @@ Big-hearted, loud and impulsive. He was once held in a debtor's work gang, and h
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on.
 
 **Wants:** Every chain broken, preferably today.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Chain mail | 5 |
+| **Total** | **5** |
 
 ## Saving Throws
 

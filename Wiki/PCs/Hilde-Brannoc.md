@@ -2,6 +2,8 @@
 type: entity
 entity-type: pc
 name: "Hilde Brannoc"
+aliases:
+  - Hilde
 status: active
 source: player-created
 confidence: established
@@ -21,6 +23,12 @@ cha: 8
 hp_current: 8
 hp_max: 8
 ac: 3
+armour: banded
+shield: medium
+weapons:
+  - name: heavy warhammer
+    damage: 1d6+1/1d6
+    kind: melee
 thac0: 20
 xp_current: 271
 xp_next_level: 2000
@@ -44,6 +52,16 @@ Patient, practical and unexpectedly chatty. She was a mason before she was a sol
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on.
 
 **Wants:** To learn what happened to a cousin who went to work in the south and stopped writing.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Banded | 4 |
+| Medium shield (blocks 2 attacks a round) | −1 |
+| **Total** | **3** |
+| Rear attack (no shield, no DEX) | 4 |
+| Flank, or attacker unseen (no shield) | 4 |
 
 ## Saving Throws
 

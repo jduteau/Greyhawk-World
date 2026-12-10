@@ -20,6 +20,17 @@ cha: 8
 hp_current: 10
 hp_max: 10
 ac: 5
+armour: studded leather
+shield: medium
+weapons:
+  - name: long bow
+    damage: 1d6/1d6
+    kind: missile
+    count: 24
+    range: 70
+  - name: long sword
+    damage: 1d8/1d12
+    kind: melee
 thac0: 20
 xp_current: 271
 xp_next_level: 2250
@@ -41,6 +52,17 @@ Economical. Says what needs saying and stops. Notices things others miss — exi
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. A ranger with wilderness skills is well-suited to scouting the Kron Hills and Gnarley Wood region around Hommlet.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Studded leather | 7 |
+| Medium shield (blocks 2 attacks a round) | −1 |
+| DEX 15 | −1 |
+| **Total** | **5** |
+| Rear attack (no shield, no DEX) | 7 |
+| Flank, or attacker unseen (no shield) | 6 |
 
 ## Saving Throws
 

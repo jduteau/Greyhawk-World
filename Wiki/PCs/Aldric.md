@@ -20,6 +20,16 @@ cha: 13
 hp_current: 7
 hp_max: 7
 ac: 4
+armour: chain mail
+shield: medium
+weapons:
+  - name: heavy mace
+    damage: 1d6+1/1d6
+    kind: melee
+  - name: sling
+    damage: 1d4+1/1d6+1
+    kind: missile
+    count: 12
 thac0: 20
 xp_current: 271
 xp_next_level: 1500
@@ -41,6 +51,16 @@ Dry, sardonic, quietly devout. He is not a hero — he is a healer who happens t
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Aldric served at a St. Cuthbert chantry in the same region where [[Wiki/PCs/Thomas]] trained — the two know each other through shared faith. When Thomas was dispatched to Hommlet, Aldric came with him on the grounds that the pay was acceptable and that Thomas, whatever his faults, was unlikely to get him killed through sheer stupidity.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Chain mail | 5 |
+| Medium shield (blocks 2 attacks a round) | −1 |
+| **Total** | **4** |
+| Rear attack (no shield, no DEX) | 5 |
+| Flank, or attacker unseen (no shield) | 5 |
 
 ## Saving Throws
 

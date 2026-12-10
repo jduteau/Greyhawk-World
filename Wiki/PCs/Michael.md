@@ -19,7 +19,13 @@ con: 15
 cha: 10
 hp_current: 5
 hp_max: 5
-ac: 9
+ac: 10
+armour: none
+shield: none
+weapons:
+  - name: dagger
+    damage: 1d4/1d3
+    kind: melee-or-thrown
 thac0: 20
 xp_current: 271
 xp_next_level: 2400
@@ -41,6 +47,13 @@ Slightly formal register that relaxes when something genuinely interests him, wh
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Brother to [[Wiki/PCs/Thomas]].
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Unarmoured | 10 |
+| **Total** | **10** |
 
 ## Saving Throws
 

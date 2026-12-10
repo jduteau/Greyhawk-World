@@ -20,6 +20,12 @@ cha: 17
 hp_current: 4
 hp_max: 4
 ac: 4
+armour: chain mail
+shield: medium
+weapons:
+  - name: long sword
+    damage: 1d8/1d12
+    kind: melee
 thac0: 20
 xp_current: 271
 xp_next_level: 2750
@@ -41,6 +47,16 @@ Speaks in plain, direct sentences — no rhetorical flourish, no hedging. When h
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Brother to [[Wiki/PCs/Michael]]. His relationship with [[Wiki/PCs/Aldric]] predates the party's formation — both men served in the same St. Cuthbert chantry region. When Thomas was dispatched to Hommlet, Aldric came with him.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Chain mail | 5 |
+| Medium shield (blocks 2 attacks a round) | −1 |
+| **Total** | **4** |
+| Rear attack (no shield, no DEX) | 5 |
+| Flank, or attacker unseen (no shield) | 5 |
 
 ## Saving Throws
 

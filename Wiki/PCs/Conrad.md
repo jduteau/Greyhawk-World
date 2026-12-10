@@ -20,6 +20,16 @@ cha: 10
 hp_current: 5
 hp_max: 5
 ac: 5
+armour: leather
+shield: none
+weapons:
+  - name: short sword
+    damage: 1d6/1d8
+    kind: melee
+  - name: sling
+    damage: 1d4+1/1d6+1
+    kind: missile
+    count: 24
 thac0: 20
 xp_current: 271
 xp_next_level: 1250
@@ -41,6 +51,15 @@ Reads people instinctively and chooses words accordingly — he sounds different
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on.
+
+## Armour Class
+
+| | AC |
+|---|---|
+| Leather | 8 |
+| DEX 17 | −3 |
+| **Total** | **5** |
+| Rear attack (no shield, no DEX) | 8 |
 
 ## Saving Throws
 
