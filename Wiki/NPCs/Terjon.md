@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Chief cleric of the Church of St. Cuthbert in Hommlet; stern and unfriendly"
 allegiance_true: "Lawful — not evil, not unkind; deeply unhappy about his posting; wants to be adventuring"
 faction: ""
-first_session: 1
+first_session: 0
 gm_only: false
 created: 2026-04-25
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Terjon
@@ -64,13 +64,7 @@ Spiritual head of the St. Cuthbert congregation in Hommlet. Will dispense healin
 
 ## Memories
 
-*[Session 1 — NPC perspective]*
-
-[MAJOR] A paladin named Thomas and a cleric named Aldric came to me, sent from Veluna. They had heard about lights at the moathouse from Elmo at the inn. I told them the moathouse was associated with the Temple of Elemental Evil and that reoccupation would be serious. I directed them to speak with Sherlane at the Keep on the Borderlands for intelligence before acting. I offered them church resources.
-
-Thomas asked what I know about threats between Hommlet and the Keep. I told him reports speak of humanoids, goblinkin, movement at night — not simple bandits. I admitted I cannot give tactical details from my position here. I explained why I recommend Sherlane so strongly: he actively tracks these movements while I am bound to hold Canoness Y'dey's seat in her absence. She is away investigating the Temple situation herself. I urged them to learn what Sherlane knows before approaching the moathouse.
-
-[MAJOR] Thomas asked my direct recommendation on whether they should seek out Sherlane at the Keep before investigating the moathouse. I advised yes — strongly. I told them they do not know what they face. If the moathouse serves the Temple of Elemental Evil, they face something that took an alliance of nations to destroy. Sherlane may have intelligence they lack. A failed assault warns the enemy. I urged them to go to Sherlane first.
+*Has not yet met the party. No shared history.*
 
 ## Character Relationship
 
@@ -80,13 +74,9 @@ Thomas asked what I know about threats between Hommlet and the Keep. I told him 
 
 Not yet met. He will be professionally distant and formal on first contact. He can become an ally if the party demonstrates genuine commitment to fighting evil — that is a cause he cares about even if he would rather be fighting it elsewhere.
 
-[Session 1] Received Thomas and [[Wiki/PCs/Aldric]]. Offered healing and blessing; asked them to report back on the moathouse.
-
 ## What the Party Knows
 
 Stern replacement cleric; the Canoness Y'dey is away on a quest and hasn't returned.
-
-[Session 1] Stern but engaged. Strongly advises seeing [[Wiki/NPCs/Sherlane]] before the moathouse. Canoness [[Wiki/NPCs/Y-dey]] is away investigating the Temple situation.
 
 ## GM Truth
 
@@ -101,7 +91,7 @@ Stern replacement cleric; the Canoness Y'dey is away on a quest and hasn't retur
 
 ## History
 
-[Session 1] Counselled Thomas and Aldric at the [[Wiki/Locations/Church-of-St-Cuthbert]].
+No session history yet.
 
 ## Cross-References
 
@@ -116,4 +106,3 @@ Stern replacement cleric; the Canoness Y'dey is away on a quest and hasn't retur
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

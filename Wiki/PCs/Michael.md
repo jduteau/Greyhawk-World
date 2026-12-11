@@ -19,21 +19,15 @@ con: 15
 cha: 10
 hp_current: 5
 hp_max: 5
-ac: 10
-armour: none
-shield: none
-weapons:
-  - name: dagger
-    damage: 1d4/1d3
-    kind: melee-or-thrown
+ac: 9
 thac0: 20
-xp_current: 271
-xp_next_level: 2400
+xp_current: 0
+xp_next_level: 2500
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
+last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-12-08
+updated: 2026-04-29
 ---
 
 # Michael
@@ -48,13 +42,6 @@ Slightly formal register that relaxes when something genuinely interests him, wh
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Brother to [[Wiki/PCs/Thomas]].
 
-## Armour Class
-
-| | AC |
-|---|---|
-| Unarmoured | 10 |
-| **Total** | **10** |
-
 ## Saving Throws
 
 | Save | Target |
@@ -67,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Dagger (1d4/1d3), spellbook, backpack, lantern, tinderbox, waterskin.
+Dagger, spellbook, backpack, lantern, tinderbox, waterskin.
 
 ## Spells Known / Memorized
 
@@ -85,19 +72,13 @@ Dagger (1d4/1d3), spellbook, backpack, lantern, tinderbox, waterskin.
 
 Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/Thomas]].
 
-- [[Wiki/PCs/Sirel-Vane]] — she finds his theories charming and occasionally wrong.
-
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
-[Session 1] — Travelled with the party; no significant individual actions. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
-
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Magic-User, 0 XP.
-
-[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 
@@ -107,6 +88,3 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/T
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
-- [[Wiki/PCs/Sirel-Vane]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
-- [[Wiki/Locations/Caves-of-Chaos]]

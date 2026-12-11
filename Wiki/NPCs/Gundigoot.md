@@ -11,11 +11,11 @@ last_location: "[[Wiki/Locations/Welcome-Wench-Inn]]"
 allegiance_known: "Neutral innkeeper and community pillar"
 allegiance_true: "Lawful good; active militia sergeant; covert cooperator with Elmo and Jaroo"
 faction: ""
-first_session: 1
+first_session: 0
 gm_only: true
 region: "Village of Hommlet, Viscounty of Verbobonc"
 created: 2026-04-25
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Ostler Gundigoot
@@ -66,13 +66,11 @@ His manner: **talks freely while saying little.** He is voluble on safe topics â
 
 ## Party Relationship
 
-[Session 1] Hosted the party at the Welcome Wench; rooms held for their return.
+Not yet met. Status: unknown.
 
 ## What the Party Knows
 
 Nothing yet. He is publicly known as the innkeeper of the Welcome Wench â€” any local can name him.
-
-[Session 1] Named Burne, Rufus, Jaroo, Terjon and the Elder as people to see; warned the party about the traders.
 
 ## GM Truth
 
@@ -109,9 +107,7 @@ He will **not** volunteer:
 
 ## History
 
-[Session 1] Briefed [[Wiki/PCs/Conrad]] on village figures and the traders.
-
-[Session 1] Said the carter (area 14) is also wary of the traders; did not name him.
+No session history yet.
 
 ## Cross-References
 
@@ -125,4 +121,3 @@ He will **not** volunteer:
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

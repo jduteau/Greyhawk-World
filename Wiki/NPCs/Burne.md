@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Lawful Good magic-user, protector of Hommlet"
 allegiance_true: "Lawful Good — serves the Viscount of Verbobonc; will report untoward happenings"
 faction: ""
-first_session: 1
+first_session: 0
 gm_only: false
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Burne
@@ -58,15 +58,7 @@ Co-owner of the stone tower (area 31). Co-funder and builder (with Rufus) of the
 
 ## Memories
 
-*[Session 1 — NPC perspective]*
-
-[MAJOR] A paladin named Thomas came to my tower with seven companions. They were sent from Veluna to investigate strange things and evil tidings. They've been in Hommlet half a day and already heard about the moathouse. Canon Terjon sent them to see Sherlane at the Keep, but they came to me first to learn what I know. They hope to find the cause of the troubles and stop them. I am evaluating whether they are capable and trustworthy.
-
-[MAJOR] A paladin named Thomas came to my tower. He says eight companions were sent from Veluna to investigate strange tidings. They've heard about the moathouse and intend to find the cause of troubles here. Canon Terjon sent them my way before seeing Sherlane. I asked what manner of company they keep and what resources they bring. I also asked their intentions regarding treasure they might recover - testing their character and preparing to discuss my terms.
-
-[MAJOR] I told Thomas and his party about the moathouse - a league east through marshy ground, former Temple outpost. Shared recent disturbances: a vanished merchant, farmer seeing torchlight at midnight, peddler chased by cloaked figures two tendays past. I explained my arrangement - one third of recovered treasure funds the keep and militia. In exchange they receive my goodwill, knowledge, and potential aid if in true peril. Awaiting their response to my terms.
-
-Clarified my terms with Thomas's company regarding the treasure agreement. Made clear I offer counsel, information, and fair hearing - not unlimited resources or free spellcasting. Rufus and I will intervene only in truly dire circumstances. Advised them to address Lord Sherlane properly at the Keep. Warned them about the moathouse's upper floors - old stairs rot before walls do. Told them to see me before investigating the moathouse.
+*Has not yet met the party. No shared history.*
 
 ## Character Relationship
 
@@ -74,13 +66,11 @@ Clarified my terms with Thomas's company regarding the treasure agreement. Made 
 
 ## Party Relationship
 
-[Session 1] Agreement made: one third of recovered treasure for counsel, information and aid in truly dire circumstances. Wants to see the party before they enter the moathouse.
+Not yet met.
 
 ## What the Party Knows
 
 Well-known around the village as the mage who helped defeat a large bandit force plaguing Verbobonc, and reportedly slew a green dragon in the Kron Hills (with Rufus). Openly discussed; he's a village fixture.
-
-[Session 1] The moathouse is a former Temple outpost about a league east. Recent signs: a vanished merchant, torchlight at midnight, a peddler chased by cloaked figures. Warned that its upper stairs are rotten.
 
 ## GM Truth
 
@@ -112,8 +102,6 @@ Burne is the Hommlet node in the Viscount's intelligence chain. A party that rep
 
 Came to Hommlet ~3 years ago with Rufus. Helped defeat bandit force plaguing Verbobonc. Rumored to have slain a green dragon in the Kron Hills. Was given Viscount and Archcleric funding to build the castle in exchange for holding the area and reporting.
 
-[Session 1] Party negotiated terms at the [[Wiki/Locations/Burne-Rufus-Tower]] and accepted them.
-
 ## Cross-References
 
 - [[Wiki/Locations/Village-of-Hommlet]]
@@ -125,4 +113,3 @@ Came to Hommlet ~3 years ago with Rufus. Helped defeat bandit force plaguing Ver
 - [[Wiki/Locations/Welcome-Wench-Inn]]
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

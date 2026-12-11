@@ -9,7 +9,7 @@ region: "Kron Hills / Gnarley Wood borderlands, Viscounty of Verbobonc"
 location_status: active
 layer: campaign
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-06
 ---
 
 # Caves of Chaos — Lair D: Goblin Tribe
@@ -46,16 +46,7 @@ Node IDs are room numbers (`D1`…) except unnumbered map features: `D_mouth` is
 
 Overview map and ravine links: [[Wiki/Maps/Caves-Overview-Map]].
 
-## Current Status
-
-[Session 1] Observed from across the ravine; not entered.
-
-## Party History
-
-[Session 1] Party chose this cave as its first target, looking for [[Wiki/NPCs/Kardal]].
-
 ## Cross-References
 
 - [[Wiki/Locations/Caves-of-Chaos]]
 - [[Wiki/Factions/Goblin-Tribe-D]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

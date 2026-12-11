@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 allegiance_known: "Lawful Good fighter, overall commander of village militia"
 allegiance_true: "Lawful Good — Viscount's man; will return to Verbobonc for special service at 8th level"
 faction: ""
-first_session: 1
+first_session: 0
 gm_only: false
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Rufus
@@ -65,13 +65,11 @@ Overall military commander of [[Wiki/Locations/Village-of-Hommlet]]. Co-builds t
 
 ## Party Relationship
 
-[Session 1] Present for the tower agreement. "Fair deal. Take it or leave it."
+Not yet met.
 
 ## What the Party Knows
 
 Known as the partner of Burne. Both came to Hommlet ~3 years ago. Together they defeated a large bandit force and reportedly killed a green dragon in the Kron Hills. Rufus leads the militia squad and has been appointed overall commander of village troops.
-
-[Session 1] Blunt fighter and Burne's partner; will intervene with him only in dire need.
 
 ## GM Truth
 
@@ -87,11 +85,8 @@ At 8th level he will leave Hommlet — this could affect long-running campaigns 
 
 Came to Hommlet ~3 years ago with Burne. Helped defeat bandit force plaguing Verbobonc. Rumored to have slain a green dragon in the Kron Hills. Received Viscount and Archcleric funding for the new castle in exchange for holding the area.
 
-[Session 1] Witnessed the party's agreement with [[Wiki/NPCs/Burne]].
-
 ## Cross-References
 
 - [[Wiki/Locations/Village-of-Hommlet]]
 - [[Wiki/NPCs/Burne]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

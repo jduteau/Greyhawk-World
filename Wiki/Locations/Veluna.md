@@ -9,7 +9,7 @@ region: "Flanaess, west-central; bordered by Furyondy to the north and east, Bis
 location_status: active
 layer: world
 created: 2026-04-28
-updated: 2026-12-07
+updated: 2026-04-28
 ---
 
 # Veluna
@@ -30,7 +30,7 @@ The Archcleric of Veluna is noted as a co-sponsor (alongside the Viscount of Ver
 
 ## Relevance to Campaign
 
-The party — [[Wiki/PCs/Thomas]], [[Wiki/PCs/Aldric]], [[Wiki/PCs/Conrad]], [[Wiki/PCs/Lance]], [[Wiki/PCs/Michael]], [[Wiki/PCs/Hilde-Brannoc]], [[Wiki/PCs/Sirel-Vane]], [[Wiki/PCs/Brother-Oswin]] — departed Veluna to investigate reports of increased humanoid activity and evil goings-on in the Hommlet region (Session 1). Their mandate aligns with Veluna's broader interest in keeping the frontier stable and the Temple of Elemental Evil suppressed.
+The party — [[Wiki/PCs/Thomas]], [[Wiki/PCs/Aldric]], [[Wiki/PCs/Conrad]], [[Wiki/PCs/Lance]], [[Wiki/PCs/Michael]] — departed Veluna to investigate reports of increased humanoid activity and evil goings-on in the Hommlet region (Session 1). Their mandate aligns with Veluna's broader interest in keeping the frontier stable and the Temple of Elemental Evil suppressed.
 
 ## Current Status
 
@@ -55,7 +55,4 @@ Party origin point. No active party presence after Session 1.
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
-- [[Wiki/PCs/Hilde-Brannoc]]
-- [[Wiki/PCs/Sirel-Vane]]
-- [[Wiki/PCs/Brother-Oswin]]
 - [[Wiki/World/Archclericy-of-Veluna]]

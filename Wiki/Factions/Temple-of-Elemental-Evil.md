@@ -7,10 +7,10 @@ source: T1
 confidence: canon
 alignment: CE
 scale: regional
-known_to_party: partial
+known_to_party: false
 faction_type: religious
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-21
 ---
 
 # Temple of Elemental Evil
@@ -40,8 +40,6 @@ The Temple has responded to its defeat by embedding a spy network in Hommlet, th
 
 Unknown to party.
 
-[Session 1] Heard of from several sources; possible resurgence at the moathouse is suspected, not proven.
-
 ## Conspiracy Connections
 
 - Full spy network documented in [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
@@ -65,4 +63,3 @@ Once the party begins attacking Temple interests (raiding the Moat House, exposi
 - [[Wiki/NPCs/Jaroo-Ashstaff]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

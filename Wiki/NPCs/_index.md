@@ -1,7 +1,7 @@
 ---
 type: hub
 namespace: "Wiki/NPCs"
-updated: "2026-12-08"
+updated: "2026-04-25"
 ---
 
 # NPCs
@@ -36,5 +36,3 @@ updated: "2026-12-08"
 - [[Wiki/NPCs/Y-dey]] — Canoness 6th-level cleric; absent on quest; 10,000gp hidden cache in church fireplace (T1)
 - [[Wiki/NPCs/Nira-Melubb]] — 3rd-level thief (non-active); moneychanger; discreet, well-defended, heavily trapped treasure (T1)
 - [[Wiki/NPCs/Brother-Smyth]] — 3rd-level druid (village smith); assistant to Jaroo; druidical intelligence network node (T1)
-- [[Wiki/NPCs/Marek]] — Carpenter of Hommlet; asked the party to find his brother (emergent)
-- [[Wiki/NPCs/Kardal]] — Missing woodcutter; trail leads to the Caves of Chaos (emergent)

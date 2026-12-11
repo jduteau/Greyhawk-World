@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Keep-on-the-Borderlands]]"
 allegiance_known: "Lawful, commander of the Keep"
 allegiance_true: "Lawful Good — bravery and honesty described as absolute"
 faction: "[[Wiki/Factions/Keep-Garrison]]"
-first_session: 1
+first_session: 0
 gm_only: true
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Sherlane
@@ -53,13 +53,7 @@ Absolute commander of the Keep and all its garrison. Holds audience daily in the
 
 ## Memories
 
-*[Session 1 — NPC perspective]*
-
-[MAJOR] A party of eight adventurers arrived from Hommlet, sent by Canon Terjon and Jaroo the druid. Their leader, a paladin named Thomas, told me they came from Veluna investigating bandit raids and strange occurrences. They found signs that goblins took a woodcutter named Kardal alive. I told them about the Caves of Chaos - the unusual coordination among different humanoid tribes, and that travelers are being taken alive, not killed. Thomas mentioned the moathouse may be reoccupied; I confirmed I've heard rumors but have no intelligence.
-
-Lance, a ranger in the party, confirmed that the tracks from Kardal's camp lead north and east toward the Caves of Chaos. I showed them the slate map and explained the route: four miles east, game trail near a lightning-split oak, ravine with cave mouths at various heights. I offered to pay coin for intelligence about the Caves—maps, enemy counts, leadership, and especially whatever coordinates the tribes. Told them the Keep can serve as their base.
-
-[MAJOR] Thomas's party of eight came to inquire about the Caves of Chaos. They have two healers - Aldric and Brother Oswin - and a ranger named Lance. They admitted having no experience against organized humanoids, only sporadic wanderers. I gave them tactical advice: don't try to clear everything at once, retreat when wounded, watch for pursuit and alarms, and beware ambushes. I asked them to report directly to me when they return.
+*Has not yet met the party. No shared history.*
 
 ## Character Relationship
 
@@ -67,11 +61,11 @@ Lance, a ranger in the party, confirmed that the tracks from Kardal's camp lead 
 
 ## Party Relationship
 
-[Session 1] Offered coin for intelligence on the [[Wiki/Locations/Caves-of-Chaos]] and the Keep as a base. Expects a direct report.
+Not yet met.
 
 ## What the Party Knows
 
-[Session 1] Several humanoid tribes in the Caves act together and take travellers alive. Gave the route and advice: strike one cave at a time, retreat when hurt, watch for alarms and ambushes.
+Nothing yet.
 
 ## GM Truth
 
@@ -107,7 +101,7 @@ Sherlane knows the [[Wiki/Locations/Moat-House]] exists and that it was associat
 
 ## History
 
-[Session 1] Received the party in the great hall of the [[Wiki/Locations/Keep-on-the-Borderlands]].
+No session events yet.
 
 ## Cross-References
 
@@ -120,4 +114,3 @@ Sherlane knows the [[Wiki/Locations/Moat-House]] exists and that it was associat
 - [[Wiki/Locations/Moat-House]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Conspiracy/T1-B2-Cross-Module-Thread]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

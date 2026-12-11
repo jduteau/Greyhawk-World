@@ -11,10 +11,10 @@ last_location: "[[Wiki/Locations/Welcome-Wench-Inn]]"
 allegiance_known: "Simple, jovial, slightly drunk ranger for hire"
 allegiance_true: "Lawful Good — undercover agent of the Viscount of Verbobonc"
 faction: ""
-first_session: 1
+first_session: 0
 gm_only: true
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-25
 ---
 
 # Elmo
@@ -54,13 +54,7 @@ Frequents the inn to observe all newcomers. Will insinuate himself into expediti
 
 ## Memories
 
-*[Session 1 — NPC perspective]*
-
-A paladin named Thomas approached my table at the inn. He wore plate armor and seemed friendly. I played my usual part - the tipsy farmhand. I mentioned the troubles, the old moathouse, and bandits on the roads to gauge his interest. He noticed my dagger, perhaps. Need to watch this one - paladins in Hommlet usually mean someone's looking into the Temple situation.
-
-[MAJOR] Thomas confirmed he's a paladin sent by the church to investigate evil in the area. I told him about the bandits on the roads, the old moathouse in the swamp, and the Temple of Elemental Evil that was supposedly destroyed years ago. Mentioned lights and sounds at the moathouse lately, and that the bandits seem too organized. I offered hints about knowing the area and asked if he has companions. Let my act slip slightly when assessing him.
-
-Thomas pointed out his adventuring companions at a nearby table—armored warriors, clerics, and an elf. They're investigating and may ask for my help if they head to the moathouse. I offered my services as a guide, mentioning I know the swamps well. Suggested they speak with Jaroo the druid, Rannos Davl the trader about merchant attacks, and Canon Terjon at the church. Maintained my drunk farmhand cover throughout.
+*Has not yet met the party. No shared history.*
 
 ## Character Relationship
 
@@ -68,13 +62,11 @@ Thomas pointed out his adventuring companions at a nearby table—armored warrio
 
 ## Party Relationship
 
-[Session 1] Met [[Wiki/PCs/Thomas]] at the inn. Offered to guide the party to the [[Wiki/Locations/Moat-House]].
+Not yet met.
 
 ## What the Party Knows
 
 Nothing yet. He appears to be a strong but dim, beer-loving farmhand.
-
-[Session 1] Friendly, hard-drinking farmhand who knows the swamp paths. Told them of bandits, lights at the moathouse and the old Temple. Offered to guide them; suggested they see Jaroo, Rannos Davl and Terjon.
 
 ## GM Truth
 
@@ -108,9 +100,7 @@ If the party reaches the Moat House dungeon level, they have gathered exactly th
 
 ## History
 
-[Session 1] Met the party at the [[Wiki/Locations/Welcome-Wench-Inn]]; talked with Thomas and offered his services as a guide.
-
-[Session 1] Told the party the moathouse is east of Hommlet.
+No session events yet.
 
 ## Cross-References
 
@@ -122,4 +112,3 @@ If the party reaches the Moat House dungeon level, they have gathered exactly th
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Factions/Temple-of-Elemental-Evil]]
 - [[Wiki/Conspiracy/ToEE-Spy-Network-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

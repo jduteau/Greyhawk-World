@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: partial
+known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-12-06
 ---
 
 # Hobgoblin Tribe F
@@ -37,7 +37,7 @@ Secure resources and prey. Exploit goblin neighbors. Maintain defensible lair wi
 
 ## Party Relationship
 
-[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
+Not yet encountered.
 
 ## Conspiracy Connections
 
@@ -79,4 +79,3 @@ On a morale failure, hobgoblins execute an organized withdrawal. The party shoul
 - [[Wiki/Factions/Temple-of-Evil-Chaos]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-F-Hobgoblins]] — Lair F (home lair)
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

@@ -9,7 +9,7 @@ player: TBD
 race: Human
 class: "Thief"
 level: 1
-alignment: "Neutral Good"
+alignment: "True Neutral"
 deity: ""
 str: 12
 int: 12
@@ -20,29 +20,19 @@ cha: 10
 hp_current: 5
 hp_max: 5
 ac: 5
-armour: leather
-shield: none
-weapons:
-  - name: short sword
-    damage: 1d6/1d8
-    kind: melee
-  - name: sling
-    damage: 1d4+1/1d6+1
-    kind: missile
-    count: 24
 thac0: 20
-xp_current: 271
+xp_current: 0
 xp_next_level: 1250
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
+last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-12-08
+updated: 2026-04-29
 ---
 
 # Conrad
 
-Level 1 Thief (Human, Neutral Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
+Level 1 Thief (Human, True Neutral). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
 
 ## Description
 
@@ -51,15 +41,6 @@ Reads people instinctively and chooses words accordingly — he sounds different
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on.
-
-## Armour Class
-
-| | AC |
-|---|---|
-| Leather | 8 |
-| DEX 17 | −3 |
-| **Total** | **5** |
-| Rear attack (no shield, no DEX) | 8 |
 
 ## Saving Throws
 
@@ -73,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Short sword (1d6/1d8), sling (1d4+1/1d6+1), 24 sling bullets, leather armour, backpack, crowbar, hammer, 10' pole, 30' rope, thieves' tools, waterskin.
+Short sword, sling, 20 sling stones, leather armour, backpack, crowbar, hammer, 10' pole, 30' rope, thieves' tools, waterskin.
 
 ## Special Abilities
 
@@ -96,19 +77,13 @@ Short sword (1d6/1d8), sling (1d4+1/1d6+1), 24 sling bullets, leather armour, ba
 
 Friends with [[Wiki/PCs/Lance]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. Closest with [[Wiki/PCs/Thomas]], despite different motives and alignments.
 
-- [[Wiki/PCs/Brother-Oswin]] — Conrad can tell there's a story Oswin hasn't told.
-
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
-[Session 1] — Learned of village figures and the suspect traders from [[Wiki/NPCs/Gundigoot]]. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
-
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Thief, 0 XP.
-
-[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 
@@ -118,6 +93,3 @@ Friends with [[Wiki/PCs/Lance]], [[Wiki/PCs/Thomas]], and [[Wiki/PCs/Michael]]. 
 - [[Wiki/PCs/Aldric]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
-- [[Wiki/PCs/Brother-Oswin]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
-- [[Wiki/Locations/Caves-of-Chaos]]

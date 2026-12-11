@@ -6,10 +6,10 @@ status: active
 source: T1
 confidence: canon
 region: "Village of Hommlet, Viscounty of Verbobonc"
-location_status: active
+location_status: pristine
 layer: campaign
 created: 2026-04-25
-updated: 2026-12-08
+updated: 2026-12-07
 ---
 
 # Church of St. Cuthbert
@@ -85,8 +85,6 @@ Map images: [[Wiki/Maps/Hommlet-Building-Maps]].
 
 Not yet visited. Terjon and Calmert are in residence. Y'dey is absent on a quest.
 
-[Session 1] Visited by Thomas and Aldric; church aid offered.
-
 ## Known Inhabitants
 
 - [[Wiki/NPCs/Terjon]] — Chief cleric (acting); 6th level; stern, unhappy posting
@@ -95,7 +93,7 @@ Not yet visited. Terjon and Calmert are in residence. Y'dey is absent on a quest
 
 ## Party History
 
-[Session 1] Thomas and Aldric met Calmert and Terjon.
+No visits recorded.
 
 ## GM Notes
 
@@ -113,4 +111,3 @@ Not yet visited. Terjon and Calmert are in residence. Y'dey is absent on a quest
 - [[Wiki/NPCs/Calmert]]
 - [[Wiki/NPCs/Y-dey]]
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

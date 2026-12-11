@@ -9,8 +9,8 @@ published: 1979
 level_range: "1-3"
 canonical_placement: "Generic frontier borderlands"
 campaign_placement: "Kron Hills / Gnarley Wood borderlands — within a day's travel of Hommlet (Viscounty of Verbobonc)"
-campaign_status: active
-party_progress: "Session 1: Keep visited; Caves located, none entered"
+campaign_status: not-started
+party_progress: "Not yet begun"
 created: 2026-04-21
 updated: 2026-12-08
 ---
@@ -81,4 +81,3 @@ Make no wandering monster checks. This replaces the normal OSRIC night check. If
 - [[Wiki/Modules/T1-Village-of-Hommlet]]
 - [[Wiki/Factions/Temple-of-Evil-Chaos]]
 - [[Wiki/Factions/Keep-Garrison]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

@@ -9,7 +9,7 @@ player: TBD
 race: Human
 class: "Cleric"
 level: 1
-alignment: "Lawful Good"
+alignment: "Neutral Good"
 deity: "St. Cuthbert"
 str: 15
 int: 8
@@ -20,29 +20,19 @@ cha: 13
 hp_current: 7
 hp_max: 7
 ac: 4
-armour: chain mail
-shield: medium
-weapons:
-  - name: heavy mace
-    damage: 1d6+1/1d6
-    kind: melee
-  - name: sling
-    damage: 1d4+1/1d6+1
-    kind: missile
-    count: 12
 thac0: 20
-xp_current: 271
+xp_current: 0
 xp_next_level: 1500
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
+last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-12-08
+updated: 2026-04-29
 ---
 
 # Aldric
 
-Level 1 Cleric of St. Cuthbert (Human, Lawful Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
+Level 1 Cleric of St. Cuthbert (Human, Neutral Good). Member of the party investigating evil activity around [[Wiki/Locations/Village-of-Hommlet]].
 
 ## Description
 
@@ -51,16 +41,6 @@ Dry, sardonic, quietly devout. He is not a hero — he is a healer who happens t
 ## Background
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Aldric served at a St. Cuthbert chantry in the same region where [[Wiki/PCs/Thomas]] trained — the two know each other through shared faith. When Thomas was dispatched to Hommlet, Aldric came with him on the grounds that the pay was acceptable and that Thomas, whatever his faults, was unlikely to get him killed through sheer stupidity.
-
-## Armour Class
-
-| | AC |
-|---|---|
-| Chain mail | 5 |
-| Medium shield (blocks 2 attacks a round) | −1 |
-| **Total** | **4** |
-| Rear attack (no shield, no DEX) | 5 |
-| Flank, or attacker unseen (no shield) | 5 |
 
 ## Saving Throws
 
@@ -74,9 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Heavy mace (1d6+1/1d6), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, shield, holy symbol (St. Cuthbert), backpack, waterskin.
-
-[Session 1] Holy water ×1 vial (genuine, from [[Wiki/NPCs/Calmert]]).
+Mace, sling, 15 sling stones, chain mail, shield, holy symbol (St. Cuthbert), backpack, waterskin.
 
 ## Spells Known / Memorized
 
@@ -91,20 +69,13 @@ Heavy mace (1d6+1/1d6), sling (1d4+1/1d6+1), 12 sling bullets, chain mail, shiel
 
 He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion to St. Cuthbert — Aldric served at a St. Cuthbert chantry in the same region where Thomas trained. When Thomas was dispatched to Hommlet, Aldric came with him — on the grounds that the pay was acceptable and that Thomas, whatever his faults, was unlikely to get him killed through sheer stupidity.
 
-- [[Wiki/PCs/Hilde-Brannoc]] — they compare aches.
-- [[Wiki/PCs/Brother-Oswin]] — a fellow healer; Aldric thinks Oswin is exhausting.
-
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
-[Session 1] — Visited [[Wiki/NPCs/Terjon]] with Thomas; received holy water from [[Wiki/NPCs/Calmert]]. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
-
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Cleric, 0 XP.
-
-[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 
@@ -114,7 +85,3 @@ He and [[Wiki/PCs/Thomas]] have known each other through their shared devotion t
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
-- [[Wiki/PCs/Hilde-Brannoc]]
-- [[Wiki/PCs/Brother-Oswin]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
-- [[Wiki/Locations/Caves-of-Chaos]]

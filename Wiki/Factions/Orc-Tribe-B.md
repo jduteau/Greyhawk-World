@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: partial
+known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-12-06
 ---
 
 # Orc Tribe B
@@ -34,7 +34,7 @@ Territorial control of Lair B. Covert co-operation with Orc Tribe C for mutual d
 
 ## Party Relationship
 
-[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
+Not yet encountered.
 
 ## Conspiracy Connections
 
@@ -71,4 +71,3 @@ On a morale failure, orcs fight desperately rather than scattering — they push
 - [[Wiki/Factions/Gnoll-Warband-J]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-B-Orcs-B]] — Lair B (home lair)
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

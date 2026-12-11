@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: LG
 scale: local
-known_to_party: partial
+known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-04-21
 ---
 
 # Keep Garrison
@@ -43,7 +43,7 @@ Defend the borderlands, maintain order in the Keep, support lawful adventurers w
 
 ## Party Relationship
 
-[Session 1] Party admitted to the Keep and allied with [[Wiki/NPCs/Sherlane]].
+Not yet encountered.
 
 ## Conspiracy Connections
 
@@ -70,4 +70,3 @@ The garrison is a resource, not an obstacle — assuming the party behaves lawfu
 - [[Wiki/NPCs/The-Curate]]
 - [[Wiki/Factions/Temple-of-Evil-Chaos]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

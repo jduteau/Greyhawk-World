@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: partial
+known_to_party: false
 faction_type: military
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-12-06
 ---
 
 # Gnoll Warband J
@@ -37,7 +37,7 @@ Survival and raiding. Loose cooperative arrangement with orc survivors. The chie
 
 ## Party Relationship
 
-[Session 1] Not yet encountered. Sherlane says this kind of humanoid lairs in the Caves and acts with the other tribes.
+Not yet encountered.
 
 ## Conspiracy Connections
 
@@ -78,4 +78,3 @@ A lone character separated from the party is in real danger here. The gnolls wil
 - [[Wiki/Factions/Temple-of-Evil-Chaos]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-J-Gnolls]] — Lair J (home lair)
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

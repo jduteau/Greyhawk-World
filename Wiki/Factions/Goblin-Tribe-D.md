@@ -7,10 +7,10 @@ source: B2
 confidence: canon
 alignment: CE
 scale: local
-known_to_party: partial
+known_to_party: false
 faction_type: other
 created: 2026-04-21
-updated: 2026-12-08
+updated: 2026-12-06
 ---
 
 # Goblin Tribe D
@@ -34,7 +34,7 @@ Survival, supply-hoarding, and keeping the Ogre on retainer as emergency muscle.
 
 ## Party Relationship
 
-[Session 1] Not yet encountered. Suspected of taking [[Wiki/NPCs/Kardal]]; their cave is the party's first target.
+Not yet encountered.
 
 ## Conspiracy Connections
 
@@ -73,4 +73,3 @@ On a morale failure, individuals scatter in different directions rather than ret
 - [[Wiki/NPCs/The-Ogre]]
 - [[Wiki/Modules/B2-Keep-on-the-Borderlands]]
 - [[Wiki/Locations/Caves-of-Chaos-Lair-D-Goblins]] — Lair D (home lair)
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]

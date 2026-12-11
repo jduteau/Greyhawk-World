@@ -20,20 +20,14 @@ cha: 17
 hp_current: 4
 hp_max: 4
 ac: 4
-armour: chain mail
-shield: medium
-weapons:
-  - name: long sword
-    damage: 1d8/1d12
-    kind: melee
 thac0: 20
-xp_current: 271
+xp_current: 0
 xp_next_level: 2750
 first_session: 1
 pc_status: active
-last_location: "[[Wiki/Locations/Caves-of-Chaos]]"
+last_location: "[[Wiki/Locations/Village-of-Hommlet]]"
 created: 2026-04-28
-updated: 2026-12-08
+updated: 2026-04-29
 ---
 
 # Thomas
@@ -48,16 +42,6 @@ Speaks in plain, direct sentences — no rhetorical flourish, no hedging. When h
 
 Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to investigate rumours of increased humanoid activity and evil goings-on. Brother to [[Wiki/PCs/Michael]]. His relationship with [[Wiki/PCs/Aldric]] predates the party's formation — both men served in the same St. Cuthbert chantry region. When Thomas was dispatched to Hommlet, Aldric came with him.
 
-## Armour Class
-
-| | AC |
-|---|---|
-| Chain mail | 5 |
-| Medium shield (blocks 2 attacks a round) | −1 |
-| **Total** | **4** |
-| Rear attack (no shield, no DEX) | 5 |
-| Flank, or attacker unseen (no shield) | 5 |
-
 ## Saving Throws
 
 | Save | Target |
@@ -70,7 +54,7 @@ Party originated in [[Wiki/Locations/Veluna]] and travelled to Hommlet to invest
 
 ## Equipment & Inventory
 
-Long sword (1d8/1d12), chain mail, shield, holy symbol (St. Cuthbert), lantern, tinderbox, backpack, waterskin.
+Sword, chain mail, shield, holy symbol (St. Cuthbert), lantern, tinderbox, backpack, waterskin.
 
 ## Special Abilities
 
@@ -84,20 +68,13 @@ Long sword (1d8/1d12), chain mail, shield, holy symbol (St. Cuthbert), lantern, 
 
 Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/Michael]]. Works closely with [[Wiki/PCs/Aldric]] — the two have known each other through their shared devotion to St. Cuthbert, Aldric having served at a chantry in the same region where Thomas trained. A competitive dynamic exists with [[Wiki/PCs/Lance]].
 
-- [[Wiki/PCs/Sirel-Vane]] — teases him; he takes her teasing literally.
-- [[Wiki/PCs/Brother-Oswin]] — Thomas shares his goal but not his methods.
-
 ## History
 
 [Session 1] — Arrived at [[Wiki/Locations/Village-of-Hommlet]] after travelling from [[Wiki/Locations/Veluna]] to investigate humanoid activity and evil rumours.
 
-[Session 1] — Led talks with [[Wiki/NPCs/Elmo]], [[Wiki/NPCs/Terjon]], [[Wiki/NPCs/Burne]], [[Wiki/NPCs/Jaroo-Ashstaff]] and [[Wiki/NPCs/Sherlane]]. Travelled by way of the [[Wiki/Locations/Keep-on-the-Borderlands]] to the edge of the [[Wiki/Locations/Caves-of-Chaos]].
-
 ## Advancement Log
 
 [Session 1] — Starting: Level 1 Paladin, 0 XP.
-
-[Session 1] — +271 XP (Feats of Exploration). Total 271.
 
 ## Cross-References
 
@@ -107,7 +84,3 @@ Friends with [[Wiki/PCs/Lance]] and [[Wiki/PCs/Conrad]]. Brother to [[Wiki/PCs/M
 - [[Wiki/PCs/Conrad]]
 - [[Wiki/PCs/Lance]]
 - [[Wiki/PCs/Michael]]
-- [[Wiki/PCs/Sirel-Vane]]
-- [[Wiki/PCs/Brother-Oswin]]
-- [[Wiki/Sessions/Session-01-All-for-One-and-One-for-All]]
-- [[Wiki/Locations/Caves-of-Chaos]]
