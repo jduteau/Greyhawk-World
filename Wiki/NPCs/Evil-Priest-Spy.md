@@ -23,7 +23,7 @@ A chaotic evil cleric disguised as a jovial, theologically curious visitor stayi
 
 ## Description
 
-Robust appearance (18 hp). Always wears his ring and carries his mace +1. When armored: plate mail +1, shield +1, AC −1 (Dex 15). His two acolytes never speak — he claims they follow vows of silence until they attain priestly standing (cover story). Everyone in the Keep speaks well of him. Guests are welcomed with a cozy fire and plenty of ale or wine.
+Robust appearance (18 hp). Carries his mace +1. When armored: plate mail +1, shield +1, AC −1 (Dex 15). His two acolytes never speak — he claims they follow vows of silence until they attain priestly standing (cover story). Everyone in the Keep speaks well of him. Guests are welcomed with a cozy fire and plenty of ale or wine.
 
 ## Role
 

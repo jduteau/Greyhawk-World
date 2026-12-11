@@ -47,7 +47,6 @@ Absolute commander of the Keep and all its garrison. Holds audience daily in the
 
 - Knows the Caves of Chaos are four miles east and are the known concentration point for humanoid activity
 - Has tracked humanoid movements for months; knows the pattern shows unusual coordination across species; suspects a command structure without confirmation
-- Knows several travelers have gone missing on the Hommlet-Keep road — taken, not killed — which is a different pattern than simple banditry
 - Knows the Moat House exists and has a dark history; suspects possible reoccupation but has no confirmed intelligence; will say so plainly if asked
 - Has been recommended by both Terjon and Jaroo Ashstaff to incoming adventuring parties
 
@@ -87,7 +86,6 @@ When the party first arrives at the Keep, Sherlane establishes the Caves as the 
 
 - Raids on travellers and farmsteads have increased and show unusual coordination across species
 - The [[Wiki/Locations/Caves-of-Chaos]] four miles east are the known concentration point
-- Several travellers have gone missing on the Hommlet–Keep road — taken, not killed
 - He offers standing pay for intelligence and use of the Keep between expeditions
 - He does not mention the Moat House unless the party raises it
 

@@ -75,7 +75,7 @@ Nothing suspicious. He is a friendly, drink-loving traveller at the inn.
 - True role: ToEE spy, monitoring Hommlet for Temple-relevant activity
 - **He does not know** that [[Wiki/NPCs/Rannos-Davi]] and Gremag at the traders (area 13) are also ToEE agents. The traders know who Zert is, but Zert does not know about them. If the party simultaneously befriends both, neither side will volunteer the connection.
 - Will happily join a party for an equal share of treasure — and will just as readily betray them, help slay them when weakened, and take their goods.
-- Purse in plain sight on table: small leather pouch with 40 gp, 12 ep, 27 sp. Locked coffer under clothing: 100 gems (100 gp each), 100 pp, 265 gp.
+- Purse in plain sight on table: small leather pouch with 40 gp, 12 ep, 27 sp. Locked coffer under clothing: 10 gems (100 gp each), 100 pp, 265 gp.
 - [[Wiki/NPCs/Gundigoot]] has flagged Zert as suspicious but has not yet escalated to [[Wiki/NPCs/Jaroo-Ashstaff]].
 
 ## History
