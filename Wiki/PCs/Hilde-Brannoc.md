@@ -1,7 +1,7 @@
 ---
 type: entity
 entity-type: pc
-name: "Hilde Brannoc"
+name: Hilde Brannoc
 aliases:
   - Hilde
 status: active
@@ -9,9 +9,9 @@ source: player-created
 confidence: established
 player: TBD
 race: Dwarf
-class: "Fighter"
+class: Fighter
 level: 1
-alignment: "Neutral Good"
+alignment: Neutral Good
 deity: ""
 str: 18
 str_exceptional: 79
@@ -20,8 +20,8 @@ wis: 13
 dex: 8
 con: 16
 cha: 8
-hp_current: 8
-hp_max: 8
+hp_current: 12
+hp_max: 12
 ac: 3
 armour: banded
 shield: medium

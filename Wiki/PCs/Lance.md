@@ -1,15 +1,15 @@
 ---
 type: entity
 entity-type: pc
-name: "Lance"
+name: Lance
 status: active
 source: player-created
 confidence: established
 player: TBD
 race: Human
-class: "Ranger"
+class: Ranger
 level: 1
-alignment: "Chaotic Good"
+alignment: Chaotic Good
 deity: ""
 str: 13
 int: 13
@@ -17,8 +17,8 @@ wis: 14
 dex: 15
 con: 16
 cha: 8
-hp_current: 10
-hp_max: 10
+hp_current: 18
+hp_max: 18
 ac: 5
 armour: studded leather
 shield: medium

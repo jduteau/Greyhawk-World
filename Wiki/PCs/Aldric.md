@@ -1,24 +1,24 @@
 ---
 type: entity
 entity-type: pc
-name: "Aldric"
+name: Aldric
 status: active
 source: player-created
 confidence: established
 player: TBD
 race: Human
-class: "Cleric"
+class: Cleric
 level: 1
-alignment: "Lawful Good"
-deity: "St. Cuthbert"
+alignment: Lawful Good
+deity: St. Cuthbert
 str: 15
 int: 8
 wis: 15
 con: 12
 dex: 10
 cha: 13
-hp_current: 7
-hp_max: 7
+hp_current: 8
+hp_max: 5
 ac: 4
 armour: chain mail
 shield: medium

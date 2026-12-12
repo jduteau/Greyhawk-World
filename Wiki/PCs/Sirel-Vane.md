@@ -1,7 +1,7 @@
 ---
 type: entity
 entity-type: pc
-name: "Sirel Vane"
+name: Sirel Vane
 aliases:
   - Sirel
 status: active
@@ -9,9 +9,9 @@ source: player-created
 confidence: established
 player: TBD
 race: Elf
-class: "Fighter/Magic-User"
-level: "1/1"
-alignment: "Chaotic Good"
+class: Fighter/Magic-User
+level: 1/1
+alignment: Chaotic Good
 deity: ""
 str: 16
 int: 18
@@ -19,7 +19,7 @@ wis: 4
 dex: 17
 con: 11
 cha: 9
-hp_current: 6
+hp_current: 7
 hp_max: 6
 ac: 3
 armour: studded leather
@@ -35,7 +35,7 @@ weapons:
     kind: melee
 thac0: 20
 xp_current: 271
-xp_next_level: "2000/2400"
+xp_next_level: 2000/2400
 first_session: 1
 pc_status: active
 last_location: "[[Wiki/Locations/Caves-of-Chaos]]"

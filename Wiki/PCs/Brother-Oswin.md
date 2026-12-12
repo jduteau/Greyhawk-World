@@ -1,7 +1,7 @@
 ---
 type: entity
 entity-type: pc
-name: "Brother Oswin"
+name: Brother Oswin
 aliases:
   - Oswin
 status: active
@@ -9,18 +9,18 @@ source: player-created
 confidence: established
 player: TBD
 race: Human
-class: "Cleric"
+class: Cleric
 level: 1
-alignment: "Chaotic Good"
-deity: "Trithereon"
+alignment: Chaotic Good
+deity: Trithereon
 str: 10
 int: 9
 wis: 16
 dex: 12
 con: 14
 cha: 14
-hp_current: 7
-hp_max: 7
+hp_current: 8
+hp_max: 8
 ac: 5
 armour: chain mail
 shield: none

@@ -1,15 +1,15 @@
 ---
 type: entity
 entity-type: pc
-name: "Conrad"
+name: Conrad
 status: active
 source: player-created
 confidence: established
 player: TBD
 race: Human
-class: "Thief"
+class: Thief
 level: 1
-alignment: "Neutral Good"
+alignment: Neutral Good
 deity: ""
 str: 12
 int: 12
@@ -17,8 +17,8 @@ wis: 10
 dex: 17
 con: 15
 cha: 10
-hp_current: 5
-hp_max: 5
+hp_current: 7
+hp_max: 4
 ac: 5
 armour: leather
 shield: none

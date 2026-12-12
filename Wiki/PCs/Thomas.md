@@ -1,24 +1,24 @@
 ---
 type: entity
 entity-type: pc
-name: "Thomas"
+name: Thomas
 status: active
 source: player-created
 confidence: established
 player: TBD
 race: Human
-class: "Paladin"
+class: Paladin
 level: 1
-alignment: "Lawful Good"
-deity: "St. Cuthbert"
+alignment: Lawful Good
+deity: St. Cuthbert
 str: 15
 int: 9
 wis: 15
 con: 12
 dex: 10
 cha: 17
-hp_current: 4
-hp_max: 4
+hp_current: 10
+hp_max: 10
 ac: 4
 armour: chain mail
 shield: medium
